@@ -68,7 +68,7 @@ organic (the X analytics show most of the gain in a January 2025 airdrop window,
 ### Fere AI (Sr. Content Manager, Crowwd Labs)
 | Claim | Number | Source | Status | Notes |
 |---|---|---|---|---|
-| Daily active traders | 7K+ | cs:157, 160, 172, 193; HeroVisual.tsx:8; llms.txt:15 | CONFLICT | Fere's own Product Hunt comment: "7,000+ daily users" (hunted.space/dashboard/fere-ai). LI-exp: 400 to 500 DAU, about 7k MAU |
+| Daily active traders | 7K+ | cs:157, 160, 172, 193; HeroVisual.tsx:8; llms.txt:15 | RESOLVED 30 Nov 2026: Karan confirmed 7K+ is MONTHLY active traders; site now says monthly | Fere's own Product Hunt comment: "7,000+ daily users" (hunted.space/dashboard/fere-ai). LI-exp: 400 to 500 DAU, about 7k MAU |
 | Signups | 12K+ | cs:161, 175, 195; HeroVisual.tsx:9; faqs.ts:14; llms.txt:15 | CONFLICT | LI-exp: 300K+ signups. LI-post: 12,000+ "with zero paid budget", while cs:187 lists paid acquisition campaigns |
 | Agent executions | 10M+ | cs:160, 173, 194; llms.txt:15 | VP (company-sourced) | Fere's Product Hunt comment. A platform metric, not his |
 | Automated strategies | 90+ | cs:174, 193 | NEEDS KARAN | The Product Hunt comment says agents were "live 90+ days". Possible mix-up |

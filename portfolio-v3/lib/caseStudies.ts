@@ -130,7 +130,7 @@ export const caseStudies: CaseStudy[] = [
     channels: ["X", "Telegram", "Email", "YouTube", "Blog", "Medium", "Farcaster"],
     links: { "Product Hunt": "https://www.producthunt.com/products/fere-ai" },
     stats: [
-      { val: "7K+", label: "Daily active traders" },
+      { val: "7K+", label: "Monthly active traders" },
       { val: "12K+", label: "Signups, with zero paid budget" },
       { val: "#2", label: "Product of the Day on Product Hunt, 17 May 2026" },
       { val: "6.8M", label: "X impressions, 1 Sep 2025 to 27 Apr 2026" },
@@ -150,7 +150,7 @@ export const caseStudies: CaseStudy[] = [
       "Led a team across design, copy and community.",
     ],
     results: [
-      "7K+ daily active traders and 12K+ signups, with zero paid budget.",
+      "7K+ monthly active traders and 12K+ signups, with zero paid budget.",
       "#2 Product of the Day on Product Hunt.",
       "6.8M X impressions and 192.4K engagements between 1 September 2025 and 27 April 2026.",
       "Email marketing brought in Fere's first paying users.",
