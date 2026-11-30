@@ -421,5 +421,14 @@
       "vertical bar",
       "donut"
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "slug": "ai-social-media-marketings-purchase-intent-problem",
+    "title": "AI social media marketing's purchase intent problem",
+    "chart_types": [
+      "line",
+      "radar"
+    ]
   }
 ]

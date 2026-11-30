@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI-generated vs. human-authored social content: five performance dimensions</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --bg: #FFFFFF;
+    --text: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #94A3B8;
+    --grid: #E2E8F0;
+    --accent-red: #DC2626;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    font-family: var(--font);
+    padding: 24px 20px 20px;
+    min-height: 100vh;
+  }
+  .header { margin-bottom: 16px; }
+  .chart-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
+    line-height: 1.4;
+    margin-bottom: 4px;
+  }
+  .chart-subtitle {
+    font-size: 12px;
+    color: var(--text-secondary);
+    line-height: 1.5;
+  }
+  .chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+  }
+  .legend {
+    display: flex;
+    gap: 20px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+  .legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  .note {
+    margin-top: 12px;
+    font-size: 11px;
+    color: var(--text-muted);
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<div class="header">
+  <div class="chart-title">AI-generated vs. human-authored social content: five performance dimensions</div>
+  <div class="chart-subtitle">Index score (0–100) derived from aggregated 2025–2026 consumer survey data</div>
+</div>
+<div class="chart-container">
+  <canvas id="myChart"></canvas>
+</div>
+<div class="legend">
+  <div class="legend-item">
+    <div class="legend-dot" style="background:#0F172A; opacity:0.85;"></div>
+    Human-authored
+  </div>
+  <div class="legend-item">
+    <div class="legend-dot" style="background:#DC2626; opacity:0.80;"></div>
+    AI-generated
+  </div>
+</div>
+<div class="note">
+  Dimensions derived from: Purchase intent (Clutch Aug 2026, 601 consumers); Consumer preference (Billion Dollar Boy/Censuswide Muse Two, Jun–Jul 2025, 4,000+ consumers); Gen Z approval (CMOtech Apr 2026, 1,000+ shoppers); Platform reach sustainability (Van Der Blom Algorithm Insights 2025); Detectability (Clutch Jun 2026, 408 consumers). Human-authored indexed at 100 as baseline.
+</div>
+
+<script>
+const ctx = document.getElementById('myChart').getContext('2d');
+new Chart(ctx, {
+  type: 'radar',
+  data: {
+    labels: [
+      'Purchase intent',
+      'Consumer preference',
+      'Gen Z approval',
+      'Platform reach\nsustainability',
+      'Audience\ndetectability'
+    ],
+    datasets: [
+      {
+        label: 'Human-authored',
+        data: [100, 100, 100, 100, 100],
+        borderColor: 'rgba(15, 23, 42, 0.85)',
+        backgroundColor: 'rgba(15, 23, 42, 0.08)',
+        borderWidth: 2,
+        pointBackgroundColor: 'rgba(15, 23, 42, 0.85)',
+        pointRadius: 4
+      },
+      {
+        label: 'AI-generated',
+        data: [47, 26, 42, 50, 86],
+        borderColor: 'rgba(220, 38, 38, 0.85)',
+        backgroundColor: 'rgba(220, 38, 38, 0.10)',
+        borderWidth: 2,
+        pointBackgroundColor: 'rgba(220, 38, 38, 0.85)',
+        pointRadius: 4
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: {
+        callbacks: {
+          label: ctx => `${ctx.dataset.label}: ${ctx.parsed.r} / 100`
+        },
+        backgroundColor: '#0F172A',
+        titleColor: '#F8FAFC',
+        bodyColor: '#CBD5E1',
+        padding: 10,
+        cornerRadius: 6
+      }
+    },
+    scales: {
+      r: {
+        min: 0,
+        max: 100,
+        ticks: {
+          stepSize: 25,
+          color: '#94A3B8',
+          font: { size: 10 },
+          backdropColor: 'transparent'
+        },
+        grid: { color: '#E2E8F0' },
+        angleLines: { color: '#E2E8F0' },
+        pointLabels: {
+          color: '#475569',
+          font: { family: '-apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif', size: 11 }
+        }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>
