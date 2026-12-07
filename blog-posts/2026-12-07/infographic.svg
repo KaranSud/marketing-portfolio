@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <!-- Background -->
+  <rect width="760" height="520" fill="#FAFAF9" rx="12"/>
+
+  <!-- Title -->
+  <text x="380" y="38" text-anchor="middle" font-size="17" font-weight="700" fill="#0F172A">The data-first framework: before your next AI tool purchase</text>
+  <text x="380" y="58" text-anchor="middle" font-size="12" fill="#64748B">Four pre-purchase checkpoints to avoid buying into failure</text>
+
+  <!-- Step 1 box -->
+  <rect x="40" y="88" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <circle cx="120" cy="104" r="11" fill="#0F172A"/>
+  <text x="120" y="109" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="120" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Unify your</text>
+  <text x="120" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">customer data</text>
+  <text x="120" y="168" text-anchor="middle" font-size="10.5" fill="#64748B">Can you join records</text>
+
+  <!-- Step 2 box -->
+  <rect x="220" y="88" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <circle cx="300" cy="104" r="11" fill="#0F172A"/>
+  <text x="300" y="109" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="300" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Audit your</text>
+  <text x="300" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">attribution</text>
+  <text x="300" y="168" text-anchor="middle" font-size="10.5" fill="#64748B">Can you trace 70%+ of conversions?</text>
+
+  <!-- Step 3 box -->
+  <rect x="400" y="88" width="160" height="90" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <circle cx="480" cy="104" r="11" fill="#0F172A"/>
+  <text x="480" y="109" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="480" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Check stack</text>
+  <text x="480" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">utilization</text>
+  <text x="480" y="168" text-anchor="middle" font-size="10.5" fill="#64748B">Are you using &gt;70% of existing tools?</text>
+
+  <!-- Step 4 box -->
+  <rect x="580" y="88" width="140" height="90" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <circle cx="650" cy="104" r="11" fill="#0F172A"/>
+  <text x="650" y="109" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="650" y="134" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Define the</text>
+  <text x="650" y="150" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">narrow task</text>
+  <text x="650" y="168" text-anchor="middle" font-size="10.5" fill="#64748B">Fast feedback loop defined?</text>
+
+  <!-- Arrows between steps -->
+  <line x1="200" y1="133" x2="218" y2="133" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <line x1="380" y1="133" x2="398" y2="133" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <line x1="560" y1="133" x2="578" y2="133" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- Decision split from step 4 -->
+  <line x1="650" y1="178" x2="650" y2="210" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="460" y1="210" x2="650" y2="210" stroke="#94A3B8" stroke-width="1.5"/>
+  <line x1="460" y1="210" x2="460" y2="240" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+  <line x1="650" y1="210" x2="650" y2="240" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- YES path -->
+  <rect x="360" y="240" width="200" height="72" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="460" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#15803D">All 4 checks pass</text>
+  <text x="460" y="283" text-anchor="middle" font-size="12" fill="#166534">Evaluate the AI tool.</text>
+  <text x="460" y="299" text-anchor="middle" font-size="12" fill="#166534">Run a narrow pilot first.</text>
+
+  <!-- NO path -->
+  <rect x="570" y="240" width="160" height="72" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="650" y="265" text-anchor="middle" font-size="13" font-weight="700" fill="#B91C1C">Any check fails</text>
+  <text x="650" y="283" text-anchor="middle" font-size="12" fill="#991B1B">Fix the data layer</text>
+  <text x="650" y="299" text-anchor="middle" font-size="12" fill="#991B1B">before buying.</text>
+
+  <!-- YES/NO labels -->
+  <text x="444" y="236" text-anchor="middle" font-size="11" font-weight="600" fill="#16A34A">YES</text>
+  <text x="666" y="236" text-anchor="middle" font-size="11" font-weight="600" fill="#DC2626">NO</text>
+
+  <!-- Pilot arrow down from YES box -->
+  <line x1="460" y1="312" x2="460" y2="350" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- Measure box -->
+  <rect x="330" y="350" width="260" height="52" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="460" y="372" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Measure: conversions, not activity</text>
+  <text x="460" y="390" text-anchor="middle" font-size="11" fill="#64748B">Set 90-day success criteria before launch</text>
+
+  <!-- Measure to expand/stop decision -->
+  <line x1="460" y1="402" x2="460" y2="430" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+
+  <!-- Final decision -->
+  <rect x="330" y="430" width="260" height="52" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="460" y="452" text-anchor="middle" font-size="13" font-weight="600" fill="#0F172A">Criteria met? Expand to next workflow.</text>
+  <text x="460" y="470" text-anchor="middle" font-size="11" fill="#DC2626">Not met? Diagnose the data layer, not the tool.</text>
+
+  <!-- Key stat callout -->
+  <rect x="40" y="310" width="260" height="80" rx="8" fill="#0F172A"/>
+  <text x="170" y="338" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF">Only 30% of organizations</text>
+  <text x="170" y="356" text-anchor="middle" font-size="13" fill="#94A3B8">are AI-ready to scale,</text>
+  <text x="170" y="374" text-anchor="middle" font-size="13" fill="#94A3B8">per Gartner 2026</text>
+
+  <!-- Second callout -->
+  <rect x="40" y="410" width="260" height="80" rx="8" fill="#0F172A"/>
+  <text x="170" y="438" text-anchor="middle" font-size="13" font-weight="700" fill="#DC2626">45% of vendor AI agents</text>
+  <text x="170" y="456" text-anchor="middle" font-size="13" fill="#94A3B8">fail to meet promised performance</text>
+  <text x="170" y="474" text-anchor="middle" font-size="13" fill="#94A3B8">— Gartner, Oct 2025</text>
+
+  <!-- Arrow definition -->
+  <defs>
+    <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#94A3B8"/>
+    </marker>
+  </defs>
+</svg>

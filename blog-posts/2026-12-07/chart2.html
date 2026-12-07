@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Four metrics that expose AI marketing's broken foundation</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --bg: #FFFFFF;
+    --text: #0F172A;
+    --text-secondary: #475569;
+    --text-muted: #94A3B8;
+    --grid: #E2E8F0;
+    --bar-1: #DC2626;
+    --bar-2: #EF4444;
+    --bar-3: #F87171;
+    --bar-4: #FCA5A5;
+    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0F172A;
+      --text: #F8FAFC;
+      --text-secondary: #94A3B8;
+      --text-muted: #64748B;
+      --grid: #1E293B;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    padding: 32px 24px;
+    min-height: 100vh;
+  }
+  h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+  .subtitle {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+  }
+  .chart-wrap { position: relative; height: 300px; }
+  .source {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-top: 16px;
+  }
+</style>
+</head>
+<body>
+<h2>Four metrics that expose AI marketing's broken foundation</h2>
+<p class="subtitle">Percentage of organizations where the problem is active</p>
+<div class="chart-wrap">
+  <canvas id="barChart"></canvas>
+</div>
+<p class="source">Sources: Gartner Martech Survey (Oct 2025, May 2026), McKinsey State of AI (Aug 2026), Gartner Marketing Technology Survey (2025)</p>
+
+<script>
+const isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+const textColor = isDark ? '#94A3B8' : '#475569';
+const gridColor = isDark ? '#1E293B' : '#E2E8F0';
+
+const labels = [
+  ['Vendor AI agents', 'failing to deliver (45%)'],
+  ['Not organizationally', 'ready to scale AI (70%)'],
+  ['Martech capabilities', 'sitting idle (51%)'],
+  ['Orgs yet to apply AI', 'across workflows (90%+)']
+];
+
+const values = [45, 70, 51, 90];
+const colors = ['#DC2626', '#EF4444', '#F87171', '#FCA5A5'];
+
+const ctx = document.getElementById('barChart').getContext('2d');
+new Chart(ctx, {
+  type: 'bar',
+  data: {
+    labels: labels,
+    datasets: [{
+      data: values,
+      backgroundColor: colors,
+      borderRadius: 4,
+      borderSkipped: false
+    }]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: { display: false },
+      tooltip: {
+        callbacks: {
+          title: (items) => items[0].label.join(' '),
+          label: (ctx) => `  ${ctx.parsed.y}% of organizations`
+        }
+      }
+    },
+    scales: {
+      x: {
+        grid: { display: false },
+        ticks: {
+          color: textColor,
+          font: { size: 11, family: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' }
+        }
+      },
+      y: {
+        min: 0,
+        max: 100,
+        grid: { color: gridColor },
+        ticks: {
+          color: textColor,
+          font: { size: 11, family: '-apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif' },
+          callback: v => v + '%'
+        }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>

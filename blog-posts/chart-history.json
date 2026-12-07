@@ -430,5 +430,14 @@
       "line",
       "radar"
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "slug": "ai-marketing-tools-fail-when-your-data-foundation-does",
+    "title": "AI marketing tools fail when your data foundation does",
+    "chart_types": [
+      "dumbbell",
+      "vertical bar"
+    ]
   }
 ]

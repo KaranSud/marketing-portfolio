@@ -1,0 +1,27 @@
+1/ 45% of vendor AI marketing agents don't deliver on the performance promised at purchase. The number isn't going down. It's not because AI doesn't work. It's because nobody fixed what AI runs on before buying it. (264 chars)
+
+2/ Gartner's 2026 CMO Spend Survey: CMOs are putting 15.3% of marketing budgets into AI. Only 30% of those same organizations say they're ready to scale it. The majority are spending before they can use what they're spending on. (228 chars)
+
+3/ The pattern that explains most AI marketing tool failures isn't the tool. It's this: the agent was deployed into a stack where customer data lives in six disconnected systems with six different definitions of "customer." (221 chars)
+
+4/ An AI personalization agent that needs clean unified customer data will fail every time in a fragmented stack. The agent is working exactly as designed. The problem is the input, not the intelligence. (202 chars)
+
+5/ Gartner's 2025 Martech Survey found utilization fell to 49%, down from 58% five years ago. Teams are using less than half of what they pay for monthly. AI agents are being layered on top of this, not instead of it. (218 chars)
+
+6/ The martech landscape grew from 150 tools in 2011 to 15,505 tools in 2026. The growth in tools has never correlated with equivalent growth in marketing performance. At some point it became easier to buy than to fix. (219 chars)
+
+7/ AI-generated ads hit 0.76% CTR vs 0.65% for human-made equivalents in a 2026 academic study. AI tools in constrained, narrow tasks with fast feedback loops can outperform. The problem is "deploy AI broadly" is not a constrained task. (237 chars)
+
+8/ McKinsey found fewer than 10% of organizations have successfully applied AI across their marketing workflows. That gap — between "we have AI tools" and "AI works across our workflows" — is precisely where data fragmentation lives. (232 chars)
+
+9/ Before you evaluate the next AI tool, run this audit: Can you join customer records across all platforms without manual work? Can you trace 70%+ of conversions through a full attribution path? If not, the tool will fail on bad inputs. (237 chars)
+
+10/ Are you using more than 70% of your existing martech stack capabilities? If not, an AI agent built on tools you already own but underuse will often beat a new standalone AI tool that lacks those integrations. (211 chars)
+
+11/ The organizations in the 30% that ARE ready share one thing: their data flows cleanly between systems. Not the most advanced AI tools. Not the biggest martech stack. Clean data with consistent attribution logic. (214 chars)
+
+12/ By 2028, Gartner predicts 60% of brands will use agentic AI for one-to-one interactions. The teams that get there first won't have bought more tools in 2026. They'll have fixed their data layer instead. (205 chars)
+
+13/ The fix isn't another AI tool evaluation cycle. It's a data audit, consolidation of fragmented inputs, and a narrower initial use case where you have clean data and a fast feedback loop. Start there. Expand only after the foundation holds. (241 chars)
+
+14/ Full breakdown: AI marketing tools fail when your data foundation does — link in bio. Follow @karansud for more. (115 chars)
