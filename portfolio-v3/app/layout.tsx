@@ -66,6 +66,12 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
+const imageFallback =
+  "document.addEventListener('error',function(e){var i=e.target;if(!i||i.tagName!=='IMG')return;" +
+  "var s=i.currentSrc||i.src||'';if(s.indexOf('/_next/image')<0)return;" +
+  "var u=new URL(s,location.href).searchParams.get('url');if(!u)return;" +
+  "i.removeAttribute('srcset');i.removeAttribute('sizes');i.src=u},true)";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -80,6 +86,10 @@ export default function RootLayout({
       <head>
         {/* Entrance animations only hide content once script is known to run. */}
         <script dangerouslySetInnerHTML={{ __html: "document.documentElement.classList.add('js')" }} />
+        {/* Safety net: if Vercel's image optimizer refuses a request (the Hobby plan returns 402 once the
+            monthly transformation quota is spent), load the original file from public/ instead of showing
+            alt text. Does nothing while the optimizer works. */}
+        <script dangerouslySetInnerHTML={{ __html: imageFallback }} />
       </head>
       <body>
         <a className="skip-link" href="#main">
