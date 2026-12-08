@@ -33,12 +33,16 @@ const row2 = [
 const ORDER = ["fantv", "prashan", "fere", "novaswap", "bima", "tony", "mohaimina", "bones", "opaque", "potters"];
 const ALSO = ["sportsrush", "defx", "culturegram"];
 
-// What a client gets, each line backed by a case (facts.md).
+// What a founder can hand over, widest first. Every proof line comes from caseStudies.ts, the Cyberwave
+// team plan, or The Culturegram's live podcast page (Karan, 8 Dec 2026: show the umbrella services).
 const SERVICES = [
-  { title: "Content and social", body: "A content system with formats, cadence and the posts themselves, on X, Instagram and LinkedIn.", proof: "FanTV AI, Fere AI, Tony Roma's, Bones & Burgers" },
-  { title: "Founder and CEO brands", body: "Writing in a founder's own voice, so the person and the company lift each other.", proof: "Prashan Agarwal, 12K to over 90K on X. Mohaimina Haque, 1.2M+ organic impressions" },
-  { title: "Community, KOLs and launches", body: "KOL and ambassador programs, Discord and Telegram, Product Hunt and launch campaigns.", proof: "FanTV AI, 150K+ community members. Fere AI, #2 Product of the Day" },
-  { title: "Ads that pay back", body: "Meta and Google ads aimed at people who already showed interest, with organic reels pulling new people in.", proof: "Potters' Hub, ₹20,000 in month-one revenue from ₹3,500 of Meta ads" },
+  { title: "Marketing, run end to end", body: "Positioning, the channel plan, the calendar and the weekly work, with one person accountable for the numbers.", proof: "Cyberwave, a physical AI company: sign-ups, email, socials and launches. FanTV AI: a ₹45 to 50L monthly performance budget" },
+  { title: "Growth campaigns and launches", body: "Launches, airdrops, contests, KOL and ambassador programs, and the community that keeps new users around.", proof: "Fere AI, #2 Product of the Day on Product Hunt. FanTV AI, 150K+ members on Discord and Telegram. Defx, helped reach $1.5B in cumulative volume" },
+  { title: "Content and social", body: "A content engine for X, LinkedIn and Instagram: formats, calendar, design, reels and the posts themselves.", proof: "Tony Roma's, 678.5K organic Facebook views in eight months. FanTV AI, 70K to 297.7K followers on X" },
+  { title: "Founder and CEO brands", body: "Writing in a founder's own voice, so the person and the company lift each other.", proof: "Prashan Agarwal, 12K to over 90K followers on X. Mohaimina Haque, 1.2M+ organic impressions in six months" },
+  { title: "Podcasts and video", body: "Launching a podcast or video series: episode edits, teasers, clips, thumbnails and the release plan.", proof: "The Culturegram Conversations, Season 2 with OpenAI's first employee in Asia. Tony Roma's, one creator reel that reached 85K accounts" },
+  { title: "Paid acquisition", body: "Meta and Google ads aimed at people who already showed interest, with organic content pulling new people in.", proof: "Potters' Hub, ₹20,000 in month-one revenue from ₹3,500 of ads. Opaque Studio, 4X ROAS on ₹3L a month" },
+  { title: "Websites, email and tools", body: "Sites, landing pages, email programs and the small tools behind them, designed, written and shipped by me.", proof: "The Culturegram's site on Ghost. Cyberwave's Builders email program. A free account research engine" },
 ];
 const GROUPS = [
   { name: "AI and crypto apps", keys: ["fantv", "fere", "novaswap", "bima"] },
@@ -112,12 +116,15 @@ export default function FlowHome() {
 
         <section className="fl-services" aria-labelledby="fl-services-title">
           <h2 id="fl-services-title" className="fl-reveal">What you can hire me for</h2>
-          <div className="fl-services-grid">
+          <p className="fl-services-lede fl-reveal">Your whole marketing, run end to end, or the one piece you need most. As a project or part-time.</p>
+          <div className="fl-services-list">
             {SERVICES.map((s) => (
               <div key={s.title} className="fl-service fl-reveal">
                 <strong>{s.title}</strong>
-                <p>{s.body}</p>
-                <span className="fl-muted">{s.proof}</span>
+                <div>
+                  <p>{s.body}</p>
+                  <span className="fl-muted">{s.proof}</span>
+                </div>
               </div>
             ))}
           </div>
