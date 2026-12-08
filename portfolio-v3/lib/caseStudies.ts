@@ -475,13 +475,13 @@ export const caseStudies: CaseStudy[] = [
     title: "Cyberwave",
     kind: "Marketing and growth for a Physical AI platform",
     meta: "Marketing and growth · Since June 2026",
-    lede: "Cyberwave is a Physical AI platform building an all-in-one developer infrastructure for robotics. I run its marketing and growth: sign-ups, email, socials, launches and the hackathon partnerships that brought in about 2,000 to 3,000 sign-ups.",
+    lede: "Cyberwave is a Physical AI platform building an all-in-one developer infrastructure for robotics. I run its marketing and growth: sign-ups, email, socials, launches and hackathon partnerships. Sign-ups went from 138 in October 2026 to 1,018 in November.",
     logo: "/Logos/Cyberwave.png",
     channels: ["Hackathon partnerships", "Email (Mailchimp)", "LinkedIn, X and Instagram", "Discord", "Events and workshops"],
     stats: [
-      { val: "2K to 3K", label: "Sign-ups from hackathon partnerships and sponsorships" },
-      { val: "+552", label: "LinkedIn followers in 62 days, 28 May to 28 Jul 2026" },
-      { val: "2,184", label: "Instagram accounts reached on an account started from zero" },
+      { val: "1,018", label: "Sign-ups in November 2026, up from 138 in October (PostHog)" },
+      { val: "799", label: "Sign-ups tracked to hackathon partner links, Jun to Dec 2026" },
+      { val: "8 to 69", label: "Weekly active users, mid-October to the week of 30 Nov 2026" },
     ],
     situation:
       "Cyberwave sells to developers and robotics builders. Every campaign has to end in a sign-up that turns into real use of the product, so reach on its own does not count.",
@@ -495,7 +495,9 @@ export const caseStudies: CaseStudy[] = [
       "Promoted workshops and meetups in Delhi, Hyderabad, Pune and Dubai, and the Milan Robotics Hackathon (144 builders).",
     ],
     results: [
-      "About 2,000 to 3,000 sign-ups through hackathon partnerships and sponsorships, each rewarded in platform credits that lead straight into the product.",
+      "2,008 sign-ups from 19 Jun to 8 Dec 2026, with November alone at 1,018, up from 138 in October (PostHog, team and test accounts excluded).",
+      "799 of them came through hackathon partner links, 545 from HackSprint 3.0 alone, and Cyberwave's own meetups and Luma events added about 250 more. Partners' prize tracks pay out in Cyberwave credits, so these builders land in the product.",
+      "Weekly active users grew from 8 in mid-October to 69 by the week of 30 Nov 2026.",
       "LinkedIn grew from about 2,398 to 2,950 followers in 62 days, and Instagram went from no account to 2,184 accounts reached (28 May to 28 Jul 2026, from each platform's own dashboard).",
       "The hackathon winners post on LinkedIn reached a 39.75% engagement rate, about four times any other original post in that period.",
     ],
