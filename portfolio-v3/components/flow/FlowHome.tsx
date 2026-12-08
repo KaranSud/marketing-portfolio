@@ -31,12 +31,12 @@ const row2 = [
 
 // Clients with a stream of their own posts, in this order; the rest get a card.
 const ORDER = ["fantv", "prashan", "fere", "novaswap", "bima", "tony", "mohaimina", "bones", "opaque", "potters"];
-const ALSO = ["sportsrush", "defx", "culturegram"];
+const ALSO = ["cyberwave", "sportsrush", "defx", "culturegram"];
 
 // What a founder can hand over, widest first. Every proof line comes from caseStudies.ts, the Cyberwave
 // team plan, or The Culturegram's live podcast page (Karan, 8 Dec 2026: show the umbrella services).
 const SERVICES = [
-  { title: "Marketing, run end to end", body: "Positioning, the channel plan, the calendar and the weekly work, with one person accountable for the numbers.", proof: "Cyberwave, a physical AI company: sign-ups, email, socials and launches. FanTV AI: a ₹45 to 50L monthly performance budget" },
+  { title: "Marketing, run end to end", body: "Positioning, the channel plan, the calendar and the weekly work, with one person accountable for the numbers.", proof: "Cyberwave, a Physical AI platform: about 2,000 to 3,000 sign-ups from hackathon partnerships, paid in product credits. FanTV AI: a ₹45 to 50L monthly performance budget" },
   { title: "Growth campaigns and launches", body: "Launches, airdrops, contests, KOL and ambassador programs, and the community that keeps new users around.", proof: "Fere AI, #2 Product of the Day on Product Hunt. FanTV AI, 150K+ members on Discord and Telegram. Defx, helped reach $1.5B in cumulative volume" },
   { title: "Content and social", body: "A content engine for X, LinkedIn and Instagram: formats, calendar, design, reels and the posts themselves.", proof: "Tony Roma's, 678.5K organic Facebook views in eight months. FanTV AI, 70K to 297.7K followers on X" },
   { title: "Founder and CEO brands", body: "Writing in a founder's own voice, so the person and the company lift each other.", proof: "Prashan Agarwal, 12K to over 90K followers on X. Mohaimina Haque, 1.2M+ organic impressions in six months" },

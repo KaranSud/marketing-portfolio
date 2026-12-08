@@ -23,7 +23,7 @@ import "@/app/flow/flow.css";
 function closer(key: string) {
   if (["prashan", "mohaimina"].includes(key)) return "Want this for your founder?";
   if (["tony", "bones", "potters", "opaque", "sportsrush"].includes(key)) return "Want this for your brand?";
-  if (key === "culturegram") return "Want this for your site?";
+  if (key === "culturegram") return "Want this for your brand?";
   return "Want this for your product?";
 }
 
