@@ -14,6 +14,14 @@ const x = (handle: string, id: string) => `https://x.com/${handle}/status/${id}`
 const ig = (code: string) => `https://www.instagram.com/p/${code}/`;
 
 export const creatives: Record<string, Creative[]> = {
+  cyberwave: [
+    { src: "/Results/Cyberwave/creatives/1-ig-2026-12-02.jpg", alt: "Cyberwave Builders Program card: Cohort 3 is live, with a drone and a rover", caption: "Cyberwave on Instagram, 2 Dec 2026", href: ig("DgcoKcdlFOB") },
+    { src: "/Results/Cyberwave/creatives/2-ig-2026-11-30.jpg", alt: "Inside Robots episode 10 reel cover", caption: "Cyberwave on Instagram, 30 Nov 2026", href: ig("DgXdLzkB1-g") },
+    { src: "/Results/Cyberwave/creatives/4-ig-2026-11-25.jpg", alt: "Robot Arm Showdown workshop card for the Cyberwave Middlesex University Dubai Chapter", caption: "Cyberwave on Instagram, 25 Nov 2026", href: ig("DgKpKJ9oEYj") },
+    { src: "/Results/Cyberwave/creatives/3-ig-2026-11-26.jpg", alt: "Inside Robots episode 9 reel cover", caption: "Cyberwave on Instagram, 26 Nov 2026", href: ig("DgNS-zat-uZ") },
+    { src: "/Results/Cyberwave/creatives/5-ig-2026-11-24.jpg", alt: "The Physical AI Builders Meetup card for Cyberwave Hyderabad", caption: "Cyberwave on Instagram, 24 Nov 2026", href: ig("DgIIuBGII6G") },
+    { src: "/Results/Cyberwave/creatives/6-ig-2026-11-23.jpg", alt: "Inside Robots episode 8 reel cover", caption: "Cyberwave on Instagram, 23 Nov 2026", href: ig("DgF5XLVNiSS") },
+  ],
   fantv: [
     {
       src: "/Results/FanTV/creatives/1-x-2025-04-04.jpg",
