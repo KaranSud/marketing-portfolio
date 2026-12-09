@@ -150,10 +150,12 @@
   overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--pad); scrollbar-width: none;
 }
 .ar-rail::-webkit-scrollbar { display: none; }
-.ar-rail li { flex: 0 0 min(360px, 80vw); scroll-snap-align: start; }
+.ar-rail { --h: min(440px, 56vh); align-items: flex-start; }
+/* Width follows the image's own aspect ratio at one shared height; very wide posts are capped and letterboxed. */
+.ar-rail li { flex: 0 0 auto; width: clamp(260px, calc(var(--h) * var(--ar)), 86vw); scroll-snap-align: start; }
 .ar-card { display: flex; flex-direction: column; gap: 8px; }
-.ar-card-img { position: relative; display: block; aspect-ratio: 4 / 5; border-radius: 6px; overflow: hidden; background: #161816; margin-bottom: 6px; }
-.ar-card-img img { object-fit: cover; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
+.ar-card-img { position: relative; display: block; height: var(--h); border-radius: 6px; overflow: hidden; background: #141614; margin-bottom: 6px; }
+.ar-card-img img { object-fit: contain; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
 .ar-card:hover .ar-card-img img { transform: scale(1.03); }
 .ar-card-kind { color: var(--mute); }
 .ar-card strong { font-size: 22px; font-weight: 400; }
@@ -257,6 +259,7 @@
   .ar-now a, .ar-built a, .ar-exp li, .ar-services li { grid-template-columns: 1fr; gap: 6px; }
   .ar-table th, .ar-table td { display: block; width: auto; padding: 4px 0; border: 0; text-align: left !important; }
   .ar-table tr { display: block; padding: 14px 0; border-top: 1px solid var(--faint); }
+  .ar-rail { --h: 300px; }
   .ar-dock { bottom: 14px; right: 12px; }
   .ar-dock-btn { width: 40px; height: 68px; border-radius: 11px; padding: 4px; }
   .ar-dock-screen { border-radius: 8px; }

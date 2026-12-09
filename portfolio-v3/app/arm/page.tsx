@@ -7,6 +7,7 @@ import { Clock, Dock, LitText, Phone, RailArrows, type App, type Note } from "@/
 import { getCase } from "@/lib/caseStudies";
 import { creatives } from "@/lib/creatives";
 import { posts } from "@/lib/posts";
+import { imageSize } from "@/lib/imageSize";
 import "./arm.css";
 
 // /arm: a second take on the home page, positioned as an extended marketing arm. Copy and sources:
@@ -119,7 +120,7 @@ export default function ArmPage() {
           <p className="ar-ghost" aria-hidden="true">Karan Sud</p>
           <Phone notes={NOTES} apps={APPS} />
           <div className="ar-hero-left">
-            <Image src="/karan.jpg" alt="Karan Sud" width={140} height={180} sizes="140px" quality={85} priority />
+            <Image src="/karan.jpg" alt="Karan Sud" width={400} height={400} sizes="140px" quality={85} priority />
             <p>Engineer turned marketer, based in Noida.</p>
           </div>
           <div className="ar-hero-right">
@@ -130,7 +131,7 @@ export default function ArmPage() {
 
         <section id="about" className="ar-intro">
           <div className="ar-intro-photo">
-            <Image src="/karan.jpg" alt="" width={480} height={620} sizes="(max-width: 760px) 60vw, 30vw" quality={85} />
+            <Image src="/karan.jpg" alt="" width={400} height={400} sizes="(max-width: 760px) 60vw, 30vw" quality={85} />
           </div>
           <LitText className="ar-intro-text" text={INTRO} />
         </section>
@@ -156,13 +157,15 @@ export default function ArmPage() {
               const c = getCase(k)!;
               const src = cover(k);
               const s = c.stats[0];
+              // Each card takes its image's own shape, so a post is never cropped (Karan, 9 Dec 2026).
+              const d = src ? imageSize(src) : { width: 4, height: 5 };
               return (
-                <li key={k}>
+                <li key={k} style={{ "--ar": (d.width / d.height).toFixed(3) } as React.CSSProperties}>
                   <Link href={`/work/${k}`} className="ar-card">
-                    <span className="ar-card-img">{src && <Image src={src} alt="" fill sizes="(max-width: 760px) 80vw, 360px" quality={85} />}</span>
+                    <span className="ar-card-img">{src && <Image src={src} alt={c.title + ", a post from the work"} fill sizes="(max-width: 760px) 86vw, 640px" quality={85} />}</span>
                     <span className="ar-card-kind">{c.kind}</span>
                     <strong>{c.title}</strong>
-                    {s && <span className="ar-card-stat"><b>{s.val}</b> {s.label}</span>}
+                    {s ? <span className="ar-card-stat"><b>{s.val}</b> {s.label}</span> : k === "culturegram" && <span className="ar-card-stat">Season 2 premiere, with OpenAI&apos;s first employee in Asia</span>}
                   </Link>
                 </li>
               );
