@@ -113,11 +113,23 @@
 /* built */
 .fl-built { max-width: 1100px; margin: 0 auto; padding: 96px 24px; }
 .fl-built h2 { font-size: 48px; line-height: 1.05; }
-.fl-built-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+.fl-built-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+.fl-built-lede { margin: 16px 0 0; max-width: 34em; color: var(--ink-2); }
+/* AI in my work: what the agents do, and the row they never touch */
+.fl-ai { margin-top: 72px; }
+.fl-ai h3 { font-family: var(--fl-serif), serif; font-weight: 400; font-size: 32px; line-height: 1.1; margin: 0; }
+.fl-ai > p { margin: 16px 0 24px; max-width: 34em; }
+.fl-ai table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 24px; }
+.fl-ai th, .fl-ai td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; border-top: 1px solid var(--line); }
+.fl-ai th { font-weight: 600; width: 22%; }
+.fl-ai td { color: var(--ink-2); }
+.fl-ai td:last-child { text-align: right; padding-right: 0; }
+.fl-ai tr:last-child th, .fl-ai tr:last-child td { color: var(--ink); background: rgba(108, 160, 136, 0.12); }
 .fl-card { display: flex; flex-direction: column; gap: 8px; padding: 32px; border-radius: 24px; background: #FFFFFF; color: var(--ink); text-decoration: none; transition: transform 0.7s var(--ease); }
 .fl-card:hover { transform: translateY(-4px); }
 .fl-card strong { font-family: var(--fl-serif), serif; font-weight: 400; font-size: 30px; line-height: 36px; }
-@media (max-width: 767px) { .fl-built-grid { grid-template-columns: 1fr; } .fl-built h2 { font-size: 36px; } }
+@media (max-width: 767px) { .fl-built-grid { grid-template-columns: 1fr; } .fl-built h2 { font-size: 36px; }
+  .fl-ai th, .fl-ai td { display: block; width: auto; padding: 2px 0; border: 0; text-align: left !important; } .fl-ai tr { display: block; padding: 12px 0; border-top: 1px solid var(--line); } }
 
 /* night footer */
 .fl-night { position: relative; overflow: hidden; background: var(--night); color: #F4F1EA; padding: 128px 24px 96px; display: flex; flex-direction: column; align-items: flex-start; gap: 32px; border-radius: 32px 32px 0 0; }

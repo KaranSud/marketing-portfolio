@@ -44,6 +44,13 @@ const SERVICES = [
   { title: "Paid acquisition", body: "Meta and Google ads aimed at people who already showed interest, with organic content pulling new people in.", proof: "Potters' Hub, ₹20,000 in month-one revenue from ₹3,500 of ads. Opaque Studio, 4X ROAS on ₹3L a month" },
   { title: "Websites, email and tools", body: "Sites, landing pages, email programs and the small tools behind them, designed, written and shipped by me.", proof: "The Culturegram's site on Ghost. Cyberwave's Builders email program. A free account research engine" },
 ];
+const AI_ROWS = [
+  ["Research", "Claude, Apify", "Accounts, competitors, what's working this week"],
+  ["Sites and tools", "Claude Code", "This site, client landing pages, the research engine"],
+  ["Motion and video", "HyperFrames, Remotion", "Launch films and explainers"],
+  ["Numbers", "PostHog, Meta and X analytics", "The weekly report"],
+  ["Never for", "Strategy, client calls, the final word on anything we post", "Always me"],
+];
 const GROUPS = [
   { name: "AI and crypto apps", keys: ["fantv", "fere", "novaswap", "bima"] },
   { name: "Founders and CEOs", keys: ["prashan", "mohaimina"] },
@@ -70,10 +77,10 @@ export default function FlowHome() {
             <div className="fl-hero-main">
               <h1 id="fl-title">
                 <span>Hi, I&apos;m Karan Sud.</span>
-                <span className="fl-h1-sub">Engineer turned marketer.</span>
+                <span className="fl-h1-sub">Your extended marketing arm.</span>
               </h1>
               <div className="fl-facts">
-                <div><span>Works with</span>Brands and founders, as a project or part-time</div>
+                <div><span>Works with</span>Founders and teams who need marketing run end to end, as a project or part-time</div>
                 <div><span>Previously</span>FanTV AI, Crowwd Labs, Mach1 Digital</div>
                 <div><span>Based in</span>Noida, India</div>
               </div>
@@ -86,7 +93,7 @@ export default function FlowHome() {
               <div className="fl-photo">
                 <Image src="/karan.jpg" alt="Karan Sud" fill sizes="96px" priority />
               </div>
-              <p className="fl-card-title">From CFD to content</p>
+              <p className="fl-card-title">Engineer turned marketer</p>
               <p className="fl-lede">
                 I studied mechanical engineering and worked in CFD, simulating how air flows. In June 2023 I moved into
                 marketing. Now I make attention flow for brands and founders.
@@ -115,8 +122,8 @@ export default function FlowHome() {
         </section>
 
         <section className="fl-services" aria-labelledby="fl-services-title">
-          <h2 id="fl-services-title" className="fl-reveal">What you can hire me for</h2>
-          <p className="fl-services-lede fl-reveal">Your whole marketing, run end to end, or the one piece you need most. As a project or part-time.</p>
+          <h2 id="fl-services-title" className="fl-reveal">Tell me the number. I&apos;ll handle the marketing.</h2>
+          <p className="fl-services-lede fl-reveal">Sign-ups, followers, revenue, a launch date. Pick one and we work back from it, whether that means your whole marketing or the one piece you need most.</p>
           <div className="fl-services-list">
             {SERVICES.map((s) => (
               <div key={s.title} className="fl-service fl-reveal">
@@ -179,23 +186,40 @@ export default function FlowHome() {
         </section>
 
         <section className="fl-notes-wrap" aria-labelledby="fl-notes-title">
-          <h2 id="fl-notes-title" className="fl-reveal">A few notifications from the work</h2>
+          <h2 id="fl-notes-title" className="fl-reveal">The numbers I&apos;m proudest of</h2>
           <Milestones />
         </section>
 
         <section id="built" className="fl-built" aria-labelledby="fl-built-title">
-          <h2 id="fl-built-title" className="fl-reveal">The engineer still builds things</h2>
+          <h2 id="fl-built-title" className="fl-reveal">Built for myself, with agents</h2>
+          <p className="fl-built-lede fl-reveal">When a tool I need doesn&apos;t exist or costs too much, I build it with Claude Code.</p>
           <div className="fl-built-grid">
             <a className="fl-card fl-reveal" href="https://account-research-five.vercel.app" target="_blank" rel="noopener noreferrer">
               <span className="fl-muted">Free tool</span>
               <strong>Account research engine</strong>
-              <span>Reads a company&apos;s site and drafts the first email and LinkedIn opener.</span>
+              <span>I stopped paying for lead data that was confidently wrong. This reads a company&apos;s site and drafts the first email and LinkedIn opener.</span>
             </a>
             <a className="fl-card fl-reveal" href="https://slouchguard-site.vercel.app" target="_blank" rel="noopener noreferrer">
               <span className="fl-muted">Mac app</span>
               <strong>SlouchGuard</strong>
-              <span>A posture app for Mac that uses the motion sensors in your AirPods.</span>
+              <span>A Mac app that reads the motion sensor in your AirPods and nudges you when you slouch. The first working version took a day.</span>
             </a>
+            <a className="fl-card fl-reveal" href="https://myslopscore.vercel.app" target="_blank" rel="noopener noreferrer">
+              <span className="fl-muted">Free tool</span>
+              <strong>slopscore</strong>
+              <span>Paste a LinkedIn post and it gets marked like an exam paper, every AI tell underlined in red.</span>
+            </a>
+          </div>
+          <div className="fl-ai fl-reveal">
+            <h3>AI in my work</h3>
+            <p>I let AI do the legwork so my hours go to the calls that need taste and a read of the room. If a post has my name or yours on it, I wrote the final version.</p>
+            <table>
+              <tbody>
+                {AI_ROWS.map(([a, b, c]) => (
+                  <tr key={a}><th scope="row">{a}</th><td>{b}</td><td>{c}</td></tr>
+                ))}
+              </tbody>
+            </table>
           </div>
         </section>
 

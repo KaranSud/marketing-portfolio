@@ -5,12 +5,13 @@ import { useEffect, useRef, useState } from "react";
 // easyui "Notification Stack", ported: real milestones arrive one by one like phone
 // notifications when the section enters. Every line is from facts.md.
 const items = [
-  { app: "FanTV AI", when: "on X", text: "X followers reached 297.7K, up from 70K, with airdrops and a 100+ KOL program." },
-  { app: "Product Hunt", when: "17 May 2026", text: "Fere AI finished #2 Product of the Day." },
+  // Strongest outcomes first: users, sign-ups, audience. Small-budget ad results stay out (Karan, 9 Dec 2026).
+  { app: "Fere AI", when: "zero paid budget", text: "12K+ sign-ups and 7K+ monthly active traders." },
+  { app: "Cyberwave", when: "PostHog", text: "Sign-ups went from 138 in October to 1,018 in November." },
+  { app: "FanTV AI", when: "on X", text: "297.7K followers, up from 70K, and 150K+ people in the community." },
+  { app: "Tony Roma's", when: "Facebook, 8 months", text: "678.5K organic views, and one creator reel that reached 85K accounts." },
   { app: "Prashan Agarwal", when: "on X", text: "Over 90K followers on X, up from 12K." },
-  { app: "The SportsRush", when: "Instagram, 2024", text: "Reels at 4M and 2M views. Followers went from 26 to 4,500 in three months, with no ad spend." },
-  { app: "Potters' Hub", when: "Meta ads, month one", text: "₹20,000 in month-one revenue from ₹3,500 of Meta ads." },
-  { app: "DefiLlama", when: "public data", text: "Defx: $1.5B in cumulative perp volume, which I helped it reach." },
+  { app: "Product Hunt", when: "17 May 2026", text: "Fere AI finished #2 Product of the Day." },
 ];
 
 export default function Milestones() {

@@ -5,15 +5,19 @@ export type Faq = { q: string; a: string };
 export const homeFaqs: Faq[] = [
   {
     q: "What do you work on?",
-    a: "Growth and content for brands and founders: the content system, KOL and community programs, launches, and the campaigns that turn attention into signups and sales. Clients so far include AI and crypto apps, restaurants, home brands, sports media and executives.",
+    a: "I work as the marketing arm a team doesn't have yet: the plan, the content, launches, community programs and the report on the number we agreed. Clients so far include a Physical AI platform, AI and crypto apps, restaurants, a podcast, home brands, sports media and founders.",
   },
   {
     q: "Do you take projects or part-time work?",
-    a: "Both. Past projects include Tony Roma's, Bones & Burgers and Potters' Hub, and I have worked on the team at FanTV AI and at Crowwd Labs. I work from Noida, India, on IST.",
+    a: "Both. Right now I work with Cyberwave, The Culturegram and Bones & Burgers. Before that I was on the team at FanTV AI and at Crowwd Labs. I work from Noida, India, on IST.",
   },
   {
     q: "Where do the numbers come from?",
     a: "My own analytics screenshots and public pages like DefiLlama and Product Hunt. Each case page shows the screenshot and the dates it covers where I have them; Opaque Studio is the one case without a screenshot.",
+  },
+  {
+    q: "How do you use AI?",
+    a: "For the legwork: research, first drafts, edits, the sites and tools I build with Claude Code, and pulling the numbers. Strategy, client calls and the final version of anything with your name on it stay with me.",
   },
   {
     q: "What does it cost?",

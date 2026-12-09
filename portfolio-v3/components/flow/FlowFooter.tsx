@@ -9,7 +9,7 @@ const socials = [
   { href: "https://www.instagram.com/karansudsmm", label: "Instagram" },
 ];
 
-export default function FlowFooter({ ask = "Tell me what you are building." }: { ask?: string }) {
+export default function FlowFooter({ ask = "Got a number you need to hit? Tell me about it." }: { ask?: string }) {
   return (
     <footer className="fl-night">
       <div className="fl-shooting" aria-hidden="true"><i /><i /><i /></div>
