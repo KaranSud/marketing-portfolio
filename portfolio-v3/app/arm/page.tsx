@@ -20,11 +20,12 @@ export const metadata: Metadata = {
 };
 
 const NOTES: Note[] = [
-  { app: "Cyberwave", icon: "/Logos/Cyberwave.png", text: "1,018 sign-ups in November. October was 138.", href: "/work/cyberwave" },
+  { app: "Cyberwave", icon: "/Logos/Cyberwave-monogram.png", text: "1,018 sign-ups in November. October was 138.", href: "/work/cyberwave" },
   { app: "Fere AI", icon: "/Logos/fereai.jpg", text: "#2 Product of the Day on Product Hunt", href: "/work/fere" },
   { app: "FanTV AI", icon: "/Logos/FanTV-AI.jpg", text: "297.7K followers on X. We started at 70K.", href: "/work/fantv" },
   { app: "Tony Roma's", icon: "/Logos/Tony-Romas.jpg", text: "One creator reel reached 85K accounts", href: "/work/tony" },
-  { app: "The Culturegram", icon: "/Logos/Culturegram.png", text: "Season 2 is live, with OpenAI's first employee in Asia", href: "/work/culturegram" },
+  // The Culturegram has only a wide wordmark, which turns into a smudge at icon size; it leads "Right now" instead.
+  { app: "Bones & Burgers", icon: "/Logos/bones-and-burgers.jpg", text: "104K views on the top reel, no ad spend", href: "/work/bones" },
   { app: "Potters' Hub", icon: "/Logos/Potters-Hub.jpg", text: "₹20,000 in month one, from ₹3,500 of ads", href: "/work/potters" },
 ];
 

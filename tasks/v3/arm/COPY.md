@@ -14,7 +14,7 @@ Every number traces to lib/caseStudies.ts (live). Lines marked KARAN are placeho
   - Fere AI: #2 Product of the Day on Product Hunt
   - FanTV AI: 297.7K followers on X. We started at 70K.
   - Tony Roma's: one creator reel reached 85K accounts
-  - The Culturegram: Season 2 is live, with OpenAI's first employee in Asia
+  - Bones & Burgers: 104K views on the top reel, no ad spend (Culturegram's wide wordmark is unreadable at icon size)
   - Potters' Hub: ₹20,000 in month one, from ₹3,500 of ads
 - Phone hint: Tap to unlock. Home screen apps: Work, Clients, Built, AI, About, Call
 

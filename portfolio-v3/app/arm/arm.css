@@ -80,7 +80,7 @@
 }
 .ar-note:hover { background: rgba(255, 255, 255, 0.2); }
 .ar-note-icon { width: 28px; height: 28px; border-radius: 7px; overflow: hidden; background: #fff; display: grid; place-items: center; }
-.ar-note-icon img { width: 100%; height: 100%; object-fit: contain; }
+.ar-note-icon img { width: 100%; height: 100%; object-fit: contain; padding: 2px; }
 .ar-note-body { display: flex; flex-direction: column; min-width: 0; }
 .ar-note-body strong { font-weight: 500; }
 .ar-note-body span { color: rgba(255,255,255,.85); }
