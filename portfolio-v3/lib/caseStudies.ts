@@ -354,9 +354,9 @@ export const caseStudies: CaseStudy[] = [
     lede: "A pottery studio with no online sales. Month one: ₹20,000 in revenue from ₹3,500 of Meta ads, a 471% return.",
     channels: ["Instagram", "Meta Ads", "Shopify"],
     stats: [
-      { val: "₹20,000", label: "Month-one revenue from ₹3,500 of Meta ads (471%)" },
       { val: "243K", label: "Views in 90 days" },
       { val: "95.8%", label: "Of reel views from non-followers" },
+      { val: "₹20,000", label: "Month-one revenue from ₹3,500 of Meta ads (471%)" },
     ],
     situation:
       "Potters' Hub had a physical pottery studio and no online presence: no Shopify store, no digital revenue, and nothing built for discovery or sales online.",
