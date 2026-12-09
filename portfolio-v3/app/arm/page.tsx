@@ -19,14 +19,15 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
+// Strongest outcomes first: users, sign-ups and audience growth. Small-budget ad results stay off the phone
+// (Karan, 9 Dec 2026). Every line is in lib/caseStudies.ts.
 const NOTES: Note[] = [
-  { app: "Cyberwave", icon: "/Logos/Cyberwave-monogram.png", text: "1,018 sign-ups in November. October was 138.", href: "/work/cyberwave" },
-  { app: "Fere AI", icon: "/Logos/fereai.jpg", text: "#2 Product of the Day on Product Hunt", href: "/work/fere" },
-  { app: "FanTV AI", icon: "/Logos/FanTV-AI.jpg", text: "297.7K followers on X. We started at 70K.", href: "/work/fantv" },
-  { app: "Tony Roma's", icon: "/Logos/Tony-Romas.jpg", text: "One creator reel reached 85K accounts", href: "/work/tony" },
-  // The Culturegram has only a wide wordmark, which turns into a smudge at icon size; it leads "Right now" instead.
-  { app: "Bones & Burgers", icon: "/Logos/bones-and-burgers.jpg", text: "104K views on the top reel, no ad spend", href: "/work/bones" },
-  { app: "Potters' Hub", icon: "/Logos/Potters-Hub.jpg", text: "₹20,000 in month one, from ₹3,500 of ads", href: "/work/potters" },
+  { app: "Fere AI", icon: "/Logos/fereai.jpg", text: "12K+ sign-ups with zero paid budget. 7K+ monthly active traders.", href: "/work/fere" },
+  { app: "Cyberwave", icon: "/Logos/Cyberwave-monogram.png", text: "Sign-ups went from 138 in October to 1,018 in November.", href: "/work/cyberwave" },
+  { app: "FanTV AI", icon: "/Logos/FanTV-AI.jpg", text: "297.7K followers on X, up from 70K. 150K+ in the community.", href: "/work/fantv" },
+  { app: "Tony Roma's", icon: "/Logos/Tony-Romas.jpg", text: "678.5K organic Facebook views in eight months.", href: "/work/tony" },
+  { app: "Novaswap", icon: "/Logos/Novaswap.jpg", text: "$800K+ in organic trading volume in three months.", href: "/work/novaswap" },
+  { app: "Defx", icon: "/Logos/defx-logomark.png", text: "Active traders from about 50 to about 350.", href: "/work/defx" },
 ];
 
 const APPS: App[] = [

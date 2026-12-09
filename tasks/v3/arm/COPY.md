@@ -9,13 +9,13 @@ Every number traces to lib/caseStudies.ts (live). Lines marked KARAN are placeho
 - Name behind the phone: Karan Sud
 - Right: Your extended marketing arm
 - Under the photo: Engineer turned marketer, based in Noida. (KARAN: swap for a real line a client or ex-boss said about you, like Isha's "cool cat" quote)
-- Phone lock screen, notifications arrive one by one (all sourced):
-  - Cyberwave: 1,018 sign-ups in November. October was 138.
-  - Fere AI: #2 Product of the Day on Product Hunt
-  - FanTV AI: 297.7K followers on X. We started at 70K.
-  - Tony Roma's: one creator reel reached 85K accounts
-  - Bones & Burgers: 104K views on the top reel, no ad spend (Culturegram's wide wordmark is unreadable at icon size)
-  - Potters' Hub: ₹20,000 in month one, from ₹3,500 of ads
+- Phone lock screen, notifications arrive one by one, strongest outcome first (users, sign-ups, audience; no small-budget ad results):
+  - Fere AI: 12K+ sign-ups with zero paid budget. 7K+ monthly active traders.
+  - Cyberwave: Sign-ups went from 138 in October to 1,018 in November.
+  - FanTV AI: 297.7K followers on X, up from 70K. 150K+ in the community.
+  - Tony Roma's: 678.5K organic Facebook views in eight months.
+  - Novaswap: $800K+ in organic trading volume in three months.
+  - Defx: Active traders from about 50 to about 350.
 - Phone hint: Tap to unlock. Home screen apps: Work, Clients, Built, AI, About, Call
 
 ## Intro (big text, reveals as you scroll)
