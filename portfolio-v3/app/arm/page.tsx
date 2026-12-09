@@ -19,15 +19,13 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-// Strongest outcomes first: users, sign-ups and audience growth. Small-budget ad results stay off the phone
+// Four strongest outcomes, best on top once the screen settles: users, sign-ups and audience growth. Small-budget ad results stay off the phone
 // (Karan, 9 Dec 2026). Every line is in lib/caseStudies.ts.
 const NOTES: Note[] = [
   { app: "Fere AI", icon: "/Logos/fereai.jpg", text: "12K+ sign-ups with zero paid budget. 7K+ monthly active traders.", href: "/work/fere" },
   { app: "Cyberwave", icon: "/Logos/Cyberwave-monogram.png", text: "Sign-ups went from 138 in October to 1,018 in November.", href: "/work/cyberwave" },
   { app: "FanTV AI", icon: "/Logos/FanTV-AI.jpg", text: "297.7K followers on X, up from 70K. 150K+ in the community.", href: "/work/fantv" },
   { app: "Tony Roma's", icon: "/Logos/Tony-Romas.jpg", text: "678.5K organic Facebook views in eight months.", href: "/work/tony" },
-  { app: "Novaswap", icon: "/Logos/Novaswap.jpg", text: "$800K+ in organic trading volume in three months.", href: "/work/novaswap" },
-  { app: "Defx", icon: "/Logos/defx-logomark.png", text: "Active traders from about 50 to about 350.", href: "/work/defx" },
 ];
 
 const APPS: App[] = [

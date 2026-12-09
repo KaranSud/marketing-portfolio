@@ -9,13 +9,11 @@ Every number traces to lib/caseStudies.ts (live). Lines marked KARAN are placeho
 - Name behind the phone: Karan Sud
 - Right: Your extended marketing arm
 - Under the photo: Engineer turned marketer, based in Noida. (KARAN: swap for a real line a client or ex-boss said about you, like Isha's "cool cat" quote)
-- Phone lock screen, notifications arrive one by one, strongest outcome first (users, sign-ups, audience; no small-budget ad results):
+- Phone lock screen, four notifications, settling with the strongest on top (users, sign-ups, audience; no small-budget ad results):
   - Fere AI: 12K+ sign-ups with zero paid budget. 7K+ monthly active traders.
   - Cyberwave: Sign-ups went from 138 in October to 1,018 in November.
   - FanTV AI: 297.7K followers on X, up from 70K. 150K+ in the community.
   - Tony Roma's: 678.5K organic Facebook views in eight months.
-  - Novaswap: $800K+ in organic trading volume in three months.
-  - Defx: Active traders from about 50 to about 350.
 - Phone hint: Tap to unlock. Home screen apps: Work, Clients, Built, AI, About, Call
 
 ## Intro (big text, reveals as you scroll)

@@ -6,8 +6,6 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-const SHOW = 4;
-
 export type Note = { app: string; icon: string; text: string; href: string };
 export type App = { label: string; href: string; glyph: keyof typeof GLYPHS };
 
@@ -51,11 +49,11 @@ export function Phone({ notes, apps }: { notes: Note[]; apps: App[] }) {
   const [open, setOpen] = useState(false);
   const wrap = useRef<HTMLDivElement>(null);
 
+  // Notes arrive from the last to the first, so the screen settles with the strongest result on top.
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setShown(SHOW); return; }
-    // One new result every 1.1 s until the screen is full, then one every 3 s, round and round.
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setShown(notes.length); return; }
     let i = 0, t: ReturnType<typeof setTimeout>;
-    const tick = () => { i += 1; setShown(i); t = setTimeout(tick, i < SHOW ? 1100 : 3000); };
+    const tick = () => { i += 1; setShown(i); if (i < notes.length) t = setTimeout(tick, 1000); };
     t = setTimeout(tick, 600);
     return () => clearTimeout(t);
   }, [notes.length]);
@@ -76,8 +74,7 @@ export function Phone({ notes, apps }: { notes: Note[]; apps: App[] }) {
     return () => { removeEventListener("pointermove", move); cancelAnimationFrame(raf); };
   }, []);
 
-  // The newest four, newest on top; a note's key is its arrival number so a repeat animates in again.
-  const list = Array.from({ length: Math.min(shown, SHOW) }, (_, k) => shown - 1 - k).map((n) => ({ n, ...notes[n % notes.length] }));
+  const list = notes.slice(notes.length - shown);
   return (
     <div className="ar-phone-stage">
       <div className="ar-phone" ref={wrap}>
@@ -89,7 +86,7 @@ export function Phone({ notes, apps }: { notes: Note[]; apps: App[] }) {
               <p className="ar-lock-time" suppressHydrationWarning>{time || "09:41"}</p>
               <ul className="ar-notes" aria-live="polite">
                 {list.map((n) => (
-                  <li key={n.n}>
+                  <li key={n.app}>
                     <a href={n.href} className="ar-note">
                       <span className="ar-note-icon"><Image src={n.icon} alt="" width={28} height={28} sizes="28px" quality={85} /></span>
                       <span className="ar-note-body"><strong>{n.app}</strong><span>{n.text}</span></span>
