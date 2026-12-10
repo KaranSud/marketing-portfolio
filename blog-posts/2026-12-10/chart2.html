@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic AI Readiness Audit: Stuck vs. Shipping</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --color-accent: #DC2626;
+    --color-text: #0F172A;
+    --color-secondary: #475569;
+    --color-muted: #94A3B8;
+    --color-mid: #64748B;
+    --color-bg: #FFFFFF;
+    --color-grid: #E2E8F0;
+    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --color-text: #F1F5F9;
+      --color-secondary: #94A3B8;
+      --color-bg: #0F172A;
+      --color-grid: #1E293B;
+    }
+  }
+  :root[data-theme="dark"] {
+    --color-text: #F1F5F9;
+    --color-secondary: #94A3B8;
+    --color-bg: #0F172A;
+    --color-grid: #1E293B;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--color-bg);
+    font-family: var(--font);
+    padding: 24px 16px;
+    color: var(--color-text);
+  }
+  .chart-container {
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  h2 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--color-secondary);
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+  .canvas-wrap {
+    position: relative;
+    height: 340px;
+  }
+  .source {
+    font-size: 11px;
+    color: var(--color-muted);
+    margin-top: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="chart-container">
+  <h2>Readiness audit: pilot-stuck vs. production-shipping teams</h2>
+  <p class="subtitle">Scored 0–10 across five foundation dimensions. The gap between deploying and running autonomous campaigns lives in the red areas below.</p>
+  <div class="canvas-wrap">
+    <canvas id="chart"></canvas>
+  </div>
+  <p class="source">Framework derived from Gartner Martech Survey (Oct 2025), Supermetrics Marketing Data Report (Feb 2026), and BCG CMO Survey (Jun 2026). Scores are illustrative composites from reported capability gaps.</p>
+</div>
+<script>
+const ctx = document.getElementById('chart').getContext('2d');
+new Chart(ctx, {
+  type: 'radar',
+  data: {
+    labels: [
+      'Data unification',
+      'Workflow documentation',
+      'Governance policy',
+      'Named accountability',
+      'Measurement capability'
+    ],
+    datasets: [
+      {
+        label: 'Production-shipping teams (8%)',
+        data: [8.5, 7.8, 8.2, 9.0, 7.5],
+        fill: true,
+        backgroundColor: 'rgba(71, 85, 105, 0.15)',
+        borderColor: '#475569',
+        borderWidth: 2.5,
+        pointBackgroundColor: '#475569',
+        pointRadius: 4
+      },
+      {
+        label: 'Pilot-stuck teams (81%)',
+        data: [3.2, 2.8, 2.1, 3.5, 2.6],
+        fill: true,
+        backgroundColor: 'rgba(220, 38, 38, 0.12)',
+        borderColor: '#DC2626',
+        borderWidth: 2.5,
+        pointBackgroundColor: '#DC2626',
+        pointRadius: 4
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    plugins: {
+      legend: {
+        position: 'bottom',
+        labels: {
+          color: '#64748B',
+          font: { size: 12, family: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" },
+          padding: 16,
+          boxWidth: 14,
+          boxHeight: 14
+        }
+      }
+    },
+    scales: {
+      r: {
+        min: 0,
+        max: 10,
+        ticks: {
+          stepSize: 2,
+          color: '#94A3B8',
+          font: { size: 11 },
+          backdropColor: 'transparent'
+        },
+        grid: { color: '#E2E8F0' },
+        angleLines: { color: '#E2E8F0' },
+        pointLabels: {
+          color: '#475569',
+          font: { size: 12, family: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" }
+        }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+1/ 81% of marketing teams have deployed AI agents. 45% say those agents are already failing. That is not a technology problem. It is a readiness problem nobody wants to admit.
+
+2/ BCG surveyed 300 CMOs in 2026. 96% say AI is transforming marketing end-to-end. Only 8% are actually running campaigns where multiple AI agents work autonomously. 92% believe a transformation they are not part of.
+
+3/ Gartner's 2026 CMO Spend Survey: CMOs now allocate 15.3% of budgets to AI. Only 30% report organizational readiness to scale what they are buying. 70% are funding tools they cannot yet fully deploy.
+
+4/ The commercial pressure is real. PHD and WARC project AI agents will influence $944 billion in global consumer spending in 2026, rising to $3.35 trillion by 2030. That deadline makes the readiness problem worse, not irrelevant.
+
+5/ By 2028, Gartner predicts 60% of brands will use agentic AI for one-to-one customer interactions. That is two years from now. Organizations stuck at the pilot stage do not have much runway left.
+
+6/ Here is why 45% are disappointed: they deploy before the foundation is ready. Data fragmentation, workflow debt, and no governance policy. The agent executes the chaos faster. The chaos does not go away.
+
+7/ The pilot that never ships follows a predictable pattern. One person owned the entire chain during the test. They cleaned the data. They checked every output. They handled edge cases manually. That person is not available at scale.
+
+8/ When the pilot hits production, the agent runs against the real data infrastructure. Inconsistent. Incomplete. Stale in places. The vendor is not at fault. The organization tested under ideal conditions they could not replicate.
+
+9/ What separates the 8% who ship from the 92% who pilot: sequence. They ran the readiness audit before the purchase. They mapped data flows, documented informal workflow steps, and set governance thresholds before anything deployed.
+
+10/ Four questions before you buy another agent. 1: Can you unify customer data right now, without a migration project? 2: Can you document every workflow step, including the informal ones a human does quietly?
+
+11/ 3: Do you have a written decision threshold policy covering spend, audience size, content sensitivity, and message frequency? 4: Is there a named individual accountable for the agent's outputs after go-live? If two or more are no, build first.
+
+12/ Gartner predicts over 40% of agentic AI projects will be canceled by end of 2027 due to escalating costs and unclear business value. These are not technology failures. They are readiness failures that started with a purchase that happened too early.
+
+13/ 60% of brands will use agentic AI by 2028. 40% of the projects launched to get there will be canceled before they arrive. Both things will happen at the same time, in the same industry.
+
+14/ Speed without sequence is not an advantage in AI marketing automation. It is an audit trail of avoidable costs. The 8% running autonomous campaigns did not move faster. They were honest about where they were starting.
+
+15/ Full breakdown: AI marketing automation's agentic wave has a 40% failure rate — link in bio. Follow @karansud for more.

@@ -1,0 +1,5 @@
+Pexels photo ID: N/A (api.pexels.com blocked by network egress policy during generation)
+Source URL: https://www.pexels.com/search/server+room+control+room+industrial/
+License: Pexels license (free to use)
+Alt text: A dimly lit industrial control room with rows of equipment panels and status lights, shot from a low angle with blue and amber lighting, emphasizing the gap between infrastructure and operation.
+Rationale: Industrial control room photography grounds the post's argument that agentic AI marketing fails not because of bad technology but because of broken operational foundations. The contrast of complex equipment and ambient light mirrors the gap between high AI investment and low organizational readiness. Avoids AI brain graphics, robot hands, and suited people pointing at laptops. For manual replacement: search Pexels for "control room" or "industrial automation panel" and pick an editorial shot with architectural framing.

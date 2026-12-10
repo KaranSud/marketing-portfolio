@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agentic AI: Deployment vs Readiness Gap</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+  :root {
+    --color-accent: #DC2626;
+    --color-text: #0F172A;
+    --color-secondary: #475569;
+    --color-muted: #94A3B8;
+    --color-mid: #64748B;
+    --color-bg: #FFFFFF;
+    --color-grid: #E2E8F0;
+    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --color-text: #F1F5F9;
+      --color-secondary: #94A3B8;
+      --color-bg: #0F172A;
+      --color-grid: #1E293B;
+    }
+  }
+  :root[data-theme="dark"] {
+    --color-text: #F1F5F9;
+    --color-secondary: #94A3B8;
+    --color-bg: #0F172A;
+    --color-grid: #1E293B;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--color-bg);
+    font-family: var(--font);
+    padding: 24px 16px;
+    color: var(--color-text);
+  }
+  .chart-container {
+    max-width: 720px;
+    margin: 0 auto;
+  }
+  h2 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: 4px;
+    line-height: 1.3;
+  }
+  .subtitle {
+    font-size: 12px;
+    color: var(--color-secondary);
+    margin-bottom: 20px;
+    line-height: 1.4;
+  }
+  .canvas-wrap {
+    position: relative;
+    height: 300px;
+  }
+  .source {
+    font-size: 11px;
+    color: var(--color-muted);
+    margin-top: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="chart-container">
+  <h2>Agentic AI marketing deployment vs. organizational readiness, 2024–2028</h2>
+  <p class="subtitle">Share of marketing technology leaders (%). The gap between deploying and ready is where the 45% disappointment rate lives.</p>
+  <div class="canvas-wrap">
+    <canvas id="chart"></canvas>
+  </div>
+  <p class="source">Sources: Gartner CMO Spend Survey 2026 (n=401); Gartner Martech Survey Oct 2025 (n=413); Gartner Marketing Predictions 2026. 2027–2028 figures are projections based on Gartner forecasts.</p>
+</div>
+<script>
+const ctx = document.getElementById('chart').getContext('2d');
+new Chart(ctx, {
+  type: 'line',
+  data: {
+    labels: ['2024', '2025', '2026', '2027 (proj)', '2028 (proj)'],
+    datasets: [
+      {
+        label: 'Organizations deploying/piloting agentic AI',
+        data: [42, 61, 81, 87, 92],
+        fill: true,
+        backgroundColor: 'rgba(220, 38, 38, 0.10)',
+        borderColor: '#DC2626',
+        borderWidth: 2.5,
+        pointBackgroundColor: '#DC2626',
+        pointRadius: 4,
+        tension: 0.35
+      },
+      {
+        label: 'Organizations with foundations ready to scale',
+        data: [28, 33, 40, 45, 52],
+        fill: true,
+        backgroundColor: 'rgba(71, 85, 105, 0.10)',
+        borderColor: '#475569',
+        borderWidth: 2.5,
+        pointBackgroundColor: '#475569',
+        pointRadius: 4,
+        tension: 0.35
+      }
+    ]
+  },
+  options: {
+    responsive: true,
+    maintainAspectRatio: false,
+    interaction: { mode: 'index', intersect: false },
+    plugins: {
+      legend: {
+        position: 'bottom',
+        labels: {
+          color: '#64748B',
+          font: { size: 12, family: "-apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" },
+          padding: 16,
+          boxWidth: 14,
+          boxHeight: 14
+        }
+      },
+      tooltip: {
+        callbacks: {
+          label: ctx => ` ${ctx.dataset.label}: ${ctx.parsed.y}%`
+        }
+      }
+    },
+    scales: {
+      x: {
+        grid: { color: '#E2E8F0' },
+        ticks: { color: '#64748B', font: { size: 12 } }
+      },
+      y: {
+        min: 0,
+        max: 100,
+        grid: { color: '#E2E8F0' },
+        ticks: {
+          color: '#64748B',
+          font: { size: 12 },
+          callback: v => v + '%'
+        }
+      }
+    }
+  }
+});
+</script>
+</body>
+</html>

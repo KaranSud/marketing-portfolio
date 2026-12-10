@@ -61,4 +61,5 @@ export const hooks: Record<string, Hook> = {
   "marketing-mix-modeling-just-got-cheaper-thats-the-problem": { stat: "39%", line: "of marketing teams run all three measurement layers", viz: { kind: "pct", value: 39 } },
   "ai-social-media-marketings-purchase-intent-problem": { stat: "53%", line: "of consumers avoid brands they know use AI on social", viz: { kind: "pct", value: 53 } },
   "ai-marketing-tools-fail-when-your-data-foundation-does": { stat: "45%", line: "of vendor AI agents fail to meet promised performance", viz: { kind: "pct", value: 45 } },
+  "ai-marketing-automations-agentic-wave-has-a-40-failure-rate": { stat: "45%", line: "of AI agent deployments fail to meet vendor promises", viz: { kind: "pct", value: 45 } },
 };

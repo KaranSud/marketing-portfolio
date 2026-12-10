@@ -439,5 +439,14 @@
       "dumbbell",
       "vertical bar"
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "slug": "ai-marketing-automations-agentic-wave-has-a-40-failure-rate",
+    "title": "AI marketing automation's agentic wave has a 40% failure rate",
+    "chart_types": [
+      "line",
+      "radar"
+    ]
   }
 ]
