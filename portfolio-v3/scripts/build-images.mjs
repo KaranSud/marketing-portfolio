@@ -8,7 +8,7 @@ import { existsSync, mkdirSync, readdirSync, statSync, copyFileSync, writeFileSy
 import { dirname, join, relative, extname } from "node:path";
 
 const WIDTHS = [128, 200, 256, 384, 640, 828, 1200, 1920]; // images.imageSizes + deviceSizes in next.config
-const QUALITIES = [75, 85]; // next/image quality; AVIF is encoded 20 lower, as Next's own optimizer does
+const QUALITIES = [75, 85]; // next/image quality; AVIF is encoded 33 lower, which matches the file sizes Vercel served (measured 11 Dec 2026)
 const OUT = "out";
 const CACHE = ".cache/img";
 const WORKERS = Number(process.env.IMG_WORKERS || 3);
@@ -60,14 +60,14 @@ const queue = jobs.filter((j) => j.first);
 const dups = jobs.filter((j) => !j.first);
 
 async function run(j) {
-  const id = createHash("sha1").update(`${j.s.url}|${j.st.mtimeMs}|${j.st.size}|${j.eff}|${j.q}|next`).digest("hex");
+  const id = createHash("sha1").update(`${j.s.url}|${j.st.mtimeMs}|${j.st.size}|${j.eff}|${j.q}|vercel`).digest("hex");
   const c = join(CACHE, id.slice(0, 2), id + ".avif");
   mkdirSync(dirname(j.target), { recursive: true });
   if (existsSync(c)) { copyFileSync(c, j.target); cached++; }
   else {
     try {
       mkdirSync(dirname(c), { recursive: true });
-      await sharp(j.s.file, { failOn: "none" }).rotate().resize({ width: j.eff, withoutEnlargement: true }).avif({ quality: j.q - 20, effort: 3 }).toFile(c);
+      await sharp(j.s.file, { failOn: "none" }).rotate().resize({ width: j.eff, withoutEnlargement: true }).avif({ quality: j.q - 33, effort: 4 }).toFile(c);
       copyFileSync(c, j.target); encoded++;
     } catch (e) { failed.push(`${j.s.url} w${j.w} q${j.q}: ${e.message}`); return; }
   }
