@@ -29,7 +29,7 @@ const jetbrainsMono = JetBrains_Mono({
   preload: false,
 });
 
-const siteUrl = "https://karan-sud-portfolio.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://karan-sud-portfolio.vercel.app";
 const description =
   "Karan Sud, growth and content marketing for brands and founders. Case studies with public numbers, the tools he builds, and how to book a call.";
 
@@ -68,7 +68,9 @@ export const viewport: Viewport = {
 
 const imageFallback =
   "document.addEventListener('error',function(e){var i=e.target;if(!i||i.tagName!=='IMG')return;" +
-  "var s=i.currentSrc||i.src||'';if(s.indexOf('/_next/image')<0)return;" +
+  "var s=i.currentSrc||i.src||'';var m=s.match(/\\/_i\\/w\\d+q\\d+(\\/[^?#]*)\\.avif/);" +
+  "if(m){i.removeAttribute('srcset');i.removeAttribute('sizes');i.src=decodeURI(m[1]);return}" +
+  "if(s.indexOf('/_next/image')<0)return;" +
   "var u=new URL(s,location.href).searchParams.get('url');if(!u)return;" +
   "i.removeAttribute('srcset');i.removeAttribute('sizes');i.src=u},true)";
 

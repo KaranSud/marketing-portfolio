@@ -1,7 +1,7 @@
 import { marked } from "marked";
 import { getAllPosts, getPost } from "@/lib/blog";
 
-const SITE = "https://karan-sud-portfolio.vercel.app";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://karan-sud-portfolio.vercel.app";
 
 export const dynamic = "force-static";
 

@@ -1,6 +1,8 @@
 import { getPost, getSlugs } from "@/lib/blog";
 import { articleHeader, HEADER_SIZE } from "@/lib/articleHeader";
 
+
+export const dynamic = "force-static";
 export const size = HEADER_SIZE;
 export const contentType = "image/png";
 export const alt = "The key number from the article, with Karan Sud";

@@ -1,0 +1,26 @@
+/* /testimonial: two columns, taps on the left, the testimonial on the right; stacked on phones. */
+.tm { padding: clamp(40px, 8vh, 96px) var(--pad); }
+.tm-grid { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: start; }
+.tm h1 { margin: 0; font-size: clamp(30px, 4vw, 46px); font-weight: 300; line-height: 1.08; letter-spacing: -0.02em; }
+.tm-lede { margin: 16px 0 0; color: var(--mute); font-size: 17px; }
+.tm fieldset { border: 0; padding: 0; margin: 36px 0 0; min-width: 0; }
+.tm legend { padding: 0; margin-bottom: 14px; font-size: 17px; }
+.tm small { color: var(--mute); font-size: 14px; margin-left: 6px; }
+.tm-chips { display: flex; flex-wrap: wrap; gap: 10px; }
+.tm-chips button { font: inherit; font-size: 16px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(239, 237, 230, 0.28); background: none; color: var(--ink); cursor: pointer; }
+.tm-chips button:hover { border-color: var(--sage); }
+.tm-chips button[aria-pressed="true"] { background: var(--sage); border-color: var(--sage); color: #0a0b0a; }
+.tm input, .tm textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 17px; color: var(--ink); background: rgba(239, 237, 230, 0.06); border: 1px solid var(--faint); border-radius: 10px; padding: 12px 14px; }
+.tm textarea { font-size: 20px; line-height: 1.45; resize: vertical; padding: 18px; }
+.tm ::placeholder { color: var(--mute); opacity: 1; }
+.tm-out { position: sticky; top: 40px; }
+.tm-out-label { display: block; margin-bottom: 14px; font-size: 17px; }
+.tm-who { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 16px 0; }
+.tm-who label { font-size: 14px; color: var(--mute); display: grid; gap: 6px; }
+.tm-send { font: inherit; font-size: 17px; font-weight: 500; width: 100%; min-height: 52px; border: 0; border-radius: 999px; background: var(--ink); color: #0a0b0a; cursor: pointer; }
+.tm-send:disabled { opacity: 0.35; cursor: default; }
+.tm-link { font: inherit; font-size: 14px; padding: 8px 0; border: 0; background: none; color: var(--mute); text-decoration: underline; cursor: pointer; }
+.tm-small { margin: 14px 0 0; font-size: 14px; line-height: 1.5; color: var(--mute); }
+.tm-small a { text-decoration: underline; color: var(--ink); }
+.tm-note { min-height: 24px; margin: 12px 0 0; color: var(--sage); }
+@media (max-width: 760px) { .tm-grid { grid-template-columns: 1fr; } .tm-out { position: static; } }

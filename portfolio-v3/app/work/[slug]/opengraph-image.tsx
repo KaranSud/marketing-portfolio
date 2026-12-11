@@ -1,6 +1,8 @@
 import { caseStudies, getCase } from "@/lib/caseStudies";
 import { articleHeader, HEADER_SIZE } from "@/lib/articleHeader";
 
+
+export const dynamic = "force-static";
 // Share image for a case page: the case's first number (from caseStudies.ts) in the article-header card.
 // A case with no numbers shows the client name and the kind of work.
 export const size = HEADER_SIZE;

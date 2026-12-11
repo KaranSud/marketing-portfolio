@@ -99,9 +99,12 @@
 .ar-app:hover span { background: var(--sage); transform: translateY(-2px); }
 .ar-home .ar-unlock { margin-top: auto; }
 .ar-hero-left, .ar-hero-right { position: absolute; z-index: 3; bottom: 40px; }
-.ar-hero-left { left: var(--pad); display: flex; flex-direction: column; gap: 10px; max-width: 200px; }
+.ar-hero-left { left: var(--pad); display: flex; flex-direction: column; gap: 12px; max-width: 220px; }
 .ar-hero-left img { width: 120px; height: auto; border-radius: 4px; filter: grayscale(1); }
 .ar-hero-left p { margin: 0; font-size: 13px; line-height: 1.35; color: var(--mute); }
+.ar-hero-left .ar-quote { margin: 0 0 10px; }
+.ar-hero-left .ar-quote p { font-size: 20px; line-height: 1.2; color: var(--ink); text-wrap: balance; }
+.ar-quote cite { font-style: normal; font-size: 13px; color: var(--mute); }
 .ar-hero-right { right: var(--pad); text-align: right; max-width: 380px; }
 .ar-hero-right h1 { margin: 0; font-size: clamp(28px, 3.2vw, 46px); font-weight: 300; line-height: 1.05; letter-spacing: -0.02em; }
 .ar-hero-right p { margin: 10px 0 0; color: var(--mute); font-size: 15px; }

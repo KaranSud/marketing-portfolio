@@ -11,7 +11,7 @@ import ChartFrames from "@/components/flow/ChartFrames";
 import { getPost, getSlugs } from "@/lib/blog";
 import { hooks } from "@/lib/hooks";
 
-const SITE = "https://karan-sud-portfolio.vercel.app";
+const SITE = process.env.NEXT_PUBLIC_SITE_URL ?? "https://karan-sud-portfolio.vercel.app";
 
 export function generateStaticParams() {
   return getSlugs().map((slug) => ({ slug }));

@@ -121,7 +121,13 @@ export default function ArmPage() {
           <Phone notes={NOTES} apps={APPS} />
           <div className="ar-hero-left">
             <Image src="/karan.jpg" alt="Karan Sud" width={400} height={400} sizes="140px" quality={85} priority />
-            <p>Engineer turned marketer, based in Noida.</p>
+            <div>
+              <blockquote className="ar-quote">
+                <p>&ldquo;To create is to live twice.&rdquo;</p>
+                <cite>Albert Camus</cite>
+              </blockquote>
+              <p>Engineer turned marketer, based in Noida.</p>
+            </div>
           </div>
           <div className="ar-hero-right">
             <h1 id="ar-title">Your extended marketing arm</h1>

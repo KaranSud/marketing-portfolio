@@ -1,7 +1,7 @@
 import { caseStudies } from "@/lib/caseStudies";
 import { faqs } from "@/lib/faqs";
 
-const siteUrl = "https://karan-sud-portfolio.vercel.app";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://karan-sud-portfolio.vercel.app";
 
 export default function JsonLd() {
   const graph = {

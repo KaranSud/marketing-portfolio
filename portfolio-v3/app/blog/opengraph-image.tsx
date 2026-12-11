@@ -1,6 +1,8 @@
 import { getAllPosts } from "@/lib/blog";
 import { articleHeader, HEADER_SIZE } from "@/lib/articleHeader";
 
+
+export const dynamic = "force-static";
 // Share image for the blog index: how many essays there are, in the article-header card.
 export const size = HEADER_SIZE;
 export const contentType = "image/png";
