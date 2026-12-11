@@ -11,4 +11,6 @@ node scripts/build-images.mjs
 v=$(find out/_i -type f | wc -l); [ "$v" -gt 5000 ] || { echo "Image variants missing from out/_i: $v"; exit 1; }
 n=$(find out -type f | wc -l); [ "$n" -lt 20000 ] || { echo "Too many files for Pages: $n"; exit 1; }
 # wrangler 3: newer 4.x turns a Pages deploy into a Workers build and rewrites the repo config.
-cd /tmp && npx --yes wrangler@3 pages deploy "$OLDPWD/out" --project-name karansud --branch main --commit-dirty=true
+# Runs from a fresh private folder so npm and wrangler read no config but their own.
+out="$PWD/out"; d=$(mktemp -d); trap 'rm -rf "$d"' EXIT; cd "$d"; echo '{}' > package.json
+npx --yes wrangler@3 pages deploy "$out" --project-name karansud --branch main --commit-dirty=true
