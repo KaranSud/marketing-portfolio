@@ -8,5 +8,7 @@ export CF_STATIC=1 NEXT_PUBLIC_SITE_URL="${NEXT_PUBLIC_SITE_URL:-https://karansu
 npx tsc --noEmit
 npx next build --webpack
 node scripts/build-images.mjs
+v=$(find out/_i -type f | wc -l); [ "$v" -gt 5000 ] || { echo "Image variants missing from out/_i: $v"; exit 1; }
 n=$(find out -type f | wc -l); [ "$n" -lt 20000 ] || { echo "Too many files for Pages: $n"; exit 1; }
-npx wrangler@4 pages deploy out --project-name karansud --branch main --commit-dirty=true
+# wrangler 3: newer 4.x turns a Pages deploy into a Workers build and rewrites the repo config.
+cd /tmp && npx --yes wrangler@3 pages deploy "$OLDPWD/out" --project-name karansud --branch main --commit-dirty=true
