@@ -10,13 +10,13 @@ import { posts } from "@/lib/posts";
 import { imageSize } from "@/lib/imageSize";
 import "./arm.css";
 
-// /arm: a second take on the home page, positioned as an extended marketing arm. Copy and sources:
+// /arm: a second take on the home page, positioned as a builder of content and growth engines. Copy and sources:
 // tasks/v3/arm/COPY.md. Every number comes from lib/caseStudies.ts. Not indexed until Karan approves it.
 const sans = Hanken_Grotesk({ subsets: ["latin"], weight: ["300", "400", "500"], variable: "--ar-sans" });
 
 export const metadata: Metadata = {
-  title: "Karan Sud, your extended marketing arm",
-  description: "Growth, content and launches for brands and founders, run end to end by one person with AI doing the legwork.",
+  title: "Karan Sud, content and growth engines for early stage brands and busy founders",
+  description: "I build the content and the engines that grow it, for early stage brands and busy founders: strategy, content, campaigns, sites and funnels.",
   robots: { index: false, follow: false },
 };
 
@@ -39,7 +39,7 @@ const APPS: App[] = [
 ];
 
 const INTRO =
-  "Hi, I'm Karan. I studied mechanical engineering and ended up running marketing for other people's companies, which turned out to be the same job: find what's broken and prove the fix worked. For five years I've done that for AI apps, restaurants, founders and a robotics platform. Today I work as the marketing arm a team doesn't have yet. You give me the number. I do the work and report back on it.";
+  "Hi, I'm Karan. I studied mechanical engineering and ended up running marketing for other people's companies, which turned out to be the same job: find what's broken and prove the fix worked. For five years I've done that for AI apps, restaurants, founders and a robotics platform. Today I build content and growth engines for early stage brands and busy founders. You give me the number. I do the work and report back on it.";
 
 const NOW = [
   { key: "cyberwave", name: "Cyberwave", line: "Marketing and growth for a Physical AI platform since June. We give hackathon builders product credits to spend on the platform. November brought 1,018 sign-ups." },
@@ -130,8 +130,8 @@ export default function ArmPage() {
             </div>
           </div>
           <div className="ar-hero-right">
-            <h1 id="ar-title">Your extended marketing arm</h1>
-            <p>Growth, content and launches for brands and founders.</p>
+            <h1 id="ar-title">I build the content and the engines that grow it</h1>
+            <p>For early stage brands and busy founders, from the first post to paying customers.</p>
           </div>
         </section>
 
