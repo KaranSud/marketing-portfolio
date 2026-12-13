@@ -166,7 +166,9 @@ dirs.forEach((day, i) => {
   ].join("\n");
 
   const outFile = path.join(CONTENT_DIR, `${slug}.md`);
-  const next = frontmatter + body + "\n";
+  // Karan's rule: no em or en dashes on the site. A spaced dash becomes a comma, an unspaced one a comma and space.
+  const undash = (t) => t.replace(/\s+[\u2014\u2013]\s+/g, ", ").replace(/[\u2014]/g, ", ");
+  const next = undash(frontmatter + body) + "\n";
   const prev = fs.existsSync(outFile) ? fs.readFileSync(outFile, "utf8") : null;
 
   if (prev === next) {

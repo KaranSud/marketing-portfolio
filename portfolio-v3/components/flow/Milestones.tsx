@@ -18,11 +18,12 @@ export default function Milestones() {
   const ref = useRef<HTMLDivElement>(null);
   const [shown, setShown] = useState(0);
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setShown(items.length); return; }
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let t: ReturnType<typeof setInterval> | undefined;
     const io = new IntersectionObserver(([e]) => {
       if (!e.isIntersecting) return;
       io.disconnect();
+      if (reduce) { setShown(items.length); return; }
       t = setInterval(() => setShown((n) => { if (n + 1 >= items.length && t) clearInterval(t); return Math.min(items.length, n + 1); }), 420);
     }, { threshold: 0.35 });
     io.observe(ref.current!);

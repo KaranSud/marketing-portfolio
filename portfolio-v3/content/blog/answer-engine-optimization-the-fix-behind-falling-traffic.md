@@ -9,7 +9,7 @@ source: "blog-posts/2026-08-17"
 ---
 *Your organic ranking no longer guarantees traffic. Here's the new playbook.*
 
-![Aerial view of an empty multi-lane highway stretching toward the horizon, with faint lane markings and no traffic visible — a visual metaphor for organic search traffic declining even as the infrastructure remains intact](/blog/answer-engine-optimization-the-fix-behind-falling-traffic/hero.jpg)
+![Aerial view of an empty multi-lane highway stretching toward the horizon, with faint lane markings and no traffic visible, a visual metaphor for organic search traffic declining even as the infrastructure remains intact](/blog/answer-engine-optimization-the-fix-behind-falling-traffic/hero.jpg)
 
 ## The Rankings Are Fine. The Clicks Are Not.
 

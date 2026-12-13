@@ -59,8 +59,6 @@ const GROUPS = [
 ];
 const NAMES: Record<string, string> = { fantv: "FanTV AI", fere: "Fere AI", novaswap: "Novaswap", bima: "BimaBTC", prashan: "Prashan Agarwal", mohaimina: "Mohaimina Haque", tony: "Tony Roma's", bones: "Bones & Burgers", opaque: "Opaque Studio", potters: "Potters' Hub" };
 
-// Deterministic stars for the night footer.
-const stars = Array.from({ length: 70 }, (_, i) => ({ x: (i * 37.7) % 100, y: (i * 61.3) % 100, d: (i % 7) * 0.6 }));
 
 export default function FlowHome() {
   const wall = wallPosts();
@@ -77,10 +75,10 @@ export default function FlowHome() {
             <div className="fl-hero-main">
               <h1 id="fl-title">
                 <span>Hi, I&apos;m Karan Sud.</span>
-                <span className="fl-h1-sub">Your extended marketing arm.</span>
+                <span className="fl-h1-sub">I build content and growth engines.</span>
               </h1>
               <div className="fl-facts">
-                <div><span>Works with</span>Founders and teams who need marketing run end to end, as a project or part-time</div>
+                <div><span>Works with</span>Early stage brands and busy founders, as a project or part-time</div>
                 <div><span>Previously</span>FanTV AI, Crowwd Labs, Mach1 Digital</div>
                 <div><span>Based in</span>Noida, India</div>
               </div>

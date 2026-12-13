@@ -5,7 +5,7 @@ export type Faq = { q: string; a: string };
 export const homeFaqs: Faq[] = [
   {
     q: "What do you work on?",
-    a: "I work as the marketing arm a team doesn't have yet: the plan, the content, launches, community programs and the report on the number we agreed. Clients so far include a Physical AI platform, AI and crypto apps, restaurants, a podcast, home brands, sports media and founders.",
+    a: "I build content and the growth engines behind it for early stage brands and busy founders: the plan, the posts and videos, launches, community programs, sites and the report on the number we agreed. Clients so far include a Physical AI platform, AI and crypto apps, restaurants, a podcast, home brands, sports media and founders.",
   },
   {
     q: "Do you take projects or part-time work?",

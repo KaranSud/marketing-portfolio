@@ -57,6 +57,8 @@ export function TestimonialForm() {
   const [note, setNote] = useState("");
   const [canShare, setCanShare] = useState(false);
 
+  // Reads the ?for= link and device once after load; static export has no request to read it from at build time.
+  /* eslint-disable react-hooks/set-state-in-effect */
   useEffect(() => {
     const p = PEOPLE[(new URLSearchParams(location.search).get("for") ?? "").toLowerCase()] ?? ANYONE;
     setPerson(p);
@@ -64,6 +66,7 @@ export function TestimonialForm() {
     setRole(p.role);
     setCanShare(typeof navigator.share === "function" && matchMedia("(pointer: coarse)").matches);
   }, []);
+  /* eslint-enable react-hooks/set-state-in-effect */
 
   const draft = useMemo(() => {
     const s: string[] = [];

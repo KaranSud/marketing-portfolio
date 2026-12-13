@@ -1,6 +1,6 @@
 ---
 title: "AI marketing tools fail when your data foundation does"
-description: "AI marketing tools are failing 45% of the time — not because AI doesn't work, but because the data foundation underneath doesn't. Here's the fix."
+description: "AI marketing tools are failing 45% of the time, and the usual cause is the data foundation underneath them. Here's the fix."
 date: "2026-12-07"
 tags: ["AI marketing", "martech", "marketing operations", "AI agents", "marketing technology"]
 author: "Karan Sud"

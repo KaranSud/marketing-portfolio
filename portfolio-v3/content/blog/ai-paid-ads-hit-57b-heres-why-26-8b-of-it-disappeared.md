@@ -9,7 +9,7 @@ source: "blog-posts/2026-08-27"
 ---
 *How the industry's most hyped optimization layer is running on broken inputs, and what actually changes outcomes*
 
-![Dark analytics dashboard showing a rising red line labeled $26.8B in programmatic waste against a grid background, with network nodes in the upper right and the text "AI ad spend hits $57B" — visualizing the paradox of growing waste alongside growing AI automation](/blog/ai-paid-ads-hit-57b-heres-why-26-8b-of-it-disappeared/hero.jpg)
+![Dark analytics dashboard showing a rising red line labeled $26.8B in programmatic waste against a grid background, with network nodes in the upper right and the text "AI ad spend hits $57B", visualizing the paradox of growing waste alongside growing AI automation](/blog/ai-paid-ads-hit-57b-heres-why-26-8b-of-it-disappeared/hero.jpg)
 
 Every dollar you hand to an AI ad platform gets optimized for the metric that platform controls, and that metric is almost never your actual business outcome.
 

@@ -9,7 +9,7 @@ source: "blog-posts/2026-09-24"
 ---
 *Your discovery stack is 5x your detection stack. That's why.*
 
-![An overhead aerial photograph of a sprawling city street grid at dusk, with streams of headlights forming glowing lines through the urban fabric — a metaphor for scale, flow, and the invisible networks that move value.](/blog/ai-influencer-marketings-hidden-fraud-tax-its-19/hero.jpg)
+![An overhead aerial photograph of a sprawling city street grid at dusk, with streams of headlights forming glowing lines through the urban fabric, a metaphor for scale, flow, and the invisible networks that move value.](/blog/ai-influencer-marketings-hidden-fraud-tax-its-19/hero.jpg)
 
 The influencer marketing industry grew nineteen times in a decade, from $1.7 billion in 2015 to $32.55 billion in 2025, and almost all of that growth was powered by AI tools that made finding creators faster, cheaper, and more data driven than any human team could match.
 

@@ -9,7 +9,7 @@ source: "blog-posts/2026-09-28"
 ---
 *The average team tripled its AI tool budget in 12 months. Campaign launch times got longer, not shorter. Here's the mechanism, and the fix.*
 
-![A dense tangle of ethernet cables running through a server room, color-coded and converging into a patch panel — a visual metaphor for the fragmented, over-connected AI marketing stack most teams are building.](/blog/ai-marketing-tools-are-slowing-your-campaigns-down/hero.jpg)
+![A dense tangle of ethernet cables running through a server room, color-coded and converging into a patch panel, a visual metaphor for the fragmented, over-connected AI marketing stack most teams are building.](/blog/ai-marketing-tools-are-slowing-your-campaigns-down/hero.jpg)
 
 The average mid-market marketing team more than doubled its AI tool budget between early 2025 and early 2026, and their campaigns started taking longer to ship, not shorter.
 

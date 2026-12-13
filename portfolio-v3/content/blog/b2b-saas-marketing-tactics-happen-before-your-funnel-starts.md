@@ -9,7 +9,7 @@ source: "blog-posts/2026-09-03"
 ---
 *Why 67% of B2B decisions happen before your marketing even starts*
 
-![Dark network visualization showing buyer touchpoints — Slack community, AI research, peer networks, G2 reviews — feeding into a narrowing red funnel, with the headline "67% of B2B Buyers Choose Their Vendor Before Your Funnel Even Starts" on a dark blue background](/blog/b2b-saas-marketing-tactics-happen-before-your-funnel-starts/hero.jpg)
+![Dark network visualization showing buyer touchpoints, Slack community, AI research, peer networks, G2 reviews, feeding into a narrowing red funnel, with the headline "67% of B2B Buyers Choose Their Vendor Before Your Funnel Even Starts" on a dark blue background](/blog/b2b-saas-marketing-tactics-happen-before-your-funnel-starts/hero.jpg)
 
 Most B2B SaaS marketing teams are optimizing a funnel that 67% of their buyers will never enter.
 

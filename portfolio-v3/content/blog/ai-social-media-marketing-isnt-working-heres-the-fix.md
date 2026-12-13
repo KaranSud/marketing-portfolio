@@ -9,7 +9,7 @@ source: "blog-posts/2026-09-21"
 ---
 **79% more spend. Half the trust. What the data actually says about where AI social content goes wrong, and what the winning brands figured out.**
 
-![An open laptop on a wooden desk beside a coffee mug, warm natural light streaming in from a window, the screen showing a social media dashboard — a scene of deliberate, human-driven content work.](/blog/ai-social-media-marketing-isnt-working-heres-the-fix/hero.jpg)
+![An open laptop on a wooden desk beside a coffee mug, warm natural light streaming in from a window, the screen showing a social media dashboard, a scene of deliberate, human-driven content work.](/blog/ai-social-media-marketing-isnt-working-heres-the-fix/hero.jpg)
 
 Marketers poured 79% more spend into AI-generated social content last year, and in the same period, consumer preference for that content fell by more than half.
 

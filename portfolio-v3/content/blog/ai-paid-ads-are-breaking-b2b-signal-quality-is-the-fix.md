@@ -9,7 +9,7 @@ source: "blog-posts/2026-08-24"
 ---
 *Why your B2B AI campaigns cost more and convert less, and the fix.*
 
-![Dark abstract diagram showing signal nodes on the left connecting to a central AI bidding engine, which routes outputs to green ICP-match nodes and red wrong-buyer nodes on the right — visualizing how signal quality determines who an AI ad platform finds](/blog/ai-paid-ads-are-breaking-b2b-signal-quality-is-the-fix/hero.jpg)
+![Dark abstract diagram showing signal nodes on the left connecting to a central AI bidding engine, which routes outputs to green ICP-match nodes and red wrong-buyer nodes on the right, visualizing how signal quality determines who an AI ad platform finds](/blog/ai-paid-ads-are-breaking-b2b-signal-quality-is-the-fix/hero.jpg)
 
 Ninety percent of the companies trying to make AI bidding work for B2B are teaching the algorithm to find more of the wrong person.
 

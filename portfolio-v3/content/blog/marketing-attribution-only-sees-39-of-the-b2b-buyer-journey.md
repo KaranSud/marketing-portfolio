@@ -1,6 +1,6 @@
 ---
 title: "Marketing attribution only sees 39% of the B2B buyer journey"
-description: "Marketing attribution tracks the final 39% of a B2B buying decision. The first 61% forms before you're on the shortlist — here's the fix."
+description: "Marketing attribution tracks the final 39% of a B2B buying decision. The first 61% forms before you're on the shortlist. Here's the fix."
 date: "2026-11-23"
 tags: ["marketing attribution", "marketing analytics", "B2B marketing", "dark funnel", "marketing measurement", "marketing ROI"]
 author: "Karan Sud"

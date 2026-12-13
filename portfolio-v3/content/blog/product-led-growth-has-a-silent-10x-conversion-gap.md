@@ -1,6 +1,6 @@
 ---
 title: "Product led growth has a silent 10x conversion gap"
-description: "Product led growth converts free users at just 2.6-5%. PQLs convert at 25-30%. Only 34% of PLG teams use PQL scoring — here's how to close the gap."
+description: "Product led growth converts free users at just 2.6-5%. PQLs convert at 25-30%. Only 34% of PLG teams use PQL scoring. Here's how to close the gap."
 date: "2026-11-19"
 tags: ["Product Led Growth", "PLG", "SaaS", "Marketing Ops", "Product Qualified Lead", "Freemium"]
 author: "Karan Sud"

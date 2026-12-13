@@ -9,7 +9,7 @@ source: "blog-posts/2026-08-03"
 ---
 *The data says more AI content = less performance*
 
-![Dark abstract grid representing the signal-to-noise problem in AI content marketing — structured lines on a deep navy background with a red accent at the base.](/blog/ai-content-marketings-volume-trap-and-what-actually-works/hero.jpg)
+![Dark abstract grid representing the signal-to-noise problem in AI content marketing, structured lines on a deep navy background with a red accent at the base.](/blog/ai-content-marketings-volume-trap-and-what-actually-works/hero.jpg)
 
 The most consequential finding in content marketing right now is a number that most teams are actively ignoring: human-written posts earn 5.44 times more traffic per piece than AI-generated ones.
 

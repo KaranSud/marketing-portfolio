@@ -8,7 +8,7 @@ export default function RollNumber({ value }: { value: string }) {
   const ref = useRef<HTMLSpanElement>(null);
   const [on, setOn] = useState(false);
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { setOn(true); return; }
+    // Reduced motion: the CSS skips the roll, so the number still just appears once on screen.
     const io = new IntersectionObserver(([e]) => { if (e.isIntersecting) { setOn(true); io.disconnect(); } }, { threshold: 0.6 });
     io.observe(ref.current!);
     return () => io.disconnect();

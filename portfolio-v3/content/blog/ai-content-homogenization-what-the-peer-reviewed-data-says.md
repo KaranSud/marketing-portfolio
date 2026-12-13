@@ -7,7 +7,7 @@ author: "Karan Sud"
 accent: "amber"
 source: "blog-posts/2026-08-06"
 ---
-*Peer-reviewed proof that AI is flattening your brand—and what to do about it*
+*Peer-reviewed proof that AI is flattening your brand, and what to do about it*
 
 ![A researcher reviews data analysis documents spread across a desk](/blog/ai-content-homogenization-what-the-peer-reviewed-data-says/hero.jpg)
 

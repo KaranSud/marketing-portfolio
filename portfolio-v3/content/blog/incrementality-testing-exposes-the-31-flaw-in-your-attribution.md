@@ -9,7 +9,7 @@ source: "blog-posts/2026-09-17"
 ---
 *31% of your conversions aren't real. Here's how to find out which ones.*
 
-![Abstract bar chart showing two sets of bars per channel — grey reported conversions versus shorter red incremental conversions — against a dark navy background, visualizing the attribution gap in marketing measurement.](/blog/incrementality-testing-exposes-the-31-flaw-in-your-attribution/hero.jpg)
+![Abstract bar chart showing two sets of bars per channel, grey reported conversions versus shorter red incremental conversions, against a dark navy background, visualizing the attribution gap in marketing measurement.](/blog/incrementality-testing-exposes-the-31-flaw-in-your-attribution/hero.jpg)
 
 An incrementality study across roughly 150 experiments found that only 69% of the conversions last-click attribution credits to paid channels are actually caused by paid channels.
 

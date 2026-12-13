@@ -105,8 +105,10 @@
 .ar-hero-left .ar-quote { margin: 0 0 10px; }
 .ar-hero-left .ar-quote p { font-size: 20px; line-height: 1.2; color: var(--ink); text-wrap: balance; }
 .ar-quote cite { font-style: normal; font-size: 13px; color: var(--mute); }
-.ar-hero-right { right: var(--pad); text-align: right; max-width: 440px; }
-.ar-hero-right h1 { margin: 0; font-size: clamp(28px, 3.2vw, 46px); font-weight: 300; line-height: 1.05; letter-spacing: -0.02em; }
+/* Never wider than the space beside the 300px phone, so text cannot run under it at any desktop width */
+.ar-hero-right { right: var(--pad); text-align: right; max-width: min(440px, calc(50vw - 150px - var(--pad) - 24px)); }
+.ar-hero-left { max-width: min(220px, calc(50vw - 150px - var(--pad) - 24px)); }
+.ar-hero-right h1 { margin: 0; font-size: clamp(24px, 3.2vw, 46px); text-wrap: balance; font-weight: 300; line-height: 1.05; letter-spacing: -0.02em; }
 .ar-hero-right p { margin: 10px 0 0; color: var(--mute); font-size: 15px; }
 
 /* Intro: photo left, the paragraph lights up word by word as it rises */

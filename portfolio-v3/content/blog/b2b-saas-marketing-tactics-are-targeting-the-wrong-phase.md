@@ -13,7 +13,7 @@ source: "blog-posts/2026-11-12"
 
 By the time your outbound sequence fires, the person on the receiving end has already decided whether your product is on their list.
 
-That's not a hot take. That's what 6sense found when they surveyed nearly 4,000 B2B buyers: first vendor contact happens at [61% of the buying journey](https://6sense.com/blog/2025-b2b-buyer-experience-report), meaning buyers complete three-fifths of their evaluation before they'll speak with anyone from your company. And the vendor they contacted first? They win 80% of the time. The shortlist is set, the ranking is done, and your SDR email is arriving at the conclusion, not the beginning.
+That's not a hot take. That's what 6sense found when they surveyed nearly 4,000 B2B buyers: first vendor contact happens at [61% of the buying journey](https://6sense.com/science-of-b2b/buyer-experience-report-2025), meaning buyers complete three-fifths of their evaluation before they'll speak with anyone from your company. And the vendor they contacted first? They win 80% of the time. The shortlist is set, the ranking is done, and your SDR email is arriving at the conclusion, not the beginning.
 
 Most B2B SaaS marketing tactics are architected around the moment a prospect raises their hand: fills a form, books a demo, clicks an ad. Those are real signals. They're also lagging indicators of a decision that was made weeks, sometimes months, earlier. The actual buying process runs in two sequential phases, and standard SaaS marketing is poorly positioned for either of them.
 
