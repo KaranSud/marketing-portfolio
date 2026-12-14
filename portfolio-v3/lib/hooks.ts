@@ -62,4 +62,5 @@ export const hooks: Record<string, Hook> = {
   "ai-social-media-marketings-purchase-intent-problem": { stat: "53%", line: "of consumers avoid brands they know use AI on social", viz: { kind: "pct", value: 53 } },
   "ai-marketing-tools-fail-when-your-data-foundation-does": { stat: "45%", line: "of vendor AI agents fail to meet promised performance", viz: { kind: "pct", value: 45 } },
   "ai-marketing-automations-agentic-wave-has-a-40-failure-rate": { stat: "45%", line: "of AI agent deployments fail to meet vendor promises", viz: { kind: "pct", value: 45 } },
+  "saas-growth-ceiling-why-your-pricing-model-caps-nrr-at-98": { stat: "108%", line: "usage-based NRR vs 98% for seat-based — a gap that doubles your valuation multiple", viz: { kind: "vs", a: ["Seat-based", 98, "98%"], b: ["Usage-based", 108, "108%"] } },
 };

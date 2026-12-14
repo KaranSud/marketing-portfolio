@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" style="background:#FAFAF9">
+
+  <!-- Background -->
+  <rect width="800" height="620" fill="#FAFAF9"/>
+
+  <!-- Title -->
+  <text x="400" y="44" text-anchor="middle" font-size="18" font-weight="700" fill="#0F172A" letter-spacing="-0.3">Pricing model audit: which path moves your NRR?</text>
+  <text x="400" y="66" text-anchor="middle" font-size="13" fill="#475569">Work through each gate to find your highest-leverage expansion lever</text>
+
+  <!-- Divider -->
+  <line x1="60" y1="82" x2="740" y2="82" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- START NODE -->
+  <rect x="296" y="100" width="208" height="48" rx="8" fill="#0F172A"/>
+  <text x="400" y="120" text-anchor="middle" font-size="12" font-weight="700" fill="#F8FAFC">START: What is your current NRR?</text>
+  <text x="400" y="137" text-anchor="middle" font-size="11" fill="#94A3B8">Run this only on annual or multi-year contracts</text>
+
+  <!-- Arrow down from start -->
+  <line x1="400" y1="148" x2="400" y2="174" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="395,170 400,180 405,170" fill="#E2E8F0"/>
+
+  <!-- GATE 1: NRR check -->
+  <rect x="250" y="180" width="300" height="52" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="400" y="202" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Gate 1: Is your NRR below 105%?</text>
+  <text x="400" y="220" text-anchor="middle" font-size="11" fill="#475569">Calculate: (Expansion + Existing ARR) / Prior ARR x 100</text>
+
+  <!-- YES branch left -->
+  <line x1="250" y1="206" x2="140" y2="206" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="140" y1="206" x2="140" y2="280" stroke="#DC2626" stroke-width="1.5"/>
+  <polygon points="135,276 140,286 145,276" fill="#DC2626"/>
+  <text x="195" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#DC2626">YES</text>
+
+  <!-- NO branch right -->
+  <line x1="550" y1="206" x2="660" y2="206" stroke="#475569" stroke-width="1.5"/>
+  <line x1="660" y1="206" x2="660" y2="280" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="655,276 660,286 665,276" fill="#475569"/>
+  <text x="605" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">NO</text>
+
+  <!-- YES box: at risk -->
+  <rect x="60" y="286" width="160" height="52" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="140" y="308" text-anchor="middle" font-size="11" font-weight="700" fill="#DC2626">NRR at risk zone</text>
+  <text x="140" y="325" text-anchor="middle" font-size="10" fill="#475569">Go to Gate 2 urgently</text>
+
+  <!-- NO box: healthy -->
+  <rect x="580" y="286" width="160" height="52" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="660" y="308" text-anchor="middle" font-size="11" font-weight="700" fill="#16A34A">NRR healthy</text>
+  <text x="660" y="325" text-anchor="middle" font-size="10" fill="#475569">Go to Gate 3 to compound</text>
+
+  <!-- Arrow down from gate 1 center -->
+  <line x1="400" y1="232" x2="400" y2="358" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="395,354 400,364 405,354" fill="#E2E8F0"/>
+
+  <!-- GATE 2: Pricing model -->
+  <rect x="230" y="364" width="340" height="52" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="400" y="386" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Gate 2: Is your primary model seat-based?</text>
+  <text x="400" y="404" text-anchor="middle" font-size="11" fill="#475569">Per-user or per-seat pricing as main revenue driver</text>
+
+  <!-- YES left -->
+  <line x1="230" y1="390" x2="140" y2="390" stroke="#DC2626" stroke-width="1.5"/>
+  <line x1="140" y1="390" x2="140" y2="460" stroke="#DC2626" stroke-width="1.5"/>
+  <polygon points="135,456 140,466 145,456" fill="#DC2626"/>
+  <text x="185" y="385" text-anchor="middle" font-size="10" font-weight="700" fill="#DC2626">YES</text>
+
+  <!-- NO right -->
+  <line x1="570" y1="390" x2="660" y2="390" stroke="#475569" stroke-width="1.5"/>
+  <line x1="660" y1="390" x2="660" y2="460" stroke="#475569" stroke-width="1.5"/>
+  <polygon points="655,456 660,466 665,456" fill="#475569"/>
+  <text x="615" y="385" text-anchor="middle" font-size="10" font-weight="700" fill="#475569">NO</text>
+
+  <!-- YES box: migrate -->
+  <rect x="60" y="466" width="160" height="68" rx="8" fill="#FAFAF9" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="140" y="488" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">Add usage trigger</text>
+  <text x="140" y="504" text-anchor="middle" font-size="10" fill="#475569">Introduce one consumption</text>
+  <text x="140" y="518" text-anchor="middle" font-size="10" fill="#475569">metric tied to expansion</text>
+
+  <!-- NO box: check expansion -->
+  <rect x="580" y="466" width="160" height="68" rx="8" fill="#FAFAF9" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="660" y="488" text-anchor="middle" font-size="11" font-weight="700" fill="#0F172A">Audit expansion triggers</text>
+  <text x="660" y="504" text-anchor="middle" font-size="10" fill="#475569">Are upsell paths visible</text>
+  <text x="660" y="518" text-anchor="middle" font-size="10" fill="#475569">inside the product?</text>
+
+  <!-- Arrow down from gate 2 center -->
+  <line x1="400" y1="416" x2="400" y2="472" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="395,468 400,478 405,468" fill="#E2E8F0"/>
+
+  <!-- GATE 3: Expansion triggers -->
+  <rect x="220" y="478" width="360" height="52" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="400" y="500" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">Gate 3: Do in-product usage signals trigger upsells?</text>
+  <text x="400" y="518" text-anchor="middle" font-size="11" fill="#475569">Automated alerts when customers hit usage thresholds</text>
+
+  <!-- Arrow down -->
+  <line x1="400" y1="530" x2="400" y2="556" stroke="#E2E8F0" stroke-width="1.5"/>
+  <polygon points="395,552 400,562 405,552" fill="#E2E8F0"/>
+
+  <!-- OUTCOME ROW -->
+  <!-- Three outcome boxes -->
+  <rect x="60" y="562" width="192" height="44" rx="8" fill="#0F172A"/>
+  <text x="156" y="581" text-anchor="middle" font-size="11" font-weight="700" fill="#F8FAFC">Migrate to hybrid pricing</text>
+  <text x="156" y="597" text-anchor="middle" font-size="10" fill="#94A3B8">Keep seats, add usage layer</text>
+
+  <rect x="304" y="562" width="192" height="44" rx="8" fill="#0F172A"/>
+  <text x="400" y="581" text-anchor="middle" font-size="11" font-weight="700" fill="#F8FAFC">Build in-product expansion</text>
+  <text x="400" y="597" text-anchor="middle" font-size="10" fill="#94A3B8">Usage nudges, tier walls, seat prompts</text>
+
+  <rect x="548" y="562" width="192" height="44" rx="8" fill="#DC2626"/>
+  <text x="644" y="581" text-anchor="middle" font-size="11" font-weight="700" fill="#F8FAFC">Monitor and compound</text>
+  <text x="644" y="597" text-anchor="middle" font-size="10" fill="#FCA5A5">NRR target: 110%+ within 6 months</text>
+
+  <!-- Connecting lines to outcome boxes -->
+  <line x1="140" y1="534" x2="156" y2="562" stroke="#E2E8F0" stroke-width="1.5"/>
+  <line x1="400" y1="562" x2="400" y2="562" stroke="#E2E8F0" stroke-width="1.5"/>
+  <line x1="660" y1="534" x2="644" y2="562" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Footer -->
+  <text x="400" y="618" text-anchor="middle" font-size="10" fill="#94A3B8">Framework based on Benchmarkit 2026 and McKinsey B2B Tech NRR research</text>
+</svg>

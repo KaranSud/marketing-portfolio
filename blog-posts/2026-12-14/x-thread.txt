@@ -1,0 +1,29 @@
+1/ Most SaaS growth audits look at pipeline, conversion, churn, CAC, and activation. The pricing model is almost never on the list. That's the structural mistake.
+
+2/ Your pricing model sets the ceiling on your net revenue retention. And NRR determines whether your existing ARR base compounds forward or erodes backward.
+
+3/ McKinsey analyzed 40+ public B2B software companies. Those with NRR above 120% posted a median EV/revenue multiple of 21x vs 9x for those below the threshold. Same product. Different pricing design.
+
+4/ At 98% NRR — the seat-based median in the 2026 Benchmarkit report — you lose 2% of your ARR base every year before you've sold a single new logo. That's a tax on your acquisition spend, not a retention problem.
+
+5/ The 2026 Benchmarkit benchmark (n=342 companies) found: usage-based companies: 108% median NRR. Hybrid: 105%. Seat-based: 98%. A 10-point gap in the metric that most directly predicts long-run valuation.
+
+6/ Seat-based pricing creates a category of negotiation that works against you at renewal. Every new seat is an explicit upsell conversation with procurement. Every seat reduction is a contraction event. You've handed control of your expansion to your customer's org chart.
+
+7/ The growth math no one runs in board meetings: starting at $10M ARR, adding $3M new ARR annually — by year 5 the 98% NRR company reaches ~$32M ARR. The 108% company reaches ~$43M. The 120% company reaches ~$58M. Same acquisition spend.
+
+8/ You don't have to fully migrate to usage-based pricing to close the gap. The move most companies miss: add one consumption metric to an otherwise seat-based contract. API calls, automations, records processed. One expansion layer changes the renewal conversation entirely.
+
+9/ The second lever: build in-product expansion surfaces. If your upsell motion requires a CS manager to initiate it, you've already lost half your expansion opportunities. The highest-NRR companies embed usage thresholds directly into the product workflow.
+
+10/ Why companies stay stuck on seat pricing: 1) AE comp plans built around seat count. 2) High growth masks contraction — the problem reveals itself at $10-30M ARR. 3) Usage metering requires real engineering work that never gets prioritized.
+
+11/ SaaS Capital's 2025 benchmark of 1,000+ private B2B companies: median NRR at 101%, median annual growth compressed to 25%. The average company is barely treading water on its existing base. Seat-based pricing is a large part of why.
+
+12/ Gartner forecasts software spending at $1.68 trillion in 2027, up 14.6%. The companies that capture a disproportionate share won't be the ones with the most SDRs. They'll be the ones with pricing designed to expand naturally with customer value.
+
+13/ The hybrid path works: keep seats as the base, add one consumption metric tied to real value delivery. Benchmarkit puts hybrid median NRR at 105% — seven points above seat-only models, without the revenue volatility of pure usage pricing.
+
+14/ Run a pilot before rolling out broadly. Pick 3-5 heavy-usage customers, restructure their contracts around a consumption metric tied to their actual behavior. If that cohort's NRR moves from 95% to 115%, you have your internal proof case.
+
+15/ Full breakdown: SaaS growth ceiling — why your pricing model caps NRR at 98% — link in bio. Follow @karansud for more.

@@ -448,5 +448,14 @@
       "line",
       "radar"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "slug": "saas-growth-ceiling-why-your-pricing-model-caps-nrr-at-98",
+    "title": "SaaS growth ceiling: why your pricing model caps NRR at 98%",
+    "chart_types": [
+      "vertical bar",
+      "area"
+    ]
   }
 ]

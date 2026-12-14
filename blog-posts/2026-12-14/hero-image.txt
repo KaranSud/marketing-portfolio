@@ -1,0 +1,6 @@
+Pexels photo ID: 834892
+Source URL: https://www.pexels.com/photo/834892/
+Pexels license: Free to use
+Alt text: Architectural floor plan blueprints spread across a wooden surface beside a ruler and pen, shot from directly above, emphasizing precision, measurement, and structural design decisions.
+Rationale: Blueprint and architectural measurement photography grounds the article's argument that SaaS growth is constrained by structural pricing design decisions, not execution tactics. The overhead composition creates a sense of deliberate planning. Avoids AI brain graphics, robot hands, money flying, and suited people pointing at screens. For manual replacement: search Pexels for "blueprint" or "architectural drawing" or "floor plan" and pick an editorial shot with clean geometric framing.
+Note: api.pexels.com and images.pexels.com are blocked by this session's network egress policy. Hero image requires manual download and replacement before publishing. Use the search URL at https://www.pexels.com/search/blueprint+architecture+measurement+precision/ and pick any landscape photo.
