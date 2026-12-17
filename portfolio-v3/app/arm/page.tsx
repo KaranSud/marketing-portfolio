@@ -14,19 +14,26 @@ import "./arm.css";
 // tasks/v3/arm/COPY.md. Every number comes from lib/caseStudies.ts. Not indexed until Karan approves it.
 const sans = Hanken_Grotesk({ subsets: ["latin"], weight: ["300", "400", "500"], variable: "--ar-sans" });
 
+// Own share card and text, so a shared /arm link never shows the home page's. Card source: scripts/og/arm.html.
+const title = "Karan Sud, I build the content and the engines that grow it";
+const description = "Brand building, users who stay, and a brand that shows up in search and AI answers. For early stage brands and busy founders.";
+
 export const metadata: Metadata = {
-  title: "Karan Sud, content and growth engines for early stage brands and busy founders",
-  description: "I build the content and the engines that grow it, for early stage brands and busy founders: strategy, content, campaigns, sites and funnels.",
+  title,
+  description,
+  alternates: { canonical: "/arm" },
+  openGraph: { type: "website", url: "/arm", title, description, siteName: "Karan Sud" },
+  twitter: { card: "summary_large_image", title, description, creator: "@KaranSudSocial" },
   robots: { index: false, follow: false },
 };
 
 // Four strongest outcomes, best on top once the screen settles: users, sign-ups and audience growth. Small-budget ad results stay off the phone
 // (Karan, 9 Dec 2026). Every line is in lib/caseStudies.ts.
 const NOTES: Note[] = [
-  { app: "Fere AI", icon: "/Logos/fereai.jpg", text: "12K+ sign-ups with zero paid budget. 7K+ monthly active traders.", href: "/work/fere" },
-  { app: "Cyberwave", icon: "/Logos/Cyberwave-monogram.png", text: "Sign-ups went from 138 in October to 1,018 in November.", href: "/work/cyberwave" },
-  { app: "FanTV AI", icon: "/Logos/FanTV-AI.jpg", text: "297.7K followers on X, up from 70K. 150K+ in the community.", href: "/work/fantv" },
-  { app: "Tony Roma's", icon: "/Logos/Tony-Romas.jpg", text: "678.5K organic Facebook views in eight months.", href: "/work/tony" },
+  { app: "Fere AI", icon: "/Logos/fereai.jpg", text: "12K+ people signed up without a paid ad. 7K+ trade every month.", href: "/work/fere" },
+  { app: "Cyberwave", icon: "/Logos/Cyberwave-monogram.png", text: "1,018 builders joined in November, up from 138.", href: "/work/cyberwave" },
+  { app: "FanTV AI", icon: "/Logos/FanTV-AI.jpg", text: "297.7K followers on X, up from 70K.", href: "/work/fantv" },
+  { app: "Tony Roma's", icon: "/Logos/Tony-Romas.jpg", text: "678.5K organic views on Facebook in eight months.", href: "/work/tony" },
 ];
 
 const APPS: App[] = [
@@ -39,12 +46,12 @@ const APPS: App[] = [
 ];
 
 const INTRO =
-  "Hi, I'm Karan. I studied mechanical engineering and ended up running marketing for other people's companies, which turned out to be the same job: find what's broken and prove the fix worked. For five years I've done that for AI apps, restaurants, founders and a robotics platform. Today I build content and growth engines for early stage brands and busy founders. You give me the number. I do the work and report back on it.";
+  "Hi, I'm Karan. I studied mechanical engineering and ended up running marketing for other people's companies, which turned out to be the same job: work out how something runs, then make it run better. For five years I've done that for AI apps, restaurants, founders and a robotics platform. Today I build content and growth engines for early stage brands and busy founders, so the right people hear about them, stick around once they do, and find the brand again when they ask Google or ChatGPT about its category.";
 
 const NOW = [
-  { key: "cyberwave", name: "Cyberwave", line: "Marketing and growth for a Physical AI platform since June. We give hackathon builders product credits to spend on the platform. November brought 1,018 sign-ups." },
+  { key: "cyberwave", name: "Cyberwave", line: "Marketing and growth for a Physical AI platform since June. Hackathon partnerships bring developers to the platform, and November brought 1,018 new users." },
   { key: "culturegram", name: "The Culturegram", line: "A Singapore media brand. I built the website and launched Season 2 of the podcast." },
-  { key: "bones", name: "Bones & Burgers", line: "Organic social for a burger brand. The top reel did 104K views with no ad spend." },
+  { key: "bones", name: "Bones & Burgers", line: "Organic social that keeps a burger brand in local feeds. The top reel reached 104K views with no ad spend." },
 ];
 
 const WORK = ["cyberwave", "fere", "fantv", "prashan", "tony", "mohaimina", "novaswap", "defx", "culturegram", "bones", "potters", "opaque", "sportsrush", "bima"];
@@ -65,14 +72,16 @@ const AI_ROWS = [
   ["Research", "Claude, Apify", "Accounts, competitors, what's working this week"],
   ["Sites and tools", "Claude Code", "This site, client landing pages, the research engine"],
   ["Motion and video", "HyperFrames, Remotion", "Launch films and explainers"],
-  ["Numbers", "PostHog, Meta and X analytics", "The weekly report"],
+  ["Measuring", "PostHog, Meta and X analytics, AI answer checks", "Who found us, who stayed, where the brand gets cited"],
   ["Never for", "Strategy, client calls, the final word on anything we post", "Always me"],
 ];
 
 const SERVICES = [
-  { title: "Marketing, run end to end", proof: "Cyberwave: sign-ups from 138 in October to 1,018 in November" },
-  { title: "Growth campaigns and launches", proof: "Fere AI: #2 Product of the Day on Product Hunt" },
-  { title: "Content and social", proof: "FanTV AI: 70K to 297.7K followers on X" },
+  { title: "Brand building and awareness", proof: "FanTV AI: from 70K to 297.7K followers on X, 150K+ in the community" },
+  { title: "User growth and launches", proof: "Fere AI: 12K+ sign-ups with no paid ads, #2 Product of the Day on Product Hunt" },
+  { title: "Marketing, run end to end", proof: "Cyberwave: hackathon partnerships that brought 1,018 new users in November" },
+  { title: "Content and social", proof: "Tony Roma's: 678.5K organic views on Facebook in eight months" },
+  { title: "AEO and GEO, so AI answers mention you", proof: "My own blog: 53 posts written to be quoted by ChatGPT, Perplexity and Google's AI Overviews" },
   { title: "Founder and CEO brands", proof: "Prashan Agarwal: 12K to over 90K followers on X" },
   { title: "Podcasts and video", proof: "The Culturegram: Season 2 with OpenAI's first employee in Asia" },
   { title: "Paid acquisition", proof: "Opaque Studio: 4X ROAS on ₹3L a month" },
@@ -106,7 +115,9 @@ const SOCIALS = [
 
 export default function ArmPage() {
   return (
-    <div className={`ar ${sans.variable}`}>
+    <div className={`ar ${sans.variable}`} data-pal="sage" suppressHydrationWarning>
+      {/* Palette preview: ?p=brass|oxblood|graphite|sage swaps the colours before first paint. Remove once Karan picks. */}
+      <script dangerouslySetInnerHTML={{ __html: `(function(){var p=new URLSearchParams(location.search).get("p");if(/^(brass|oxblood|graphite|sage)$/.test(p||""))document.currentScript.parentElement.setAttribute("data-pal",p)})()` }} />
       <header className="ar-top">
         <Link href="/arm" className="ar-top-name">Karan Sud</Link>
         <div className="ar-top-right">
@@ -210,8 +221,8 @@ export default function ArmPage() {
         </section>
 
         <section className="ar-say" aria-labelledby="ar-say">
-          <h2 id="ar-say">Tell me the number.<span>I&apos;ll handle the marketing.</span></h2>
-          <p>Sign-ups, followers, revenue, a launch date. Pick one and we work back from it.</p>
+          <h2 id="ar-say">Tell me where the brand should be.<span>I&apos;ll build the way there.</span></h2>
+          <p>Known in its category, used by people who come back, and named when someone asks an AI for a recommendation. We start from where you want to be and work back.</p>
         </section>
 
         <section className="ar-sec" aria-labelledby="ar-what">
@@ -248,7 +259,7 @@ export default function ArmPage() {
         </section>
 
         <section id="call" className="ar-close" aria-labelledby="ar-close">
-          <h2 id="ar-close">Got a number you need to hit? Tell me about it on a call.</h2>
+          <h2 id="ar-close">Building something people should know about? Tell me about it on a call.</h2>
           <div className="ar-close-cta">
             <BookButton className="ar-btn" />
             <a href="mailto:contactkaransud@gmail.com">contactkaransud@gmail.com</a>

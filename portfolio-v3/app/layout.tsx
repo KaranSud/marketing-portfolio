@@ -31,11 +31,11 @@ const jetbrainsMono = JetBrains_Mono({
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://karan-sud-portfolio.vercel.app";
 const description =
-  "Karan Sud, growth and content marketing for brands and founders. Case studies with public numbers, the tools he builds, and how to book a call.";
+  "I build the content and the engines that grow it, for early stage brands and busy founders. Case studies, the tools I build, and how to book a call.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Karan Sud, growth and content for brands and founders",
+  title: "Karan Sud, content and growth engines for early stage brands",
   description,
   keywords: [
     "Karan Sud",
@@ -49,13 +49,13 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Karan Sud, growth and content for brands and founders",
+    title: "Karan Sud, content and growth engines for early stage brands",
     description,
     siteName: "Karan Sud",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Karan Sud, growth and content for brands and founders",
+    title: "Karan Sud, content and growth engines for early stage brands",
     description,
     creator: "@KaranSudSocial",
   },
