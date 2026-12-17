@@ -1,0 +1,6 @@
+Pexels photo ID: 1148820
+Source URL: https://www.pexels.com/photo/1148820/
+Pexels license: Free to use
+Alt text: Abstract view looking up through the central atrium of a glass-and-steel skyscraper, steel beams radiating outward like spokes, shot from directly below, emphasizing infrastructure scale and architectural precision.
+Rationale: Looking-up architecture shot conveys both scale (the $234B market shift) and structural change (the GTM rewiring the article argues for). Clean geometric radiating beams suggest systems under pressure. Avoids people pointing at laptops, robot hands, AI brain graphics, money flying. For manual replacement: search Pexels for "architecture atrium upward" or "steel glass building interior" and pick any landscape-oriented editorial shot with strong geometry.
+Note: api.pexels.com and images.pexels.com are blocked by this session's network egress policy. Hero image requires manual download and replacement before publishing. Use https://www.pexels.com/search/architecture+atrium+upward/ and pick any landscape photo.

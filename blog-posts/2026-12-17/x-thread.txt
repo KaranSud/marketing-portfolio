@@ -1,0 +1,29 @@
+1/ Gartner just flagged $234B in enterprise SaaS spend as "at risk." Everyone read it as a pricing story. It's not. It's a GTM story, and most SaaS teams are not prepared for what that means. [246 chars]
+
+2/ Gartner calls it "agentic arbitrage." When an AI agent does the work across 5 SaaS tools without a human clicking through any of them, the seat count stops tracking value. You're billing for access no one uses. [213 chars]
+
+3/ $234B is roughly 20% of enterprise SaaS spend. By 2030. That's not distant. That's one renewal cycle away for most enterprise accounts. The question is what you do before the conversation changes. [199 chars]
+
+4/ The seat count number on your board dashboard is now a lagging indicator. It tracks who has access, not who gets value. When agents do the work, those two things decouple. [173 chars]
+
+5/ Your acquisition motion was built for buyers who read blog posts, attend webinars, and fill out demo forms. AI agents doing the initial research don't do any of that. They parse your API docs and integration catalog. [218 chars]
+
+6/ By the time a human buyer gets involved in the evaluation, the first shortlist has already been made by a system that never saw your homepage. Your demand gen team is optimizing for the wrong audience. [203 chars]
+
+7/ The NRR data makes the activation problem concrete. Usage based pricing companies: 108% median NRR. Seat based companies: 98%. That 10-point gap isn't just about pricing. It's about how activation was designed. [213 chars]
+
+8/ Companies built for consumption models had to design activation around actual usage events, not seat assignment. That discipline turns out to predict agent-era retention better than any other single factor. [207 chars]
+
+9/ When an AI agent is your user, your onboarding flow is invisible. It doesn't read your welcome email or follow your guided tour. It needs a webhook, a clean API, and an execution template it can run on first contact. [219 chars]
+
+10/ Gartner projects 40% of enterprise SaaS spend will shift toward usage, agent, or outcome based pricing by 2030. The companies capturing that shift aren't the ones who changed their pricing page. They changed their expansion motion first. [239 chars]
+
+11/ What expansion looks like in an agent-led account: workflow adoption across departments. Agent task volume growing month over month. The renewal conversation is "are your agents completing tasks?" not "how many seats do you need?" [232 chars]
+
+12/ Three bets that actually work right now: (1) Integration depth as distribution, not just partnerships. (2) Agent usage in adjacent tools as a warmer lead signal than any intent data. (3) Outcome proof as your primary marketing asset. [236 chars]
+
+13/ Worldwide software spend hits $1.44T in 2026, up 15%. The market is growing. But it's reorganizing around different buying behavior. The companies that enter Q1 with 2024's pipeline metrics will feel it this year. [216 chars]
+
+14/ The metric to add before Q1 planning: agent-activated revenue. The share of expansion ARR in accounts where AI agents do meaningful work inside your product. If you can't calculate it, that's the more urgent finding. [219 chars]
+
+15/ Full breakdown: SaaS growth strategy: the $234B GTM problem nobody is fixing — link in bio. Follow @karansud for more. [122 chars]

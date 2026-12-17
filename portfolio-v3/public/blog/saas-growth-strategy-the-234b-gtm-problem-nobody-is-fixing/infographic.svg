@@ -1,0 +1,114 @@
+<svg viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" style="background:#FAFAF9">
+
+  <!-- Background -->
+  <rect width="900" height="620" fill="#FAFAF9"/>
+
+  <!-- Title block -->
+  <rect x="0" y="0" width="900" height="80" fill="#0F172A"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#F8FAFC" letter-spacing="-0.3">The agent-era GTM audit</text>
+  <text x="450" y="58" text-anchor="middle" font-size="13" fill="#94A3B8">Six SaaS growth levers and what changes when AI agents do the work</text>
+
+  <!-- Column headers -->
+  <text x="30" y="104" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.8">GTM LEVER</text>
+  <text x="310" y="104" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.8">CURRENT MOTION</text>
+  <rect x="295" y="88" width="1" height="522" fill="#E7E5E4"/>
+  <text x="560" y="104" font-size="11" font-weight="600" fill="#DC2626" letter-spacing="0.8">AGENT-ERA MOTION</text>
+  <rect x="545" y="88" width="1" height="522" fill="#E7E5E4"/>
+  <rect x="0" y="110" width="900" height="1" fill="#E7E5E4"/>
+
+  <!-- Row 1: Acquisition -->
+  <rect x="0" y="111" width="900" height="84" fill="#FAFAF9"/>
+  <rect x="20" y="124" width="4" height="52" rx="2" fill="#64748B"/>
+  <text x="34" y="142" font-size="13" font-weight="700" fill="#0F172A">Acquisition</text>
+  <text x="34" y="158" font-size="11" fill="#64748B">How buyers find you</text>
+
+  <text x="310" y="135" font-size="12" fill="#475569">• Cold outbound to human decision-makers</text>
+  <text x="310" y="152" font-size="12" fill="#475569">• Blog content for human researchers</text>
+  <text x="310" y="169" font-size="12" fill="#475569">• Demo requests as the primary conversion</text>
+
+  <text x="560" y="135" font-size="12" fill="#0F172A">• Integration marketplace listings</text>
+  <text x="560" y="152" font-size="12" fill="#0F172A">• API and developer documentation depth</text>
+  <text x="560" y="169" font-size="12" fill="#DC2626" font-weight="600">• Agent compatibility as the hook, not features</text>
+
+  <rect x="0" y="195" width="900" height="1" fill="#E7E5E4"/>
+
+  <!-- Row 2: Activation -->
+  <rect x="0" y="196" width="900" height="84" fill="#FFFFFF"/>
+  <rect x="20" y="209" width="4" height="52" rx="2" fill="#64748B"/>
+  <text x="34" y="227" font-size="13" font-weight="700" fill="#0F172A">Activation</text>
+  <text x="34" y="243" font-size="11" fill="#64748B">First value moment</text>
+
+  <text x="310" y="220" font-size="12" fill="#475569">• Human onboarding flows and email drips</text>
+  <text x="310" y="237" font-size="12" fill="#475569">• In-app tooltips and guided tours</text>
+  <text x="310" y="254" font-size="12" fill="#475569">• CSM welcome calls within 24–48 hours</text>
+
+  <text x="560" y="220" font-size="12" fill="#0F172A">• Time-to-first-automated-task as the KPI</text>
+  <text x="560" y="237" font-size="12" fill="#0F172A">• Webhook and integration setup as step one</text>
+  <text x="560" y="254" font-size="12" fill="#DC2626" font-weight="600">• Agent-trigger templates, not feature walkthroughs</text>
+
+  <rect x="0" y="280" width="900" height="1" fill="#E7E5E4"/>
+
+  <!-- Row 3: Retention -->
+  <rect x="0" y="281" width="900" height="84" fill="#FAFAF9"/>
+  <rect x="20" y="294" width="4" height="52" rx="2" fill="#64748B"/>
+  <text x="34" y="312" font-size="13" font-weight="700" fill="#0F172A">Retention</text>
+  <text x="34" y="328" font-size="11" fill="#64748B">What keeps customers in</text>
+
+  <text x="310" y="305" font-size="12" fill="#475569">• Quarterly business reviews with stakeholders</text>
+  <text x="310" y="322" font-size="12" fill="#475569">• Satisfaction scores and NPS surveys</text>
+  <text x="310" y="339" font-size="12" fill="#475569">• Support ticket volume as a churn signal</text>
+
+  <text x="560" y="305" font-size="12" fill="#0F172A">• Workflow depth (tasks completed, not logins)</text>
+  <text x="560" y="322" font-size="12" fill="#0F172A">• Agent task diversity across departments</text>
+  <text x="560" y="339" font-size="12" fill="#DC2626" font-weight="600">• Usage volume per active agent as the red flag</text>
+
+  <rect x="0" y="365" width="900" height="1" fill="#E7E5E4"/>
+
+  <!-- Row 4: Expansion -->
+  <rect x="0" y="366" width="900" height="84" fill="#FFFFFF"/>
+  <rect x="20" y="379" width="4" height="52" rx="2" fill="#64748B"/>
+  <text x="34" y="397" font-size="13" font-weight="700" fill="#0F172A">Expansion</text>
+  <text x="34" y="413" font-size="11" fill="#64748B">How revenue grows</text>
+
+  <text x="310" y="390" font-size="12" fill="#475569">• Seat count conversations at renewal</text>
+  <text x="310" y="407" font-size="12" fill="#475569">• Upsell to higher-tier with more users</text>
+  <text x="310" y="424" font-size="12" fill="#475569">• Champion-driven land-and-expand</text>
+
+  <text x="560" y="390" font-size="12" fill="#0F172A">• Consumption volume thresholds trigger upgrade</text>
+  <text x="560" y="407" font-size="12" fill="#0F172A">• Cross-team agent adoption as the expansion signal</text>
+  <text x="560" y="424" font-size="12" fill="#DC2626" font-weight="600">• Workflow outcomes as the renewal conversation</text>
+
+  <rect x="0" y="450" width="900" height="1" fill="#E7E5E4"/>
+
+  <!-- Row 5: Marketing asset -->
+  <rect x="0" y="451" width="900" height="84" fill="#FAFAF9"/>
+  <rect x="20" y="464" width="4" height="52" rx="2" fill="#64748B"/>
+  <text x="34" y="482" font-size="13" font-weight="700" fill="#0F172A">Marketing asset</text>
+  <text x="34" y="498" font-size="11" fill="#64748B">What you sell against</text>
+
+  <text x="310" y="475" font-size="12" fill="#475569">• Feature comparison pages vs. competitors</text>
+  <text x="310" y="492" font-size="12" fill="#475569">• Case studies with named stakeholders</text>
+  <text x="310" y="509" font-size="12" fill="#475569">• ROI calculators based on headcount</text>
+
+  <text x="560" y="475" font-size="12" fill="#0F172A">• Outcome proof: tasks automated, time saved</text>
+  <text x="560" y="492" font-size="12" fill="#0F172A">• Agent benchmark reports (your stack vs. theirs)</text>
+  <text x="560" y="509" font-size="12" fill="#DC2626" font-weight="600">• ROI calculators based on workflow volume</text>
+
+  <rect x="0" y="535" width="900" height="1" fill="#E7E5E4"/>
+
+  <!-- Row 6: Pricing signal -->
+  <rect x="0" y="536" width="900" height="80" fill="#FFFFFF"/>
+  <rect x="20" y="549" width="4" height="52" rx="2" fill="#64748B"/>
+  <text x="34" y="567" font-size="13" font-weight="700" fill="#0F172A">Pricing signal</text>
+  <text x="34" y="583" font-size="11" fill="#64748B">What drives contract value</text>
+
+  <text x="310" y="560" font-size="12" fill="#475569">• Number of named users and seats sold</text>
+  <text x="310" y="577" font-size="12" fill="#475569">• Tier locked to headcount or department size</text>
+
+  <text x="560" y="560" font-size="12" fill="#0F172A">• Number of agent-completed tasks per month</text>
+  <text x="560" y="577" font-size="12" fill="#DC2626" font-weight="600">• % of workflow handled by agents (not humans)</text>
+
+  <!-- Footer -->
+  <rect x="0" y="616" width="900" height="4" fill="#0F172A"/>
+
+</svg>
