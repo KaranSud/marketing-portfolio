@@ -64,4 +64,5 @@ export const hooks: Record<string, Hook> = {
   "ai-marketing-automations-agentic-wave-has-a-40-failure-rate": { stat: "45%", line: "of AI agent deployments fail to meet vendor promises", viz: { kind: "pct", value: 45 } },
   "saas-growth-ceiling-why-your-pricing-model-caps-nrr-at-98": { stat: "108%", line: "usage-based NRR vs 98% for seat-based — a gap that doubles your valuation multiple", viz: { kind: "vs", a: ["Seat-based", 98, "98%"], b: ["Usage-based", 108, "108%"] } },
   "saas-growth-strategy-the-234b-gtm-problem-nobody-is-fixing": { stat: "$234B", line: "enterprise SaaS spend at risk from agentic AI by 2030" },
+  "content-marketing-with-ai-fails-at-the-editing-desk": { stat: "49%", line: "of U.S. consumers say GenAI has made content worse", viz: { kind: "pct", value: 49 } },
 };

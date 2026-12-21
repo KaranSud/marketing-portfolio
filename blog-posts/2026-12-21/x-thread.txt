@@ -1,0 +1,29 @@
+1/ Most content teams now produce more than they can honestly stand behind. AI made the draft free. Nobody made the decision to publish any cheaper.
+
+2/ 88% of respondents in McKinsey's 2025 survey report regular AI use in at least one business function, up from 78% a year earlier. Production stopped being the constraint.
+
+3/ When one input gets nearly free, the scarce input moves. In content, the scarce input is now someone with the authority to say no.
+
+4/ 49% of U.S. consumers say GenAI has made content quality worse. That is Gartner, June 2026. A perception survey, yes, but it is the reader's score, and it is not on your dashboard.
+
+5/ Your dashboard tracks posts shipped, words per week, cost per article. Every one of those improves when you add AI. Nobody tracks whether the reader thinks it got better.
+
+6/ Pew tracked 900 U.S. adults across 68,879 Google searches. With an AI summary on the page, people clicked a traditional result in 8% of visits. Without one, 15%.
+
+7/ Clicks on links inside the AI summary itself: 1% of visits. So publishing more pages means competing for a smaller pool of clicks, not a bigger one.
+
+8/ The pages that still earn the click give the summary something it cannot supply. An opinion with a name on it. Data nobody else has. A position a rival would never take.
+
+9/ Gartner's CMO survey: 15.3% of marketing budgets now go to AI. Only 30% of CMOs report mature AI readiness. Total budgets sit at 7.8% of revenue, up from 7.7%.
+
+10/ A budget that flat means AI money comes out of something else. My bet is the review step, because review is the one cost you cannot put on a vendor invoice.
+
+11/ What I'd build is an editing desk with four gates. Claim: does every number link to its publisher. Voice: can you name who would say this aloud.
+
+12/ Gate three, position: would a rival's draft, from the same prompt, say the same thing. Gate four, use: what does the reader do differently on Monday.
+
+13/ The metric for the desk is the rejection rate. If your editor approved every draft last month, you don't have a quality gate. You have a delay.
+
+14/ Gartner predicts 60% of brands will use agentic AI for one to one interactions by 2028. Nobody can read every variant, so the desk has to move upstream and review claims, voice and positions.
+
+15/ Full breakdown: Content marketing with AI fails at the editing desk — link in bio. Follow @karansud for more.

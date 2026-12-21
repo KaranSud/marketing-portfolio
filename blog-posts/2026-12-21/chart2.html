@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CMOs want AI leadership; few have the readiness to scale it</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  :root { --bg:#FFFFFF; --text:#0F172A; --text-secondary:#475569; --text-muted:#94A3B8; --grid:#E2E8F0; --accent:#DC2626; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0F172A; --text:#F8FAFC; --text-secondary:#94A3B8; --text-muted:#64748B; --grid:#1E293B; } }
+  :root[data-theme="dark"] { --bg:#0F172A; --text:#F8FAFC; --text-secondary:#94A3B8; --text-muted:#64748B; --grid:#1E293B; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif; padding:32px 16px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { font-size:17px; font-weight:700; line-height:1.3; margin-bottom:4px; }
+  p.sub { font-size:13px; color:var(--text-secondary); line-height:1.5; margin-bottom:24px; }
+  .box { position:relative; height:300px; }
+  p.src { font-size:11px; color:var(--text-muted); margin-top:16px; line-height:1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CMOs want AI leadership; few have the readiness to scale it</h1>
+  <p class="sub">Gartner 2026 CMO Spend Survey, 401 respondents, fielded January to March 2026</p>
+  <div class="box"><canvas id="c" role="img" aria-label="Horizontal bar chart: 70% say becoming an AI leader is a critical 2026 goal, 56% lack budget for their 2026 strategy, 30% report mature AI readiness, 15.3% of budget goes to AI"></canvas></div>
+  <p class="src">Source: Gartner press release, May 11, 2026. Bars are separate survey findings measured on different bases and are not a funnel.</p>
+</div>
+<script>
+(function () {
+  if (typeof Chart === "undefined") { return; }
+  var css = getComputedStyle(document.documentElement);
+  var text = css.getPropertyValue("--text").trim();
+  var sec = css.getPropertyValue("--text-secondary").trim();
+  var grid = css.getPropertyValue("--grid").trim();
+  var font = '-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif';
+  Chart.defaults.font.family = font;
+  Chart.defaults.color = sec;
+  new Chart(document.getElementById("c"), {
+    type: "bar",
+    data: {
+      labels: ["Say AI leadership is a critical 2026 goal", "Lack budget for their 2026 strategy", "Report mature AI readiness", "Average share of budget going to AI"],
+      datasets: [{ data: [70, 56, 30, 15.3], backgroundColor: ["#94A3B8", "#94A3B8", "#DC2626", "#0F172A"], borderRadius: 4, barThickness: 34 }]
+    },
+    options: {
+      indexAxis: "y", responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return c.parsed.x + "%"; } } } },
+      scales: {
+        x: { beginAtZero: true, max: 80, grid: { color: grid }, ticks: { callback: function (v) { return v + "%"; } }, border: { display: false } },
+        y: { grid: { display: false } }
+      },
+      animation: { onComplete: function (a) {
+        var ch = a.chart, ctx = ch.ctx; ctx.save(); ctx.font = "700 13px " + font; ctx.fillStyle = text; ctx.textAlign = "left"; ctx.textBaseline = "middle";
+        ch.getDatasetMeta(0).data.forEach(function (b, i) { ctx.fillText(ch.data.datasets[0].data[i] + "%", b.x + 8, b.y); });
+        ctx.restore(); } }
+    }
+  });
+})();
+</script>
+</body>
+</html>

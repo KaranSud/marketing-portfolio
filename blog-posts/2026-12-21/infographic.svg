@@ -1,0 +1,71 @@
+<svg viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" style="background:#FAFAF9" role="img" aria-label="Decision path for a draft through four editing gates: claim, voice, position and use. Failing any gate sends the draft back or kills it.">
+  <rect width="900" height="560" fill="#FAFAF9"/>
+  <rect width="900" height="76" fill="#0F172A"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#F8FAFC">The editing desk: four gates before publish</text>
+  <text x="450" y="58" text-anchor="middle" font-size="13" fill="#94A3B8">Any draft that fails a gate goes back to the author or gets killed</text>
+
+  <!-- Start -->
+  <rect x="30" y="226" width="110" height="64" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="85" y="254" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">AI draft</text>
+  <text x="85" y="274" text-anchor="middle" font-size="11" fill="#64748B">arrives free</text>
+
+  <!-- Connectors -->
+  <g stroke="#94A3B8" stroke-width="2" fill="none">
+    <line x1="140" y1="258" x2="188" y2="258"/>
+    <line x1="318" y1="258" x2="346" y2="258"/>
+    <line x1="476" y1="258" x2="504" y2="258"/>
+    <line x1="634" y1="258" x2="662" y2="258"/>
+  </g>
+
+  <!-- Gate 1 -->
+  <rect x="188" y="200" width="130" height="116" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="253" y="226" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.8">GATE 1</text>
+  <text x="253" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Claim</text>
+  <text x="253" y="272" text-anchor="middle" font-size="11" fill="#475569">Does every number</text>
+  <text x="253" y="287" text-anchor="middle" font-size="11" fill="#475569">link to its publisher?</text>
+
+  <!-- Gate 2 -->
+  <rect x="346" y="200" width="130" height="116" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="411" y="226" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.8">GATE 2</text>
+  <text x="411" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Voice</text>
+  <text x="411" y="272" text-anchor="middle" font-size="11" fill="#475569">Can you name who</text>
+  <text x="411" y="287" text-anchor="middle" font-size="11" fill="#475569">would say this aloud?</text>
+
+  <!-- Gate 3 -->
+  <rect x="504" y="200" width="130" height="116" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="569" y="226" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.8">GATE 3</text>
+  <text x="569" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Position</text>
+  <text x="569" y="272" text-anchor="middle" font-size="11" fill="#475569">Would a rival's draft</text>
+  <text x="569" y="287" text-anchor="middle" font-size="11" fill="#475569">say the same thing?</text>
+
+  <!-- Gate 4 -->
+  <rect x="662" y="200" width="130" height="116" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+  <text x="727" y="226" text-anchor="middle" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.8">GATE 4</text>
+  <text x="727" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#0F172A">Use</text>
+  <text x="727" y="272" text-anchor="middle" font-size="11" fill="#475569">What will the reader</text>
+  <text x="727" y="287" text-anchor="middle" font-size="11" fill="#475569">do differently Monday?</text>
+
+  <!-- Publish -->
+  <rect x="792" y="226" width="78" height="64" rx="8" fill="#0F172A"/>
+  <text x="831" y="263" text-anchor="middle" font-size="14" font-weight="700" fill="#F8FAFC">Publish</text>
+
+  <!-- Reject branches -->
+  <g stroke="#DC2626" stroke-width="2" fill="none" stroke-dasharray="5 4">
+    <line x1="253" y1="316" x2="253" y2="396"/>
+    <line x1="411" y1="316" x2="411" y2="396"/>
+    <line x1="569" y1="316" x2="569" y2="396"/>
+    <line x1="727" y1="316" x2="727" y2="396"/>
+    <line x1="253" y1="396" x2="727" y2="396"/>
+    <line x1="490" y1="396" x2="490" y2="420"/>
+  </g>
+  <text x="262" y="352" font-size="11" fill="#DC2626">fail</text>
+  <text x="420" y="352" font-size="11" fill="#DC2626">fail</text>
+  <text x="578" y="352" font-size="11" fill="#DC2626">fail</text>
+  <text x="736" y="352" font-size="11" fill="#DC2626">fail</text>
+
+  <rect x="340" y="420" width="300" height="70" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="1.5"/>
+  <text x="490" y="447" text-anchor="middle" font-size="14" font-weight="700" fill="#DC2626">Rewrite or kill</text>
+  <text x="490" y="468" text-anchor="middle" font-size="11" fill="#475569">The rejection rate is the health metric of the desk</text>
+
+  <text x="450" y="530" text-anchor="middle" font-size="11" fill="#94A3B8">For personalized output, move the same four gates upstream: approve the claims, voice and positions, then sample outputs.</text>
+</svg>
