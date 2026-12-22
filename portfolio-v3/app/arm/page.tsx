@@ -115,9 +115,7 @@ const SOCIALS = [
 
 export default function ArmPage() {
   return (
-    <div className={`ar ${sans.variable}`} data-pal="sage" suppressHydrationWarning>
-      {/* Palette preview: ?p=brass|oxblood|graphite|sage swaps the colours before first paint. Remove once Karan picks. */}
-      <script dangerouslySetInnerHTML={{ __html: `(function(){var p=new URLSearchParams(location.search).get("p");if(/^(brass|oxblood|graphite|sage)$/.test(p||""))document.currentScript.parentElement.setAttribute("data-pal",p)})()` }} />
+    <div className={`ar ${sans.variable}`}>
       <header className="ar-top">
         <Link href="/arm" className="ar-top-name">Karan Sud</Link>
         <div className="ar-top-right">

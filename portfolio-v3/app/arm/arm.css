@@ -1,16 +1,18 @@
-/* /arm: night page, one sage wash in the hero, light grotesk for the talking parts, mono for labels.
+/* /arm: night page, one brass wash in the hero, light grotesk for the talking parts, mono for labels.
    One grid everywhere: a label column on the left, the content on the right; stacked on phones. */
 .ar {
-  --bg: #0a0b0a;
-  --ink: #efede6;
-  --mute: rgba(239, 237, 230, 0.56);
-  --faint: rgba(239, 237, 230, 0.12);
-  --sage: #6ca088;
-  /* Palette tokens: hero wash, phone screen, phone body, surfaces. Palettes below override them. */
-  --w1: #b9d3bf; --w2: #6f9c82; --w3: #24392d;
-  --s1: #2e4a3b; --s2: #142019; --s3: #0b100d;
-  --c1: #2a2d2b; --c2: #0d0e0d;
-  --card: #141614; --tile: #1c201d; --menu: rgba(20, 24, 21, 0.92);
+  /* Brass palette (Karan picked it on 22 Dec 2026 over sage, oxblood and graphite). */
+  --bg: #0c0b09;
+  --ink: #f2ece1;
+  --mute: rgba(242, 236, 225, 0.56);
+  --faint: rgba(242, 236, 225, 0.12);
+  --sage: #c8a46e; /* the accent; name kept so every rule using it stays put */
+  --pad: clamp(18px, 3vw, 40px);
+  /* Hero wash, phone screen, phone body, surfaces. */
+  --w1: #eadfca; --w2: #b8956a; --w3: #3d2f1f;
+  --s1: #4a3a26; --s2: #1d160e; --s3: #0e0b07;
+  --c1: #2d2a25; --c2: #0e0d0b;
+  --card: #16140f; --tile: #1f1c16; --menu: rgba(24, 21, 16, 0.92);
   --ghost: rgba(255, 255, 255, 0.22); --on-accent: var(--bg);
   --pad: clamp(18px, 3vw, 40px);
   background: var(--bg);
@@ -255,6 +257,8 @@
 
 /* Phones and small tablets */
 @media (max-width: 760px) {
+  /* On phones the headline sits at the top of the wash, so start it darker to keep the cream text readable. */
+  .ar-hero { background: linear-gradient(180deg, #8f6f49 0%, #5e4529 34%, var(--w3) 58%, var(--bg) 84%); }
   .ar-top-right .ar-open { display: none; }
   .ar-hero { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; gap: 22px; padding-top: 64px; min-height: auto; }
   .ar-ghost { top: 58px; font-size: 21vw; }
@@ -279,31 +283,4 @@
 @media (prefers-reduced-motion: reduce) {
   .ar-notes li, .ar-dock-menu { animation: none; }
   .ar-phone, .ar-card-img img { transition: none; }
-}
-
-/* Palettes (13 Dec 2026, Karan asked for a more premium, intentional palette than sage). Picked with ?p= on the
-   preview; the chosen one becomes the default. Each is one base, one warm off-white ink, one accent. */
-.ar[data-pal="brass"] {
-  --bg: #0c0b09; --ink: #f2ece1; --mute: rgba(242, 236, 225, 0.56); --faint: rgba(242, 236, 225, 0.12);
-  --sage: #c8a46e;
-  --w1: #eadfca; --w2: #b8956a; --w3: #3d2f1f;
-  --s1: #4a3a26; --s2: #1d160e; --s3: #0e0b07;
-  --c1: #2d2a25; --c2: #0e0d0b;
-  --card: #16140f; --tile: #1f1c16; --menu: rgba(24, 21, 16, 0.92);
-}
-.ar[data-pal="oxblood"] {
-  --bg: #0d0909; --ink: #f4ece6; --mute: rgba(244, 236, 230, 0.56); --faint: rgba(244, 236, 230, 0.12);
-  --sage: #d2866b;
-  --w1: #ecd3c6; --w2: #a8513c; --w3: #3e1712;
-  --s1: #5a2419; --s2: #22100c; --s3: #100808;
-  --c1: #2e2726; --c2: #0f0c0c;
-  --card: #171110; --tile: #211816; --menu: rgba(26, 17, 15, 0.92);
-}
-.ar[data-pal="graphite"] {
-  --bg: #0a0a0b; --ink: #f2f1ee; --mute: rgba(242, 241, 238, 0.56); --faint: rgba(242, 241, 238, 0.12);
-  --sage: #e8e4da;
-  --w1: #dcdcd8; --w2: #8b8d90; --w3: #2a2c2f;
-  --s1: #3a3c40; --s2: #17181a; --s3: #0b0b0c;
-  --c1: #2b2b2d; --c2: #0d0d0e;
-  --card: #151516; --tile: #1e1e20; --menu: rgba(22, 22, 24, 0.92);
 }
