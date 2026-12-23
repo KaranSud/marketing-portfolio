@@ -52,10 +52,11 @@ export function articleHeader({ slug, topic, hook }: { slug: string; topic: stri
   const photo = `data:image/jpeg;base64,${file("public", "karan.jpg").toString("base64")}`;
   const wide = !h.viz;
   // Wide cards keep to the middle 580px: chat apps crop previews to a centred square.
-  const statSize = wide ? Math.min(180, Math.floor(960 / h.stat.length)) : h.stat.length > 7 ? 120 : 200;
+  // The bottom 104px stays empty on every card: X lays the page title over it.
+  const statSize = wide ? Math.min(160, Math.floor(960 / h.stat.length)) : h.stat.length > 7 ? 120 : 200;
   return new ImageResponse(
     (
-      <div style={{ width: "100%", height: "100%", display: "flex", background: INK, padding: "64px 72px", color: CREAM }}>
+      <div style={{ width: "100%", height: "100%", display: "flex", background: INK, padding: "44px 72px 104px", color: CREAM }}>
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "space-between", alignItems: wide ? "center" : "stretch", flex: 1 }}>
           <div style={{ display: "flex", justifyContent: wide ? "center" : "flex-start", fontFamily: "Geist", fontSize: 28, color: wide ? MUTED : SAGE }}>{topic}</div>
           <div style={{ display: "flex", flexDirection: "column", maxWidth: wide ? 580 : 640, alignItems: wide ? "center" : "flex-start", textAlign: wide ? "center" : "left" }}>
@@ -65,7 +66,7 @@ export function articleHeader({ slug, topic, hook }: { slug: string; topic: stri
                 <span key={i} style={part === "+" ? { fontFamily: "Geist", fontSize: statSize * 0.8, letterSpacing: 0, marginLeft: 6 } : {}}>{part}</span>
               ))}
             </div>
-            <div style={{ fontFamily: "Fraunces", fontSize: wide ? 42 : 46, lineHeight: 1.12, marginTop: 18, color: CREAM, letterSpacing: -0.5, textWrap: "balance" }}>{wide ? h.line.replace(/(\d)\+/g, "$1") : h.line}</div>
+            <div style={{ fontFamily: "Fraunces", fontSize: wide ? 40 : 46, lineHeight: 1.12, marginTop: 18, color: CREAM, letterSpacing: -0.5, textWrap: "balance" }}>{wide ? h.line.replace(/(\d)\+/g, "$1") : h.line}</div>
           </div>
           <div style={{ display: "flex", alignItems: "center", justifyContent: wide ? "center" : "flex-start", gap: 18 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
