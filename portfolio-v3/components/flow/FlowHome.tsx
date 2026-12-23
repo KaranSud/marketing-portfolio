@@ -46,7 +46,7 @@ const SERVICES = [
 ];
 const AI_ROWS = [
   ["Research", "Claude, Apify", "Accounts, competitors, what's working this week"],
-  ["Sites and tools", "Claude Code", "This site, client landing pages, the research engine"],
+  ["Sites and tools", "Claude Code", "Client landing pages, the research engine"],
   ["Motion and video", "HyperFrames, Remotion", "Launch films and explainers"],
   ["Numbers", "PostHog, Meta and X analytics", "The weekly report"],
   ["Never for", "Strategy, client calls, the final word on anything we post", "Always me"],

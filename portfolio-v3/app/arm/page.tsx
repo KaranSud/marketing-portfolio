@@ -65,12 +65,11 @@ const BUILT = [
   { name: "Account research engine", href: "https://account-research-five.vercel.app", line: "I stopped paying for lead data that was confidently wrong. This finds the right person at a company and tells me why they'd care." },
   { name: "SlouchGuard", href: "https://slouchguard-site.vercel.app", line: "A Mac app that reads the motion sensor in your AirPods and nudges you when you slouch. The first working version took a day." },
   { name: "slopscore", href: "https://myslopscore.vercel.app", line: "Paste a LinkedIn post and it gets marked like an exam paper, every AI tell underlined in red." },
-  { name: "This site", href: "#about", line: "Written by me, built with Claude Code." },
 ];
 
 const AI_ROWS = [
   ["Research", "Claude, Apify", "Accounts, competitors, what's working this week"],
-  ["Sites and tools", "Claude Code", "This site, client landing pages, the research engine"],
+  ["Sites and tools", "Claude Code", "Client landing pages, the research engine"],
   ["Motion and video", "HyperFrames, Remotion", "Launch films and explainers"],
   ["Measuring", "PostHog, Meta and X analytics, AI answer checks", "Who found us, who stayed, where the brand gets cited"],
   ["Never for", "Strategy, client calls, the final word on anything we post", "Always me"],
@@ -111,13 +110,13 @@ const SOCIALS = [
   ["LinkedIn", "https://www.linkedin.com/in/karansud-marketing"],
   ["X", "https://x.com/KaranSudSocial"],
   ["Instagram", "https://www.instagram.com/karansudsmm"],
+  ["Writing", "https://medium.com/@karansud98"],
 ];
 
 export default function ArmPage() {
   return (
     <div className={`ar ${sans.variable}`}>
       <header className="ar-top">
-        <Link href="/arm" className="ar-top-name">Karan Sud</Link>
         <div className="ar-top-right">
           <Clock />
           <span className="ar-open">Open to new work</span>
@@ -129,7 +128,7 @@ export default function ArmPage() {
           <p className="ar-ghost" aria-hidden="true">Karan Sud</p>
           <Phone notes={NOTES} apps={APPS} />
           <div className="ar-hero-left">
-            <Image src="/karan.jpg" alt="Karan Sud" width={400} height={400} sizes="140px" quality={85} priority />
+            <Image src="/karan-portrait.jpg" alt="Karan Sud" width={600} height={720} sizes="140px" quality={85} priority />
             <div>
               <blockquote className="ar-quote">
                 <p>&ldquo;To create is to live twice.&rdquo;</p>
@@ -146,7 +145,7 @@ export default function ArmPage() {
 
         <section id="about" className="ar-intro">
           <div className="ar-intro-photo">
-            <Image src="/karan.jpg" alt="" width={400} height={400} sizes="(max-width: 760px) 60vw, 30vw" quality={85} />
+            <Image src="/karan-bangkok.jpg" alt="Karan Sud at the Grand Palace in Bangkok" width={1200} height={930} sizes="(max-width: 760px) 92vw, 30vw" quality={85} />
           </div>
           <LitText className="ar-intro-text" text={INTRO} />
         </section>
@@ -267,10 +266,9 @@ export default function ArmPage() {
       </main>
 
       <footer className="ar-foot">
-        <span>Written by Karan in Noida, built with Claude Code. © 2026</span>
+        <span>© 2026 Karan Sud</span>
         <nav aria-label="Elsewhere">
           {SOCIALS.map(([l, h]) => <a key={l} href={h} target="_blank" rel="noopener">{l}</a>)}
-          <Link href="/blog">Writing</Link>
         </nav>
       </footer>
       <Dock apps={APPS} />
