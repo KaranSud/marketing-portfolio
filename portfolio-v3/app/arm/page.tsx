@@ -110,7 +110,6 @@ const SOCIALS = [
   ["LinkedIn", "https://www.linkedin.com/in/karansud-marketing"],
   ["X", "https://x.com/KaranSudSocial"],
   ["Instagram", "https://www.instagram.com/karansudsmm"],
-  ["Writing", "https://medium.com/@karansud98"],
 ];
 
 export default function ArmPage() {
@@ -269,6 +268,7 @@ export default function ArmPage() {
         <span>© 2026 Karan Sud</span>
         <nav aria-label="Elsewhere">
           {SOCIALS.map(([l, h]) => <a key={l} href={h} target="_blank" rel="noopener">{l}</a>)}
+          <Link href="/blog">Writing</Link>
         </nav>
       </footer>
       <Dock apps={APPS} />
