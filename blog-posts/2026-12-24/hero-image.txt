@@ -1,0 +1,5 @@
+Pexels photo ID: none (Pexels was unreachable this run)
+Source URL: generated locally, original abstract artwork
+Pexels license: not applicable (original generated image, no third party rights)
+Alt text: Abstract rows of grey text bars on the left and darker bars on the right, split by a single red vertical line, representing content passing a review gate.
+Rationale: api.pexels.com returned HTTP 403 from this session's network policy, so no stock photo could be fetched. This is a locally generated abstract in the brand palette (#FAFAF9, slate greys, #DC2626 accent). Swap in an editorial Pexels photo before wide promotion if desired, for example a search for "newsroom desk" or "printing press", landscape, no people pointing at laptops.

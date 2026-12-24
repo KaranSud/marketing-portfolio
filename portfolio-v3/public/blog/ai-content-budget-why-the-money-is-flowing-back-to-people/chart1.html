@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>B2B marketers planned tools first and people last</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#FFFFFF; color:#0F172A; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif; padding:32px 16px; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { font-size:17px; font-weight:700; line-height:1.3; margin-bottom:4px; }
+  p.sub { font-size:13px; color:#475569; line-height:1.5; margin-bottom:24px; }
+  .box { position:relative; height:340px; }
+  p.src { font-size:11px; color:#94A3B8; margin-top:16px; line-height:1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>B2B marketers planned tools first and people last</h1>
+  <p class="sub">Share of B2B marketers planning to increase investment in each area for 2026 (CMI, published October 2025, 1,000+ respondents)</p>
+  <div class="box"><canvas id="c" role="img" aria-label="Vertical bar chart: 45% plan to increase AI powered tools, 33% events and experiential, 32% owned media, 9% human resources"></canvas></div>
+  <p class="src">Source: Content Marketing Institute, B2B Content and Marketing Trends: Insights for 2026. Survey fielded in 2025, so it records intent before the 2026 budget data below.</p>
+</div>
+<script>
+(function () {
+  if (typeof Chart === "undefined") { return; }
+  Chart.defaults.font.family = '-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif';
+  Chart.defaults.color = '#475569';
+  var labels = ["AI powered tools", "Events and experiential", "Owned media", "Human resources"];
+  var data = [45, 33, 32, 9];
+  new Chart(document.getElementById("c"), {
+    type: "bar",
+    data: { labels: labels, datasets: [{ data: data, borderRadius: 4, maxBarThickness: 64,
+      backgroundColor: ["#475569", "#94A3B8", "#94A3B8", "#DC2626"] }] },
+    options: { responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: function (c) { return c.parsed.y + "% plan to increase"; } } } },
+      scales: { y: { beginAtZero: true, max: 50, grid: { color: "#E2E8F0" }, border: { display: false }, ticks: { callback: function (v) { return v + "%"; } } },
+                x: { grid: { display: false }, border: { color: "#E2E8F0" } } } },
+    plugins: [{ id: "vals", afterDatasetsDraw: function (ch) { var x = ch.ctx; x.save(); x.font = "700 13px sans-serif"; x.fillStyle = "#0F172A"; x.textAlign = "center";
+      ch.getDatasetMeta(0).data.forEach(function (b, i) { x.fillText(data[i] + "%", b.x, b.y - 8); }); x.restore(); } }]
+  });
+})();
+</script>
+</body>
+</html>

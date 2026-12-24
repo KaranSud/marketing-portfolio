@@ -1,0 +1,47 @@
+<svg viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" style="background:#FAFAF9" role="img" aria-label="Four question sequence for deciding where the next content dollar goes: final owner, review time, original material, then tools.">
+  <rect width="900" height="560" fill="#FAFAF9"/>
+  <rect width="900" height="76" fill="#0F172A"/>
+  <text x="450" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#F8FAFC">Where the next content dollar goes</text>
+  <text x="450" y="58" text-anchor="middle" font-size="13" fill="#94A3B8">Ask in this order. Stop at the first no.</text>
+  <g stroke="#94A3B8" stroke-width="2" fill="none">
+    <line x1="195" y1="258" x2="222" y2="258"/><line x1="417" y1="258" x2="444" y2="258"/><line x1="639" y1="258" x2="666" y2="258"/>
+  </g>
+  <g>
+    <rect x="30" y="140" width="165" height="236" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+    <text x="112" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#94A3B8">QUESTION 1</text>
+    <text x="112" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">Who owns</text>
+    <text x="112" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">the final yes?</text>
+    <text x="112" y="264" text-anchor="middle" font-size="12" fill="#475569">Committee or nobody</text>
+    <text x="112" y="284" text-anchor="middle" font-size="12" fill="#DC2626" font-weight="700">Fund a named editor</text>
+    <text x="112" y="330" text-anchor="middle" font-size="12" fill="#64748B">A person, not a process</text>
+  </g>
+  <g>
+    <rect x="222" y="140" width="195" height="236" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+    <text x="320" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#94A3B8">QUESTION 2</text>
+    <text x="320" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">Do they have time</text>
+    <text x="320" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">to say no?</text>
+    <text x="320" y="264" text-anchor="middle" font-size="12" fill="#475569">Approving everything</text>
+    <text x="320" y="284" text-anchor="middle" font-size="12" fill="#DC2626" font-weight="700">Fund review hours</text>
+    <text x="320" y="330" text-anchor="middle" font-size="12" fill="#64748B">Protect the calendar</text>
+  </g>
+  <g>
+    <rect x="444" y="140" width="195" height="236" rx="8" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.5"/>
+    <text x="542" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#94A3B8">QUESTION 3</text>
+    <text x="542" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">Is there original</text>
+    <text x="542" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#0F172A">material to add?</text>
+    <text x="542" y="264" text-anchor="middle" font-size="12" fill="#475569">Interviews, usage data,</text>
+    <text x="542" y="282" text-anchor="middle" font-size="12" fill="#475569">proprietary benchmarks</text>
+    <text x="542" y="310" text-anchor="middle" font-size="12" fill="#DC2626" font-weight="700">None? Fund a subject expert</text>
+  </g>
+  <g>
+    <rect x="666" y="140" width="204" height="236" rx="8" fill="#0F172A"/>
+    <text x="768" y="172" text-anchor="middle" font-size="12" font-weight="700" fill="#94A3B8">QUESTION 4</text>
+    <text x="768" y="204" text-anchor="middle" font-size="16" font-weight="700" fill="#F8FAFC">Does a tool remove</text>
+    <text x="768" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#F8FAFC">a task done badly?</text>
+    <text x="768" y="264" text-anchor="middle" font-size="12" fill="#CBD5E1">Only now buy the tool</text>
+    <text x="768" y="330" text-anchor="middle" font-size="12" fill="#94A3B8">Three yeses come first</text>
+  </g>
+  <text x="450" y="440" text-anchor="middle" font-size="14" fill="#475569">Gartner 2026: labor share of marketing budgets rose from 21.9% to 24.5%</text>
+  <text x="450" y="466" text-anchor="middle" font-size="14" fill="#475569">while 15.3% of budgets went to AI.</text>
+  <text x="450" y="530" text-anchor="middle" font-size="11" fill="#94A3B8">Karan Sud</text>
+</svg>
