@@ -500,6 +500,8 @@ export const caseStudies: CaseStudy[] = [
       "Hackathon partner links brought 799 of those sign-ups, about 40% of the total. Cyberwave's own meetups and events added about 250.",
       "Weekly active users grew from 8 in mid-October to 69 by the week of 30 Nov 2026.",
       "Cyberwave's LinkedIn page gained 1,482 followers between 1 Jun and 23 Dec 2026, taking it to 3,899. Its posts earned 87,898 impressions and 1,805 reactions in the same period, with no paid promotion (LinkedIn page analytics).",
+      "Cyberwave's Instagram account published its first post in June 2026. By 26 Dec 2026 its own 41 reels had 23,841 plays, not counting reels that partners published with it (counts shown on Instagram).",
+      "On X, the 113 posts Cyberwave published between 1 Jun and 26 Dec 2026 had 36,081 views and 511 likes (public counts on each post).",
     ],
     screenshots: [],
   },
