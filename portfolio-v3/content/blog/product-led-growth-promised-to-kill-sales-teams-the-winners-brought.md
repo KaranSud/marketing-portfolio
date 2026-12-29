@@ -83,8 +83,6 @@ The benchmark that operationalizes this is time to value: the interval between s
 
 Where most product teams go wrong is designing onboarding to teach features rather than to deliver the activation event as fast as possible. Every screen, tooltip, mandatory profile field, and pre-onboarding survey step is a delay between signup and the moment that predicts whether someone pays. Winning PLG teams design the entire pre-activation experience as a funnel with one exit condition: reaching the activation event, or triggering a sales-assist workflow for accounts that need help getting there.
 
-![Product-Led Growth Promised to Kill Sales Teams. The Winners Brought Them Back.](/blog/product-led-growth-promised-to-kill-sales-teams-the-winners-brought/infographic.svg)
-
 The teams that design to that standard also discover something operationally useful: their product may not support self-serve activation for all buyer segments. Enterprise accounts often require a configuration conversation before the product can deliver value. Midmarket accounts may need a short implementation call. Recognizing precisely where your product enables fast, independent value delivery and where it does not is what makes the decision to layer in sales a legitimate architectural choice rather than an admission that the product is not good enough to sell itself.
 
 ## What PLG Winners Actually Do

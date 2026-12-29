@@ -91,8 +91,6 @@ Open rate was supposed to tell you whether your email reached an interested read
 
 ## What This Looks Like in Practice
 
-![Email Open Rates Are Lying to You (58% of Them)](/blog/email-open-rates-are-lying-to-you-58-of-them/infographic.svg)
-
 Replacing open rate in your workflows is not a single change. It is five smaller changes, each applied to a specific decision context. The infographic above maps each decision to its replacement metric with the logic for why that metric works where open rate does not.
 
 The harder shift is in reporting culture. A 42% open rate is an emotionally satisfying number to put in a monthly slide deck. It looks like proof that people are reading your email. A 7.1% click-to-open rate looks smaller and requires more explanation. But the smaller number is real. The larger one is a mix of human behavior and Apple's server infrastructure, and no A/B test or segmentation rule should be built on that blend.

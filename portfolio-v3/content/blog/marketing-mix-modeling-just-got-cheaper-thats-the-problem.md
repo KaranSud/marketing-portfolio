@@ -73,8 +73,6 @@ The [IAB State of Data 2026](https://www.iab.com/state-of-data) found that only 
   <iframe src="/blog/marketing-mix-modeling-just-got-cheaper-thats-the-problem/chart2.html" title="Marketing mix modeling just got cheaper. That's the problem. chart 2" loading="lazy" scrolling="no"></iframe>
 </figure>
 
-![Marketing mix modeling just got cheaper. That's the problem.](/blog/marketing-mix-modeling-just-got-cheaper-thats-the-problem/infographic.svg)
-
 ## How a real marketing team builds toward the trifecta
 
 The practical question is sequence, not theory. Most teams cannot build all three layers simultaneously, so the useful question is where to start and in what order.

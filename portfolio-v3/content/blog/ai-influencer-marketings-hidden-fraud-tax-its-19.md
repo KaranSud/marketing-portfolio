@@ -89,8 +89,6 @@ This is a procurement architecture problem wearing a vendor conversation costume
 
 ## The Consumer Side Is Adjusting in Real Time
 
-![AI Influencer Marketing's Hidden Fraud Tax (It's 19%)](/blog/ai-influencer-marketings-hidden-fraud-tax-its-19/infographic.svg)
-
 Consumers are not waiting for brands to sort this out.
 
 [Harris Poll research](https://theharrispoll.com/articles/inside-our-cannes-research-the-algorithmic-aisle-everyone-uses-ai-nobody-trusts-it-axios-100-the-ai-culture-wars/) released this year found that 73% of consumers say they would be less likely to trust an advertisement they suspected was AI generated. 78% say AI makes advertising feel less authentic overall. Among Gen Z specifically, 50% report having unfollowed, muted, or blocked an account because they believed the content was AI generated.

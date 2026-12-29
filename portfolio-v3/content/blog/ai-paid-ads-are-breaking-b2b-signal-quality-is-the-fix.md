@@ -75,8 +75,6 @@ More money going into AI-driven channels. Less organizational capability to extr
 
 ## How Nine in Ten Agencies Are Making It Worse
 
-![AI Paid Ads Are Breaking B2B. Signal Quality Is the Fix.](/blog/ai-paid-ads-are-breaking-b2b-signal-quality-is-the-fix/infographic.svg)
-
 Here is an uncomfortable number. [Forrester's June 2026 report](https://www.forrester.com/press-newsroom/forrester-nine-in-10-us-marketing-agencies-use-ai-to-cut-costs-at-the-expense-of-creativity/) on the state of AI inside US marketing agencies found that nine in ten agencies use AI to cut costs at the expense of creativity. The most common AI use cases are building creative content and improving internal productivity, not improving signal quality or conversion architecture.
 
 This is the agency dynamic that creates a structural problem for B2B clients. The agency is using AI to produce more ad variations faster, which looks like value. But the fundamental signal architecture (what the AI is actually learning from) often stays unchanged.

@@ -67,8 +67,6 @@ Meanwhile, consumers are not waiting for the platforms to sort this out. Gartner
 
 ## The One Input That Can't Be Arbitraged
 
-![AI Paid Advertising Optimization Has an Arbitrage Problem](/blog/ai-paid-advertising-optimization-has-an-arbitrage-problem/infographic.svg)
-
 Chester Scott, Chief Strategy Officer at Lunio, put the operational reality clearly: "You cannot control the black box of AI bidding, but you can control the data going into it."
 
 This is the actual AI bidding strategy that survives the 70% consolidation point: not better automation, not smarter campaign architecture, but better first-party data as the input. When every competitor's AI runs the same algorithm on the same signals, the differentiator is signal quality and signal exclusivity.

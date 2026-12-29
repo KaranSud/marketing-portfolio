@@ -91,8 +91,6 @@ The teams that resist this framing are usually the ones that say "our SEO is wor
 
 ## What to Measure When Rankings Are No Longer the Goal
 
-![Answer Engine Optimization: The Fix Behind Falling Traffic](/blog/answer-engine-optimization-the-fix-behind-falling-traffic/infographic.svg)
-
 Rank tracking is not obsolete, but it is incomplete as a primary KPI. Here is the measurement stack that reflects the actual buyer journey in 2026.
 
 **AI citation share.** Tools like Profound and Cloudflare's AEO Visibility Dashboard now track how often your brand appears in AI answers across ChatGPT, Perplexity, Google AI Mode, and Gemini. This is a new metric category that did not exist two years ago, and the companies tracking it now are building a baseline their competitors will not have.

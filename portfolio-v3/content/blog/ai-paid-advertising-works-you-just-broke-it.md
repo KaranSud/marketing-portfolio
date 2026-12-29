@@ -85,8 +85,6 @@ The algorithm is doing exactly what it was trained to do, optimizing for the pro
 
 ## The Signal Architecture That Actually Works
 
-![AI Paid Advertising Works. You Just Broke It.](/blog/ai-paid-advertising-works-you-just-broke-it/infographic.svg)
-
 There are four tiers of signal quality for AI bidding in B2B accounts, in ascending order of how accurately each tier represents what you actually want to happen.
 
 **Tier 1 (form fill only).** The signal the algorithm receives says someone completed a form. No distinction between content downloaders and demo requests. No downstream revenue information. No value data. Based on practitioner benchmarks from agencies running B2B SaaS paid programs, roughly 62% of B2B accounts operate here. The algorithm trains on this tier and compounds the wrong lesson with every passing week.

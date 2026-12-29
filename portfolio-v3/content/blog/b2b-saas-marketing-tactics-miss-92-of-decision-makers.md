@@ -67,8 +67,6 @@ This is not about spending more. McKinsey's data shows the gap between leaders a
 
 The implication for SaaS marketing teams is uncomfortable but clear. If you're optimizing a single-persona MQL funnel while your highest-growth competitors are building committee-level visibility across 10-month dark journeys, you're not competing on the same plane. You're playing a different and slower game, and the pipeline efficiency numbers will eventually reflect it.
 
-![B2B SaaS Marketing Tactics Miss 92% of Decision-Makers](/blog/b2b-saas-marketing-tactics-miss-92-of-decision-makers/infographic.svg)
-
 ## Where the Budget Signal Points
 
 [Gartner's 2026 CMO Spend Survey](https://www.gartner.com/en/newsroom/press-releases/2026-05-11-gartner-2026-cmo-spend-survey-finds-cmos-allocate-15-point-3-percent-of-marketing-budgets-to-ai-but-only-30-percent-are-ready-to-scale-ai-capabilities) covered 401 marketing leaders across North America, the UK, and Europe, surveyed from January through March 2026. Marketing budgets average 7.8% of company revenue. At a $100M ARR SaaS company, that's $7.8 million. Of that, 15.3% (roughly $1.19 million) is now being allocated to AI marketing tools and initiatives.

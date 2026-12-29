@@ -29,8 +29,6 @@ Integral Ad Science said the operation had been generating bid requests for mont
 
 This is the part of the supply chain most marketing dashboards were never built to show you. Your bidding engine sees an auction, a price, and a placement that matches your targeting criteria. It does not see that the placement belongs to a made for advertising sites network running on borrowed, AI generated content, because from the auction's perspective that placement looks exactly like a legitimate one. The fraud is not hiding from your AI. It is dressed in clothes your AI was trained to trust.
 
-![AI Ad Fraud Is Draining the Budget AI Ad Buying Wins](/blog/ai-ad-fraud-is-draining-the-budget-ai-ad-buying-wins/infographic.svg)
-
 ## The Receipts: What $26.8 Billion in Waste Actually Looks Like
 
 Run the math on a single benchmark and the scale stops being abstract. The [ANA's Q2 2025 Programmatic Transparency Benchmark](https://www.ana.net/content/show/id/pr-2025-08-programmatictrans) found $26.8 billion in programmatic ad waste worldwide, a figure that climbed 34 percent in just two years. For every $1,000 a brand puts into programmatic media, only $439 actually reaches a consumer as a viewable impression on inventory anyone would recognize as legitimate. The other $561 disappears somewhere between the bid and the eyeball, in fees, in non viewable placements, in inventory nobody should have bought in the first place.

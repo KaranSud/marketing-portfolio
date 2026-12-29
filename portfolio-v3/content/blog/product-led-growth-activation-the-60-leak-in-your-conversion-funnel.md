@@ -55,8 +55,6 @@ This is the difference between tracking activity and tracking value delivery. Mo
 
 ## The 34% Problem
 
-![Product Led Growth Activation: The 60% Leak in Your Conversion Funnel](/blog/product-led-growth-activation-the-60-leak-in-your-conversion-funnel/infographic.svg)
-
 Here is the most revealing statistic in this discussion: according to [ProductLed's 2025 benchmark survey](https://productled.com/blog/product-led-growth-benchmarks) of more than 600 B2B SaaS companies, only 34 percent of PLG companies actively track activation as a metric.
 
 Two in three PLG teams are running a growth motion where the most critical predictor of free to paid conversion is not measured, not defined, and not owned by anyone on the team.

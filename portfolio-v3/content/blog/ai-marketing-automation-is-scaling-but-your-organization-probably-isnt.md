@@ -69,8 +69,6 @@ The majority of marketing leaders consistently cite data integration as their pr
 
 ## The Three Conditions That Separate the 30%
 
-![AI Marketing Automation Is Scaling, But Your Organization Probably Isn't.](/blog/ai-marketing-automation-is-scaling-but-your-organization-probably-isnt/infographic.svg)
-
 After looking at what consistently distinguishes the organizations that are scaling AI marketing from those trapped in the pilot loop, three conditions appear across every case. None of them are about which tools a company chose.
 
 **Unified data infrastructure first.** The 30% who are scaling started with customer and behavioral data consolidated in one place, typically a CDP or modern data warehouse with standardized schemas across channels. AI tools depend on clean, connected data. A CRM with 40,000 contacts and 12 different lead source taxonomies will produce worse AI outputs than a simpler stack with 5,000 contacts and coherent data governance. Teams that skipped this step and went straight to AI platforms are now debugging why their AI generated campaigns deliver irrelevant personalization. The personalization was not the problem, and the data feeding it was the entire issue.

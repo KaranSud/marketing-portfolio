@@ -67,8 +67,6 @@ Here is the data that should be uncomfortable for anyone running a PLG motion.
 
 This means the overwhelming majority of companies who have adopted product led growth are not measuring the two variables that research consistently identifies as the strongest predictors of conversion. They are measuring signups and MQL volume (variables that correlate weakly with revenue) and ignoring the behavioral signals in their product that would tell them exactly which free users are about to become customers.
 
-![Product Led Growth Metrics That Actually Predict Revenue](/blog/product-led-growth-metrics-that-actually-predict-revenue/infographic.svg)
-
 The reason this happens is structural. Marketing teams own the dashboards that get reviewed in executive meetings, and marketing analytics infrastructure is built around campaigns, channels, and leads, concepts that predate PLG. Product analytics sits in a different tool, owned by a different team, with different review cadences. The data that matters is often there. It is just not connected to the sales and marketing motion in a way that drives action.
 
 A VP of Marketing who tracks 47 campaign metrics weekly but has never seen a report on TTV quartiles is not unusual. That is the norm at most PLG companies.

@@ -85,8 +85,6 @@ The highest-ROI expansion motion is in-product, not in-person. In-app prompts at
 
 The most important organizational shift high-NRR companies have made is treating customer success as a direct revenue team, with a quota on expansion ARR, ownership of NRR as a primary metric, and the tooling and data to hit it. This is not the same as making CS responsible for retention. It's making CS accountable for growth within accounts, which requires different data access, different conversation training, and a different relationship with both the product team and finance.
 
-![SaaS Growth Strategy: Why Expansion ARR Now Beats New Logos](/blog/saas-growth-strategy-why-expansion-arr-now-beats-new-logos/infographic.svg)
-
 None of these ideas are new. The execution gap is wide specifically because the acquisition side of the business has always been louder, faster-moving, and better-resourced. Building organizational commitment to expansion operations takes deliberate effort against institutional gravity that points toward new logo acquisition.
 
 ## The PLG conversion paradox

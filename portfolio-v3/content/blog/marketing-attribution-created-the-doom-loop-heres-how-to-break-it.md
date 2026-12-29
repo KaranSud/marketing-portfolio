@@ -75,8 +75,6 @@ Pranav Piyush, CEO of Paramark (the measurement startup that raised $8 million i
 
 There is an honest accounting for what bad measurement costs. The [IAB's State of Data 2026](https://www.iab.com/insights/2026-state-of-data-report/) report, based on a survey of more than 400 senior planning and analytics decision-makers, estimated that improvements in measurement could release $26.3 billion in media investment value and $6.2 billion in industry-wide productivity, within one to two years. That figure represents the waste baked into current measurement systems: budget deployed to channels that look effective under attribution but are not creating incremental growth, and budget pulled from channels that create growth but can't prove it.
 
-![Marketing Attribution Created the Doom Loop. Here's How to Break It.](/blog/marketing-attribution-created-the-doom-loop-heres-how-to-break-it/infographic.svg)
-
 The path out of the doom loop is not another attribution model. It is a measurement philosophy that can answer the causal question: not "which channel appeared at the end?" but "did this investment cause revenue to grow that would not have grown otherwise?"
 
 That philosophy has three components that can be implemented without a full martech overhaul.

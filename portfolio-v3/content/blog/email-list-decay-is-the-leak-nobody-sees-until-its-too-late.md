@@ -67,8 +67,6 @@ The Validity 2025 Email Benchmark Report documented the consequence directly. Sp
 
 ## The Fix Is Infrastructure, Not a One-Time Campaign
 
-![Email List Decay Is the Leak Nobody Sees Until It's Too Late](/blog/email-list-decay-is-the-leak-nobody-sees-until-its-too-late/infographic.svg)
-
 The teams that have solved this built four things into their email programs as ongoing operations rather than periodic projects.
 
 First, real-time email verification at the point of capture. Every new subscriber gets verified before they enter the list. Typos, fake addresses, role-based addresses (info@, admin@, support@) that almost never convert get filtered before they can accumulate. This keeps the inflow clean regardless of what's happening to the existing list.

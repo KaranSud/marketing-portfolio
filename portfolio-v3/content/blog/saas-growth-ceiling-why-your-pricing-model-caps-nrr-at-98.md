@@ -87,8 +87,6 @@ The third lever is tier architecture. Many SaaS companies have three tiers and t
 
 ## What the transition actually requires
 
-![SaaS growth ceiling: why your pricing model caps NRR at 98%](/blog/saas-growth-ceiling-why-your-pricing-model-caps-nrr-at-98/infographic.svg)
-
 Migrating a pricing model is not a marketing project. It is a cross-functional initiative that touches product (metering infrastructure), finance (revenue recognition for variable billing), sales (comp plan reconfiguration), and customer success (renewal motion redesign). Most companies underestimate how much of their internal tooling is built around the assumption of flat, seat-based contracts: dashboards, forecasting models, CS health scores, and renewal alerts all assume a specific billing structure. The migration plan needs to account for the operational layer, not just the contractual one.
 
 The companies that do it well run a pilot before they roll out broadly. They pick their new logo sales motion as the test bed. New customers come in on the new model. Existing customers stay on their current terms until a natural renewal creates the opportunity to migrate them. This avoids a forced renegotiation with your installed base, which is the fastest way to trigger the churn you were trying to prevent.

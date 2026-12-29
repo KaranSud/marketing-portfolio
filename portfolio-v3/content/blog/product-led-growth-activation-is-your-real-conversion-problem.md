@@ -51,8 +51,6 @@ Freemium products rarely have that pressure, which is why they also rarely have 
 
 [A ProductLed survey of more than 600 B2B SaaS companies conducted in February 2025](https://productled.com/blog/product-led-growth-benchmarks) found that only 34% of product-led companies track their activation rate as a formal metric. That means two-thirds of companies operating a PLG motion do not know, at any given moment, what percentage of their signups are reaching their core value event.
 
-![Product-led growth activation is your real conversion problem](/blog/product-led-growth-activation-is-your-real-conversion-problem/infographic.svg)
-
 This is the most expensive measurement gap in product-led SaaS. And it's not because product-led growth activation is hard to measure. The real obstacle is defining the activation event in the first place. Teams disagree internally on what "value experienced" actually looks like. Product says it's the third session. Sales says it's when someone invites a colleague. Marketing says it's when someone completes the first workflow. Nobody wins the argument, so nobody tracks the metric.
 
 The cost of that indecision is structural. Without a clear activation rate, there is no leading indicator for conversion. The first signal you get is a low free-to-paid number at the end of the month, by which time the users who could have converted have already disengaged. You are always optimizing in arrears.

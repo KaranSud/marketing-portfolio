@@ -73,8 +73,6 @@ The second bet is using usage depth as an acquisition signal, not a retention me
 
 The third bet is building outcome proof as your primary marketing asset. The comparison page and the feature checklist are not compelling to an AI mediated evaluation process, and they carry almost no weight for a buyer whose agent is doing the shortlisting. What is compelling is a documented case that your product completed 240,000 tasks for a customer of a specific profile in 90 days. Numbers. Specifics. The kind of evidence that structures well and survives being parsed by a research process that is not impressed by brand positioning or polished creative.
 
-![SaaS growth strategy: the $234B GTM problem nobody is fixing](/blog/saas-growth-strategy-the-234b-gtm-problem-nobody-is-fixing/infographic.svg)
-
 ## The metric you need before Q1 planning
 
 [Worldwide software spending will reach approximately $1.44 trillion in 2026](https://www.gartner.com/en/newsroom/press-releases/2026-07-27-gartner-forecasts-worldwide-it-spending-to-grow-14-point-2-percent-in-2026-totaling-6-point-37-trillion), up roughly 15% from last year, according to Gartner's latest forecast. The market is growing. That is the opportunity, and it is real. But the market is also reorganizing around different buying behavior, and SaaS companies that enter Q1 planning with the same pipeline metrics, the same acquisition channels, and the same activation flows they relied on in 2024 are going to find that their assumptions have drifted meaningfully from reality over the past 18 months.

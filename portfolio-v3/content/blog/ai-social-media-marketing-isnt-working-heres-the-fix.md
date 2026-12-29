@@ -67,8 +67,6 @@ That skepticism doesn't disappear when your AI content is good. It gets applied 
 
 On AI content labeling: a separate [Gartner Consumer Community survey of 335 U.S. consumers](https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028) found that 78% say explicit labeling of AI-generated content is "very important" or "the most important factor" in maintaining trust. This is the counter-intuitive part of AI social media marketing that most teams haven't absorbed: disclosure doesn't reduce trust, it builds it. The brands afraid to say "AI helped write this" are losing trust to the brands that say it plainly.
 
-![AI Social Media Marketing Isn't Working. Here's the Fix.](/blog/ai-social-media-marketing-isnt-working-heres-the-fix/infographic.svg)
-
 ## What the Platforms Are Actually Rewarding
 
 If you want to know what works for organic reach in 2026, look at what algorithms treat as high-value signals rather than what generates views.

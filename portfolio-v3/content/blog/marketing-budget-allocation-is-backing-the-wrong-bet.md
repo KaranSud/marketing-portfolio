@@ -61,8 +61,6 @@ Part of the problem is organizational. Acquisition usually reports up through a 
 
 ## What Marketing Teams Should Actually Build
 
-![Marketing Budget Allocation Is Backing the Wrong Bet](/blog/marketing-budget-allocation-is-backing-the-wrong-bet/infographic.svg)
-
 Fixing this does not require flipping the budget split overnight or starving acquisition of the spend it still legitimately needs to replace natural churn and enter new markets. It requires treating retention spend as a growth investment with its own forecast, its own dashboard, and its own seat in the same budget conversation that currently belongs to acquisition by default. A lifecycle campaign aimed at expansion inside an existing account should be evaluated against the same return bar as a paid acquisition campaign, not against a vaguer standard of customer satisfaction that nobody on the finance team can size.
 
 Start by giving retention spend a number that updates as often as the acquisition dashboard does. Revenue retained from existing accounts, expansion pipeline, and renewal risk by account tier can all be tracked weekly with the same rigor as cost per lead, and putting them on the same slide as acquisition metrics is the single fastest way to stop retention from losing every budget fight by default. Then build the content the expansion motion actually needs: a renewal-readiness brief for account teams, an in-product education series for underused features tied directly to churn risk, and a quarterly business review template that gives a champion something concrete to bring to their own renewal conversation.

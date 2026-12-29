@@ -73,8 +73,6 @@ The measurement stack that most marketing teams use today is attribution plus in
 
 The three methods that work in the current environment are controlled lift experiments, marketing mix modeling, and self-reported attribution. Used together, they triangulate toward something honest.
 
-![Marketing Attribution Is Destroying Your Brand Budget](/blog/marketing-attribution-is-destroying-your-brand-budget/infographic.svg)
-
 **Incrementality testing** runs controlled experiments to isolate causal lift. You expose a treatment group to a campaign and compare outcomes to a holdout group that saw nothing. No inference, no correlation-as-causation. This is the closest thing to a scientific test available in marketing. As of July 2025, [eMarketer and TransUnion's joint survey](https://www.emarketer.com/content/incrementality-takes-center-stage--there-s-still-work-done-) found that 52% of US brand and agency marketers now use incrementality testing, a category that was negligible five years ago. But 60% of marketers say it's the method they trust most. That 8-point gap between trust and adoption is where a meaningful amount of misallocated budget lives.
 
 **Media mix modeling** is the privacy-safe alternative for the channels that can't run controlled experiments. MMM uses aggregate spend and outcome data to statistically estimate contribution by channel, including offline and brand channels that multi-touch attribution can't see. It doesn't give you the granular touchpoint view that MTA promises. What it gives you instead is directionally honest budget allocation at a strategic level, and that turns out to be worth more.

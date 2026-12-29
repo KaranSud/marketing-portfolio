@@ -59,8 +59,6 @@ Something interesting is happening in parallel with the social saturation story.
 
 This counterreaction is playing out in real time. The reason so many senior marketing leaders are pivoting budgets toward events, dinners, in-person community, and IRL activations is not a nostalgia play. It is because those formats carry the one signal that AI-generated content cannot manufacture: genuine human presence. When you are physically in the room, there is no question about whether a person showed up.
 
-![The Authenticity Arbitrage: 41% of LinkedIn Content Is AI. That's Your Advantage.](/blog/the-authenticity-arbitrage-41-of-linkedin-content-is-ai-thats-your/infographic.svg)
-
 The implication for your AI social media marketing strategy is not to abandon digital. It is to treat your authentic digital presence as the evidence trail that earns the in-person moments. Your LinkedIn posts are the reason someone shows up to your event already knowing who you are.
 
 ## The Trust Premium Nobody Is Pricing Correctly

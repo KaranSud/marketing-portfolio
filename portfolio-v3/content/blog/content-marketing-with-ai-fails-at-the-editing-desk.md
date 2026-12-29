@@ -81,8 +81,6 @@ The fourth is the use question. What will the reader do differently on Monday? A
 
 I call the sum of these four checks editorial review, and the point is that it runs with the authority to kill a draft. The infographic below shows the path a draft takes and where it exits.
 
-![Content marketing with AI fails at the editing desk](/blog/content-marketing-with-ai-fails-at-the-editing-desk/infographic.svg)
-
 A desk that kills nothing is a rubber stamp. The most telling metric for the whole system is the rejection rate. If your editor approved every draft last month, you do not have a quality gate. You have a delay.
 
 ## What agentic personalization does to the problem

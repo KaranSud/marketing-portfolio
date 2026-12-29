@@ -67,8 +67,6 @@ That 94% figure is the one that should anchor every conversation about AI market
 
 [IDC's forward outlook](https://my.idc.com/getdoc.jsp?containerId=prAP53135925) adds pressure to this picture: companies are expected to spend more than $30 billion on AI specifically for personalized customer experiences by 2027. That spending is being committed at scale. The question is not whether the investment will happen. The question is whether the infrastructure to prove its value will be built before the invoices arrive.
 
-![AI Marketing Automation: Why 91% Use It But 41% Can Prove It Works](/blog/ai-marketing-automation-why-91-use-it-but-41-can-prove-it-works/infographic.svg)
-
 ## What teams with measurable ROI actually do differently
 
 The pattern across teams that have closed the proof gap is consistent enough to be a model.

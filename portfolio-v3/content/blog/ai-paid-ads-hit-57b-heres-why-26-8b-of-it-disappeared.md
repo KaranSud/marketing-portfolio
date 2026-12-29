@@ -79,8 +79,6 @@ The gap between reported ROAS and incremental ROAS is different for every busine
 
 ## Signal Quality Is the Only Lever You Control
 
-![AI Paid Ads Hit $57B. Here's Why $26.8B of It Disappeared.](/blog/ai-paid-ads-hit-57b-heres-why-26-8b-of-it-disappeared/infographic.svg)
-
 If AI platforms are going to optimize your campaigns regardless of how much human oversight you maintain, then the one input you can actually change is the signal you feed them.
 
 Signal quality means giving AI platforms conversion events that map to real business value, not just measurable platform events. It means sending offline conversion data back into Google and Meta so the AI learns which leads actually closed, not just which leads submitted a form. It means using server-side tracking to reduce paid search signal loss from browser restrictions and privacy changes. It means being deliberate about which conversion events you mark as primary and which as secondary.

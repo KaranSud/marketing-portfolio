@@ -63,8 +63,6 @@ The tactical implication is uncomfortable if you built your team around MQL volu
 
 ## The Five Channels Where B2B Shortlists Are Built
 
-![B2B SaaS Marketing Tactics Happen Before Your Funnel Starts](/blog/b2b-saas-marketing-tactics-happen-before-your-funnel-starts/infographic.svg)
-
 The channels where pre-decision influence actually accumulates are not secret. They are just different from what most B2B SaaS marketing teams are resourced to operate.
 
 Peer communities are the most direct. Buyers trust the opinions of practitioners who have actually used the software. Private Slack groups, LinkedIn communities, Pavilion chapters, Reddit threads in category-adjacent subreddits. These are where recommendations form. Being a named, credible voice in two or three relevant communities creates recall that paid ads cannot replicate.

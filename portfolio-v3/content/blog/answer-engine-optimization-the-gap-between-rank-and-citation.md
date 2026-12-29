@@ -71,8 +71,6 @@ The fourth principle is freshness with purpose. Content updated in the last 12 m
 
 ## The $750B Buyer Journey at Stake
 
-![Answer Engine Optimization: The Gap Between Rank and Citation](/blog/answer-engine-optimization-the-gap-between-rank-and-citation/infographic.svg)
-
 The commercial stakes are not abstract. [McKinsey's research on AI-powered search](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/new-front-door-to-the-internet-winning-in-the-age-of-ai-search) estimates that $750 billion in US annual revenue will flow through AI-powered search recommendations by 2028. Half of consumers polled by McKinsey now intentionally seek out AI-powered search engines, with a majority reporting it as a top digital source for purchase decisions.
 
 [eMarketer's 2026 forecast](https://www.emarketer.com/content/us-genai-consumer-adoption-forecast-h1-2026) puts 133 million US adults, 39.2% of the population, as regular generative AI users in 2026. These are not early adopters. They are mainstream buyers, including the senior decision makers and finance leaders that B2B SaaS companies most want to reach.

@@ -87,8 +87,6 @@ Social media authenticity tends to survive the second model and get eroded by th
 
 The LinkedIn policy reinforces this. The posts holding reach after the algorithm update are not the ones with the best prompts. They are the posts containing something the person who wrote them actually learned from experience.
 
-![AI social media marketing's purchase intent problem](/blog/ai-social-media-marketings-purchase-intent-problem/infographic.svg)
-
 ## What you should change before the 2027 social budget locks in
 
 eMarketer projects that [social networks will claim more than 30% of all US advertising spending by 2027](https://www.emarketer.com/content/us-social-network-ad-spending-h2-2026). The platforms will keep growing. The ad budgets will keep flowing. The question is whether the content strategy running on top of that spend is building brand equity or quietly spending it.

@@ -59,8 +59,6 @@ The valuation data makes the stakes legible. [McKinsey's November 2025 analysis 
 
 There is a structural reality that most private SaaS companies are not tracking honestly. [Kyle Poyar's Growth Unhinged research found that public SaaS companies ended Q1 2025 with a gross margin-adjusted CAC payback of 57 months](https://www.growthunhinged.com/p/your-guide-to-cac-payback-period), per Clouded Judgement estimates. Most private SaaS operators benchmark against a 12 to 18 month target, as if that target exists independently of the customer base they have been building. The gap between 18 months and 57 months is not explained by scale or market conditions. It reflects years of selling to the wrong accounts at volume.
 
-![SaaS CAC Payback Is Getting Worse. More Pipeline Won't Fix It.](/blog/saas-cac-payback-is-getting-worse-more-pipeline-wont-fix-it/infographic.svg)
-
 The segmentation data is instructive here. [Benchmarkit's 2024 analysis](https://www.scalexp.com/blog/saas-benchmarks-cac-payback/) found that enterprise SaaS companies with ACV above $100K averaged 24-month CAC payback while SMB-focused companies with ACV under $5K averaged 9 months. A 2.7x difference in payback between enterprise and SMB is not entirely explained by deal complexity. Much of it reflects the structural reality that SMB decisions happen faster, involve fewer approvals, and produce shorter cycles, which means lower fully loaded acquisition cost per contract signed.
 
 The companies converging toward sub-12-month payback are not running better campaigns. They are selling to accounts where the sales cycle is structurally short, and they have stopped attempting to force short-cycle economics onto long-cycle account types.

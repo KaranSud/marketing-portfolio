@@ -47,8 +47,6 @@ When that buyer arrives at your website and converts, attribution says the last 
 
 ## Why your budget pressure and measurement gap compound each other
 
-![Marketing attribution only sees 39% of the B2B buyer journey](/blog/marketing-attribution-only-sees-39-of-the-b2b-buyer-journey/infographic.svg)
-
 Gartner's 2025 CMO Spend Survey found that [marketing budgets have flatlined at 7.7 percent of company revenue](https://www.gartner.com/en/newsroom/press-releases/2025-05-12-gartner-2025-cmo-spend-survey-reveals-marketing-budgets-have-flatlined-at-seven-percent-of-overall-company-revenue), down from 9.5 percent just three years prior. Fifty-nine percent of CMOs report they have insufficient budget to execute their strategy. That flat budget number creates a specific kind of pressure: prove that every dollar you spend drives measurable pipeline, or lose it.
 
 That pressure pushes marketing teams toward channels and tactics that attribution can measure. Because the board wants to see numbers, and attribution produces numbers, teams optimize for attribution-friendly activity. Performance marketing over brand. Retargeting over awareness. Last-touch channel optimization over influence-stage presence.

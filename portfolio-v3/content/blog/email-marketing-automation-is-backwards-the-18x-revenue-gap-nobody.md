@@ -85,8 +85,6 @@ The irony is real. AI is making the less-effective part of email marketing autom
 
 ## The Structural Fix: Inverting Your Effort Allocation
 
-![Email Marketing Automation Is Backwards: The 18x Revenue Gap Nobody Talks About](/blog/email-marketing-automation-is-backwards-the-18x-revenue-gap-nobody/infographic.svg)
-
 Fixing this does not require tearing down your campaign program. It requires treating automation build-out as primary investment and campaigns as secondary, reversing the current default.
 
 A practical reallocation looks like this: the highest-ROI automated email flows, in rough order of impact for most programs, are a welcome sequence that adapts to acquisition source, a cart abandonment flow with at least three touches, a browse abandonment trigger for high-intent category traffic, a post-purchase sequence that crosssells based on what was actually bought, and a winback flow triggered by purchase recency rather than a fixed calendar date.

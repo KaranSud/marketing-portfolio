@@ -73,8 +73,6 @@ What the 8% share is sequence. They ran the readiness work before the purchase, 
 
 The organizations in the pilot graveyard did the opposite. They bought a tool, ran a successful narrow test, assumed the foundations were adequate, and discovered the gaps when they tried to scale. The sequence looked like speed. It turned out to be the longest path.
 
-![AI marketing automation's agentic wave has a 40% failure rate](/blog/ai-marketing-automations-agentic-wave-has-a-40-failure-rate/infographic.svg)
-
 ## Before you buy the next agent, run this four-question audit
 
 This is not a comprehensive framework. It is four questions that determine whether your organization is in the 40% with working foundations or the 81% piloting with hope before you spend money finding out the hard way.

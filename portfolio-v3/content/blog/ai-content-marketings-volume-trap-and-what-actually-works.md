@@ -89,8 +89,6 @@ The content that earns citation in AI Overviews tends to be highly specific, fac
 
 Teams treating the Gartner prediction as a production problem ("we need more content to survive the traffic shift") are going to be disappointed. Teams treating it as a content architecture problem ("we need content that earns citation, not just ranking") are building visibility that compounds.
 
-![AI Content Marketing's Volume Trap (And What Actually Works)](/blog/ai-content-marketings-volume-trap-and-what-actually-works/infographic.svg)
-
 ---
 
 ## The editorial layer that actually moves the needle

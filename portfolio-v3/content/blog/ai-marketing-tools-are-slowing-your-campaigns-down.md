@@ -81,8 +81,6 @@ Consolidating to a single source of truth is not a quick project. It requires cr
 
 ## Your AI Stack Audit: A Four-Question Framework
 
-![AI Marketing Tools Are Slowing Your Campaigns Down](/blog/ai-marketing-tools-are-slowing-your-campaigns-down/infographic.svg)
-
 Before buying or renewing any AI marketing tool, four questions determine whether the investment will compound or evaporate.
 
 First: does your current campaign data exist in one place? Not "mostly" one place, not "we have a dashboard that pulls from several sources." One queryable system where a data analyst can answer any campaign question without a spreadsheet bridge. If the answer is no, the priority is not a new tool. The priority is solving the data infrastructure problem, because every AI tool you add to a fragmented data environment will produce fragmentary outputs.

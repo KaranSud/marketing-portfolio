@@ -87,8 +87,6 @@ Third, audit utilization before adding. If your current martech stack is running
 
 Fourth, define the specific task with a narrow feedback loop. AI marketing tools that work are almost always assigned to tasks where "working" can be measured quickly and unambiguously. Click optimization, subject line testing, bid management on constrained audience segments. Tools assigned to "improve marketing performance broadly" have no feedback loop sharp enough to learn from.
 
-![AI marketing tools fail when your data foundation does](/blog/ai-marketing-tools-fail-when-your-data-foundation-does/infographic.svg)
-
 ## The 30% who made it work
 
 Gartner predicts that [60% of brands will use agentic AI to deliver one-to-one personalized interactions by 2028](https://www.gartner.com/en/newsroom/press-releases/2026-01-15-gartner-predicts-60-percent-of-brands-will-use-agentic-ai-to-deliver-streamlined-one-to-one-interactions-by-2028). That is an ambition with a two-year runway from now. The organizations that will get there are not the ones currently adding the most AI tools. They are the ones doing something less flashy: fixing their data architecture.

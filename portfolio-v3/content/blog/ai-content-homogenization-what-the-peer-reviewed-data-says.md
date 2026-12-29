@@ -79,8 +79,6 @@ The [Content Marketing Institute's 2025 B2B benchmarks study](https://contentmar
 
 Why does original research work when everything else is converging? Because it is the one content format that is genuinely unreplicable by an AI that has never run your survey, never interviewed your customers, and never analyzed your proprietary data set.
 
-![AI Content Homogenization: What the Peer-Reviewed Data Says](/blog/ai-content-homogenization-what-the-peer-reviewed-data-says/infographic.svg)
-
 A language model can write a perfectly competent article about SaaS churn. It cannot tell your buyers that you surveyed 400 SaaS CFOs in Q2 2026 and found that 62% cite implementation complexity as the primary churn driver, ahead of price and ahead of features. That specific number, from your specific methodology, about your specific market, creates a citation-worthy piece of content that positions your brand as an intelligence source rather than a content producer.
 
 There is also an AI search implication. LLMs are trained partly on what gets cited. Original research that earns coverage in trade publications and newsletters contributes to the corpus of text that future models learn from. Being a primary source has compounding value in a world where AI systems increasingly mediate discovery.

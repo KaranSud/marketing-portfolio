@@ -71,8 +71,6 @@ Most marketing teams I talk to have one or two people who can explain what their
 
 ## What Actually Closes the Gap
 
-![AI Ad Spend Is Outrunning What Marketers Can Prove](/blog/ai-ad-spend-is-outrunning-what-marketers-can-prove/infographic.svg)
-
 None of this argues for abandoning AI ad spend or treating every automated bidding tool with suspicion. Some of these tools genuinely outperform manual management, under the right conditions, with the right inputs. The argument is narrower and more practical than that. Budget should not move faster than the team's ability to verify what the budget is buying.
 
 In practice, that means a few unglamorous habits. Treat each layer of the stack on its own terms instead of judging the whole system by one headline metric. Measure budget allocation against actual readiness rather than against board level ambition, the way Gartner's survey respondents clearly have not yet done. Test AI generated creative against detectability, not just against aesthetic quality, given what the sibling ad research found. Build an internal audit trail for agentic and automated buying decisions before scaling them further, even if that slows the rollout relative to what a platform sales deck recommends.

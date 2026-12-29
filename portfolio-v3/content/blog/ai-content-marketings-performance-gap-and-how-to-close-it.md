@@ -67,8 +67,6 @@ The teams most frustrated by their AI content results tend to describe a workflo
 
 The deeper problem is structural. When the same tools trained on the same data are prompted by thousands of content teams in the same industry with the same keywords and the same briefs, the output converges. This is not a failure of the technology. This is the technology working exactly as designed. AI content quality is not the issue. AI content sameness is.
 
-![AI Content Marketing's Performance Gap (And How to Close It)](/blog/ai-content-marketings-performance-gap-and-how-to-close-it/infographic.svg)
-
 A performance-optimized workflow does not produce less content. It protects specific inputs that determine whether the content is differentiated. Those inputs are not AI's job. They are the human work that has to happen before, during, and after the AI drafts anything.
 
 ## The Three Inputs Most AI Content Workflows Have Quietly Abandoned

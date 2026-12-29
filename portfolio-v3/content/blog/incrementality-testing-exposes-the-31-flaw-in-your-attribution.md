@@ -73,8 +73,6 @@ The practical question is: if you ran a holdout experiment on your retargeting c
 
 ## The B2B SaaS math: what 31% over-attribution actually costs
 
-![Incrementality Testing Exposes the 31% Flaw in Your Attribution](/blog/incrementality-testing-exposes-the-31-flaw-in-your-attribution/infographic.svg)
-
 Take a $2M annual paid media budget. If last-click attribution is over-crediting by 31% on average, approximately $620,000 of that budget is being allocated based on false signal. Some of those dollars are going to channels that genuinely work but are over-funded relative to their incremental contribution. Some are going to channels that appear to work but are primarily capturing organic demand. The budget stays constant. The mix optimizes for the wrong signal. Year over year, the gap between reported ROAS and actual marketing contribution compounds.
 
 At industry scale, the [IAB's State of Data 2026](https://www.iab.com/insights/2026-state-of-data-report/) estimates that AI-powered improvements in measurement could generate approximately $32 billion in value for the buy-side within one to two years ($26.3 billion in recaptured media investment and $6.2 billion in productivity gains). That estimate assumes that current measurement systems are significantly mis-allocating budget. The incrementality gap is a major driver of that misallocation.
