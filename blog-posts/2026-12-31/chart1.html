@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>None of 12 design features works fully in all 13 inboxes</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html, body { height:100%; }
+  body { background:#FFFFFF; color:#0F172A; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif; padding:14px 16px; }
+  .wrap { max-width:760px; height:100%; max-height:520px; margin:0 auto; display:flex; flex-direction:column; }
+  h1 { font-size:16px; font-weight:700; line-height:1.3; }
+  p.src { font-size:11px; color:#64748B; line-height:1.4; margin-top:6px; }
+  .box { position:relative; flex:1; min-height:0; margin-top:8px; }
+  @media (max-width:480px) { body { padding:8px 10px; } h1 { font-size:13px; } p.src { font-size:10px; margin-top:2px; } .box { margin-top:4px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>None of 12 design features works fully in all 13 inboxes</h1>
+  <div class="box"><canvas id="c" role="img" aria-label="Stacked horizontal bars of inbox support for 12 design features. Full support ranges from 12 of 13 inboxes for animated GIF to 2 of 13 for custom fonts, video, CSS animation and mobile only styles."></canvas></div>
+  <p class="src">Number of inbox versions, out of 13. Source: Can I Email data file, updated 13 May 2026.</p>
+</div>
+<script>
+(function () {
+  if (typeof Chart === "undefined") { return; }
+  var small = window.innerWidth <= 480;
+  Chart.defaults.font.family = '-apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif';
+  Chart.defaults.font.size = small ? 10 : 12;
+  Chart.defaults.color = "#475569";
+  var bar = { barPercentage: 0.78, categoryPercentage: 0.95 };
+  new Chart(document.getElementById("c"), {
+    type: "bar",
+    data: { labels: ["Animated GIF", "SVG images", "Background images", "Rounded corners", "Forms", "Drop shadows", "Dark mode styles", "Gradients", "Mobile only styles", "Custom web fonts", "Embedded video", "CSS animation"], datasets: [
+      Object.assign({ label: "Full support", data: [12, 10, 9, 9, 8, 6, 6, 4, 2, 2, 2, 2], backgroundColor: "#0F172A" }, bar),
+      Object.assign({ label: "Partial", data: [1, 2, 3, 3, 3, 2, 0, 1, 10, 1, 1, 0], backgroundColor: "#94A3B8" }, bar),
+      Object.assign({ label: "No support", data: [0, 1, 1, 1, 2, 5, 7, 8, 1, 10, 10, 11], backgroundColor: "#DC2626" }, bar) ] },
+    options: { indexAxis: "y", responsive: true, maintainAspectRatio: false,
+      plugins: { legend: { position: "top", align: "start", labels: { boxWidth: 10, boxHeight: 10, padding: small ? 8 : 14 } } },
+      scales: {
+        x: { stacked: true, min: 0, max: 13, grid: { color: "#E2E8F0" }, border: { display: false }, ticks: { stepSize: 1, autoSkip: true, maxRotation: 0 } },
+        y: { stacked: true, grid: { display: false }, ticks: { autoSkip: false } } } }
+  });
+})();
+</script>
+</body>
+</html>

@@ -484,5 +484,14 @@
       "vertical bar",
       "dumbbell"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "slug": "email-templates-0-of-12-design-features-work-in-all-13-inboxes",
+    "title": "Email templates: 0 of 12 design features work in all 13 inboxes",
+    "chart_types": [
+      "horizontal bar",
+      "lollipop"
+    ]
   }
 ]

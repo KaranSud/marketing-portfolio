@@ -66,4 +66,5 @@ export const hooks: Record<string, Hook> = {
   "saas-growth-strategy-the-234b-gtm-problem-nobody-is-fixing": { stat: "$234B", line: "enterprise SaaS spend at risk from agentic AI by 2030" },
   "content-marketing-with-ai-fails-at-the-editing-desk": { stat: "49%", line: "of U.S. consumers say GenAI has made content worse", viz: { kind: "pct", value: 49 } },
   "ai-content-budget-why-the-money-is-flowing-back-to-people": { stat: "24.5%", line: "labor share of marketing budgets, up from 21.9%", viz: { kind: "vs", a: ["2025", 21.9, "21.9%"], b: ["2026", 24.5, "24.5%"] } },
+  "email-templates-0-of-12-design-features-work-in-all-13-inboxes": { stat: "46%", line: "of feature and inbox pairs have full support", viz: { kind: "pct", value: 46 } },
 };

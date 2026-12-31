@@ -1,0 +1,5 @@
+Pexels photo ID: none (api.pexels.com is blocked by this session's network settings)
+Source URL: generated locally, original abstract artwork
+Pexels license: not applicable (original image, no third party rights)
+Alt text: Grid of simple envelope shapes, about half filled in dark navy, a few in red and the rest left as empty outlines.
+Rationale: 50 of 108 envelopes are navy, matching the 46% full support finding. Uses the brand palette.
