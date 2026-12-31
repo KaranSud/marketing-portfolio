@@ -20,20 +20,20 @@ It is packaged as an [open data file on the npm registry](https://registry.npmjs
 
 Twelve features across 13 inboxes gives 156 combinations. The file records full support in 72 of them, which is 46%. Another 27 are partial, and 57 are not supported at all.
 
-| Design request | Full | Partial | None | Main risk to plan for |
-|---|---|---|---|---|
-| Animated GIF | 12 | 1 | 0 | Classic Outlook does not animate it |
-| SVG images | 10 | 2 | 1 | Gmail on the web does not show them |
-| Background images | 9 | 3 | 1 | Classic Outlook drops them |
-| Rounded corners | 9 | 3 | 1 | Classic Outlook squares them |
-| Forms inside the email | 8 | 3 | 2 | Classic Outlook, Yahoo on iPhone |
-| Drop shadows | 6 | 2 | 5 | Gmail on the web, all of Yahoo |
-| Dark mode styles | 6 | 0 | 7 | All of Gmail, all of Yahoo |
-| Gradients | 4 | 1 | 8 | All of Outlook, all of Yahoo |
-| Mobile only styles | 2 | 10 | 1 | Classic Outlook ignores them |
-| Custom web fonts | 2 | 1 | 10 | Gmail, Yahoo, most of Outlook |
-| CSS animation | 2 | 0 | 11 | Everything except Apple Mail |
-| Embedded video | 2 | 1 | 10 | Gmail, Yahoo, most of Outlook |
+| Design request and main risk | Full | Part | None |
+|---|---|---|---|
+| **Animated GIF.** Classic Outlook does not animate it | 12 | 1 | 0 |
+| **SVG images.** Gmail on the web does not show them | 10 | 2 | 1 |
+| **Background images.** Classic Outlook drops them | 9 | 3 | 1 |
+| **Rounded corners.** Classic Outlook squares them | 9 | 3 | 1 |
+| **Forms inside the email.** Classic Outlook, Yahoo on iPhone | 8 | 3 | 2 |
+| **Drop shadows.** Gmail on the web, all of Yahoo | 6 | 2 | 5 |
+| **Dark mode styles.** All of Gmail, all of Yahoo | 6 | 0 | 7 |
+| **Gradients.** All of Outlook, all of Yahoo | 4 | 1 | 8 |
+| **Mobile only styles.** Classic Outlook ignores them | 2 | 10 | 1 |
+| **Custom web fonts.** Gmail, Yahoo, most of Outlook | 2 | 1 | 10 |
+| **CSS animation.** Everything except Apple Mail | 2 | 0 | 11 |
+| **Embedded video.** Gmail, Yahoo, most of Outlook | 2 | 1 | 10 |
 
 *Sample: 12 features, 13 inbox versions, 156 combinations. Read on 31 December 2026 from the 13 May 2026 data file, using the newest result listed for each inbox. Limits are covered further down.*
 
